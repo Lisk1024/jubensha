@@ -14,12 +14,16 @@ Give an instruction-following language model the full [SKILL.md](submission/jube
 
 Optionally supply `setting`, `tone` and `premise`. See [Who Took My Bow?](design/contract.md) for a full example. Give the entire response to the DM. Players should receive only the public overview, their own booklet and the cards released to them.
 
-## Contributor index
+## Agent onboarding
 
-Start at the [current handoff](docs/HANDOFF.md) and follow the [collaboration instructions](AGENTS.md).
+Read [AGENTS.md](AGENTS.md), the [current handoff](docs/HANDOFF.md) and the [runbook](docs/RUNBOOK.md). A short request such as “Continue the project” lets a new coordinator recover the current state and check what is authorised. Use “Read-only handoff check” for a rehearsal. To authorise a particular experiment, name the phase explicitly.
+
+## Contributor index
 
 | Document | Purpose |
 |---|---|
+| [Requirements](docs/REQUIREMENTS.md) | Course deliverables, grading and report checklist |
+| [Runbook](docs/RUNBOOK.md) | Preflight, role dispatch, interrupted attempts and publication |
 | [Plan](docs/PLAN.md) | Status, ownership, acceptance and submission checks |
 | [Research](docs/RESEARCH.md) | Design precedents and sources |
 | [Contract v1.1](design/contract.md) | Concept, theme functions and input rules |

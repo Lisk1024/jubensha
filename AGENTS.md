@@ -1,11 +1,18 @@
 # Working on Jubensha
 
-Write project files, examples and generated material in English.
+Write repository material in English. Use the user's language for conversation. This file guides contributors. A packet-only experimental role works from its assigned message alone and must not browse the repository.
 
-1. Read the [index](README.md), [handoff](docs/HANDOFF.md), [plan](docs/PLAN.md) and [change log](CHANGELOG.md). Check `git status --short` and preserve existing work.
-2. Take one task whose prerequisites are complete. Mark it In progress with owner and date in the plan. Coordinate with any current owner before editing the same files. Share changes through the workspace or a synced Git revision.
-3. Keep development instructions and test cases outside the submitted Skill. Index new long-lived documents. When the contract changes, check the examples, test inputs and Q7 for drift.
-4. Verify each acceptance criterion. Record observed results only. Mark blocked work with reproduction steps and the missing prerequisite. Mark outstanding verification as Pending review.
-5. Run `git diff --check`, inspect new files, check relative links and verify version references. Update the plan, replace the handoff snapshot and prepend a dated change log entry with task, changes, checks and remaining work. Ensure the next contributor can access the files.
+## Start here
 
-Include deliverables, evidence, decisions, open questions, blockers and the next concrete action in the handoff. Keep prior log entries and record corrections separately.
+1. From the repository root check `git status --short --branch`. Preserve existing edits. Read the [handoff](docs/HANDOFF.md), [plan](docs/PLAN.md), latest [change log](CHANGELOG.md) and [index](README.md).
+2. Use the [runbook](docs/RUNBOOK.md) for preflight, assigning roles, resuming interrupted work and verification. The [requirements summary](docs/REQUIREMENTS.md) covers the course brief. The [protocol](evaluation/protocol.md) governs formal experiments.
+3. For a short request to continue, identify the next unfinished task, its dependencies and current approval scope. Advance the next authorised step. A general continuation, documentation request or Git push alone does not authorise the paused experiments. A clear request to run a named phase counts as approval for that phase. Do not ask again for approved scope.
+4. For a status check or onboarding rehearsal, stay read-only. Report the revision, next task, checks, approval status, first action and stop condition. Do not claim a task, generate, grade, create held-out material or change Git state.
+
+## Work and handoff
+
+- For implementation, claim one eligible task in the plan with owner, date and In progress status. Coordinate before touching another owner's work. Use fresh, separate agents for approved experimental roles as described in the runbook. Only the coordinator updates shared records.
+- Preserve pinned inputs, raw outputs and earlier failures. Keep all evaluation tools and development instructions outside the submitted Skill. Check examples, tests and Q7 if the contract changes. Index new long-lived documents.
+- Check the task's acceptance criteria and record observed results. Mark outstanding verification Pending review. If blocked, record the failing step and missing prerequisite. Preserve incomplete attempts.
+- Before handoff, run `git diff --check`, inspect untracked files, check links and versions. Update the plan, replace the handoff snapshot and prepend a dated change log entry. Record completed work, evidence, decisions, approval scope, open issues and the next exact action. Preserve history and add corrections separately.
+- Commit or push within the user's scope. Confirm the repository-local author preference `liissk` and remote destination before publishing. Never rewrite the baseline to publish routine changes.

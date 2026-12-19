@@ -8,6 +8,7 @@ This table tracks status. Hand off one task at a time after checking its accepta
 | P1 | Complete | Codex · 2026-12-19 | User selected Set 11 directly. [Contract](../design/contract.md) records the Q3 concept, theme removal test, fields, defaults, error handling and example. |
 | P2 | Complete | Codex · 2026-12-19 | Write the standalone [English Skill](../submission/jubensha/SKILL.md). Walk through a missing field and the full five-part output with consistency checks. |
 | P3a | Complete | Codex · 2026-12-19 | Prepare evaluation design only. Await user confirmation before experiments. |
+| Onboarding | Complete | Codex · 2026-12-19 | Check the [brief summary](REQUIREMENTS.md) and [runbook](RUNBOOK.md) in a fresh read-only handoff. |
 | P3b | Awaiting user approval | Coordinator | Verify [F0](../evaluation/protocol.md) and record the authorised scope. Run S0 on T1–T3 in fresh sessions and obtain three evidence-based ratings. |
 | P3c | Pending P3b | Evaluation | Retain failures, revise and rerun a material case for Q6. Compare the plain prompt, S0 and any S1 on V1–V2, including V2 blind trials. Select and pin the candidate. |
 | P4 | Open | Generation | Save the candidate version's input.md and unedited output.md in submission/final/. Store provenance and the §§6 and 12 hosting, deduction and scoring review separately. |

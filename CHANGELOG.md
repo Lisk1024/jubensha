@@ -1,5 +1,11 @@
 # Change log
 
+## 2026-12-19 · Agent onboarding
+
+- Added the [course requirements](docs/REQUIREMENTS.md) and [runbook](docs/RUNBOOK.md). Updated the contributor entry points, task ownership, recovery steps and publication checks.
+- A fresh child session used only the checkout for a read-only rehearsal. It identified S0, checked the eight R1 files and five case structures, found no campaign and stopped at the P3b approval gate. It recovered the six-call scope and the stop before P3c. Clarified how later approvals are recorded without editing R1.
+- Verified local links, source and manifest digests and the unchanged Skill. No experimental responses or ratings were generated. The original PDF remains outside the checkout.
+
 ## 2026-12-19 · P3a · Evaluation preparation
 
 - Preserved the P2 Skill, contract and three development requests. Added two validation requests. Reserved H1 for an independent designer after the final freeze.
