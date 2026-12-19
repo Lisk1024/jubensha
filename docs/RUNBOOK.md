@@ -64,6 +64,12 @@ Generators and evaluators alone are scheduled for P3b. For V2 and H1 use the pre
 - **P4–P5.** Generate and retain the genuine final package. Write the report using [Q1–Q7](REQUIREMENTS.md). Keep evaluation evidence outside the submitted Skill.
 - **P6.** Pin F1, check Q7 with an independent operator, then commission a fresh H1. Follow the blind, dual-rating and originality procedures. If H1 informs edits, demote it to validation and freeze again before requesting H2.
 
+### Packaging S1 for P3c
+
+Preserve the S0 snapshot. For S1, list all files in `SKILL.md` with relative paths, purposes and reading order. Supply the entry file followed by the complete text of all listed guides and templates in that order, with clear path labels, before the single input. Do not assume that a text-only model can open links or retrieve files. Verify that the list matches the package, every resource is used and all instructions work without repository access.
+
+Save the file hashes, assembly order and exact assembled instruction digest outside the Skill. Use the same bundle for each S1 trial, keeping the wrapper, model and output budget matched across arms. Record the difference in input size. If S1 is selected, reproduce the assembly instructions in Q7 and pin the full directory at F1.
+
 ## 6. Close and publish
 
 Update the plan, handoff, change log and index as needed. Include the campaign path, last verified trial, next missing artifact and remaining user scope. Check new files as well as `git diff --check`. When committing for this project, verify both effective Git names. If necessary, set `git config --local user.name liissk` in this repository only. Preserve the email and global settings. This does not change GitHub login.

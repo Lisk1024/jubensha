@@ -6,13 +6,15 @@ An English-language NLP project for generating a playable mystery for four to si
 
 ## Generate a game
 
-Give an instruction-following language model the full [SKILL.md](submission/jubensha/SKILL.md) as instructions and send a single JSON object as the request. No installation or tools are required.
+For the frozen single-file baseline (S0), give an instruction-following language model the full [SKILL.md](submission/jubensha/SKILL.md) as instructions and send a single JSON object as the request. No installation or tools are required.
 
 ```json
 {"theme_items":["The Classroom at the End of the Corridor","Candle","Double"],"players":4}
 ```
 
 Optionally supply `setting`, `tone` and `premise`. See [Who Took My Bow?](design/contract.md) for a full example. Give the entire response to the DM. Players should receive only the public overview, their own booklet and the cards released to them.
+
+The [planned S1 revision](docs/PLAN.md) will use one Skill directory with `SKILL.md`, `references/` and `assets/`. For that revision, supply the full package as described in the [runbook](docs/RUNBOOK.md).
 
 ## Agent onboarding
 

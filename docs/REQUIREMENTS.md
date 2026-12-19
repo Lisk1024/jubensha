@@ -2,7 +2,9 @@
 
 This is an English working summary of the supplied *Jubensha.pdf*, §§1–14. It lets a contributor work from a checkout alone. For exact wording or a disputed interpretation, consult the course brief. The PDF is outside the repository. Its SHA-256 is `c58a0c1aeef36a767525ed8e2f212cb905a19b9bfb220b8bd536575f13883154`.
 
-**Project decisions.** The user chose English and Set 11. The [five-field JSON contract](../design/contract.md), single-file implementation, [R1 scoring checks](../evaluation/rubric.md) and multi-agent procedure are this team's design. The course gives the six scoring categories and their weights. The project defines their binary subtests.
+**Project decisions.** The user chose English and Set 11. The [five-field JSON contract](../design/contract.md), [R1 scoring checks](../evaluation/rubric.md) and multi-agent procedure are this team's design. The course gives the six scoring categories and their weights. The project defines their binary subtests.
+
+**One Skill directory can contain multiple files.** Under §2 only `SKILL.md` is mandatory. The course permits both `references/` and `assets/`. Under §11 A1, each resource should have a clear purpose. The frozen S0 baseline happens to use one file. The project plans to add both directories in S1 after development testing.
 
 ## Deliverables and marks (§§2, 8–11)
 

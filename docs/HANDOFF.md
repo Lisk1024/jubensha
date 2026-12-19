@@ -2,6 +2,8 @@
 
 **Next experimental task — P3b, awaiting user approval.** P3a prepared the evaluation design. The fresh-context onboarding rehearsal passed. Its scope covered documentation and read-only verification only. No formal generation, grading, blind inference or held-out design has started. Do not dispatch these tasks until the user confirms the scope. If only development is approved, stop after the three T1–T3 games and their ratings to report findings.
 
+S0 alone is the single-file baseline. The user wants both `references/` and `assets/` in the planned P3c revision. Use the [S1 design](PLAN.md) and test the entire package. Keep P3b on the original S0.
+
 Start with the [runbook](RUNBOOK.md) and [course summary](REQUIREMENTS.md). The first operation is a read-only preflight. If approved for P3b, record the scope in the campaign, complete F0 and dispatch only development tasks. The estimated development budget is six role calls and 16k–30k visible output tokens, excluding input and system costs.
 
 1. Check the [plan](PLAN.md), [protocol](../evaluation/protocol.md) and the exact user approval. Preserve [S0](../submission/jubensha/SKILL.md), tagged baseline-v1.0 at 4c17cd9. The experimental plain-prompt control is P.

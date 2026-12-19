@@ -1,5 +1,9 @@
 # Change log
 
+## 2026-12-19 · Skill packaging
+
+- Clarified the course directory rules and limited the single-file description to S0. Planned guidance and static templates for S1 with full-package validation after P3b. The Skill and R1 files remain unchanged.
+
 ## 2026-12-19 · Agent onboarding
 
 - Added the [course requirements](docs/REQUIREMENTS.md) and [runbook](docs/RUNBOOK.md). Updated the contributor entry points, task ownership, recovery steps and publication checks.

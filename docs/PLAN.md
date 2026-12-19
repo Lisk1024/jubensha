@@ -9,11 +9,24 @@ This table tracks status. Hand off one task at a time after checking its accepta
 | P2 | Complete | Codex · 2026-12-19 | Write the standalone [English Skill](../submission/jubensha/SKILL.md). Walk through a missing field and the full five-part output with consistency checks. |
 | P3a | Complete | Codex · 2026-12-19 | Prepare evaluation design only. Await user confirmation before experiments. |
 | Onboarding | Complete | Codex · 2026-12-19 | Check the [brief summary](REQUIREMENTS.md) and [runbook](RUNBOOK.md) in a fresh read-only handoff. |
+| Architecture | Complete | Codex · 2026-12-19 | Clarify the S0 baseline and planned modular S1. |
 | P3b | Awaiting user approval | Coordinator | Verify [F0](../evaluation/protocol.md) and record the authorised scope. Run S0 on T1–T3 in fresh sessions and obtain three evidence-based ratings. |
-| P3c | Pending P3b | Evaluation | Retain failures, revise and rerun a material case for Q6. Compare the plain prompt, S0 and any S1 on V1–V2, including V2 blind trials. Select and pin the candidate. |
+| P3c | Pending P3b | Evaluation | Build modular S1 from development evidence and rerun a material failure for Q6. Compare the plain prompt, S0 and S1 on V1–V2, including V2 blind trials. Select and pin the candidate. |
 | P4 | Open | Generation | Save the candidate version's input.md and unedited output.md in submission/final/. Store provenance and the §§6 and 12 hosting, deduction and scoring review separately. |
 | P5 | Open | Report | Write submission/report.md. Answer Q1–Q7 with evidence. Make Q7 sufficient for a new operator. |
 | P6 | Open | Independent review | Lock F1 and verify Q7 independently before commissioning H1 (formerly T4). Run the frozen Skill, obtain dual ratings and blind comparison, check originality against P4 and record findings in the campaign report. Verify final submission contents. |
+
+## S1 design after P3b
+
+Keep S0 intact for comparison. Build one portable Skill with three responsibilities.
+
+| Location | Purpose | Acceptance check |
+|---|---|---|
+| `SKILL.md` | Input rules, stage order, resource index, repair procedure and output requirements | Each stage identifies the relevant resource and how its result feeds the next stage. |
+| `references/` | Reusable design and review guidance, such as how to detect an alternative explanation | Link each guide to a concrete risk and specify when to apply it. |
+| `assets/` | Blank, static templates, such as a timeline or clue distribution table | Each template is used by a named stage and contains no prewritten solution. |
+
+Choose specific files after examining T1–T3. Test the complete package using the [runbook](RUNBOOK.md). Report benefits, regressions and input length. Compare whole versions under R1. A score difference alone cannot establish which individual resource caused it.
 
 ## Submission checks
 
