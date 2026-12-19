@@ -1,0 +1,22 @@
+# Change log
+
+## 2026-12-19 · Baseline v1.0
+
+- Freeze the P2 single-file Skill as `baseline-v1.0` for comparison in P3. Its SHA-256 matches the [walkthrough](evaluation/p2/review.md). The input contract remains at v1.1.
+
+## 2026-12-19 · P2 · English generator
+
+- Applied the user's English requirement to the project, including prior documentation, examples and all generated material. [Contract v1.1](design/contract.md) supersedes the Chinese output default in v1.0. The five fields and Set 11 remain unchanged.
+- Added the standalone [Skill](submission/jubensha/SKILL.md) and a [P2 walkthrough](evaluation/p2/review.md) covering missing input, a four-player game, evidence access and ending rules.
+- Checked the Markdown links, example structures and package layout. P3 still requires independent runs and failure analysis.
+
+## 2026-12-19 · P1 · Theme Set 11
+
+- The user selected Set 11, replacing the candidate comparison. Recorded the intended game concept, theme functions and removal tests in the original contract.
+- Added the optional public premise alongside player count, themes, setting and tone. Updated the plan, handoff, index and three cases.
+- Checked PDF wording, four JSON examples, links and whitespace. Handed implementation to P2.
+
+## 2026-12-19 · P0 · Project setup
+
+- Expanded the README into an index. Added collaboration rules, research, plan, generation and evaluation workflow, and handoff.
+- Checked the assignment sections, public examples, links and whitespace. No games were generated or assessed. Left theme selection and input design to P1.
