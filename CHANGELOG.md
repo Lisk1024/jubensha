@@ -1,5 +1,11 @@
 # Change log
 
+## 2026-12-19 · P3a · Evaluation preparation
+
+- Preserved the P2 Skill, contract and three development requests. Added two validation requests. Reserved H1 for an independent designer after the final freeze.
+- Added the R1 assessment, role prompts, protocol, evidence records, SHA-256 manifest and offline verifier. Distinguished the ordinary prompt control from the tagged Skill.
+- Checked the brief, workspace visibility from a fresh child context, input structures, rubric weights, synthetic data handling, links and baseline identity. No formal games or ratings were produced. Awaiting user approval for P3b.
+
 ## 2026-12-19 · Baseline v1.0
 
 - Freeze the P2 single-file Skill as `baseline-v1.0` for comparison in P3. Its SHA-256 matches the [walkthrough](evaluation/p2/review.md). The input contract remains at v1.1.

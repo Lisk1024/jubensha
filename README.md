@@ -23,7 +23,12 @@ Start at the [current handoff](docs/HANDOFF.md) and follow the [collaboration in
 | [Plan](docs/PLAN.md) | Status, ownership, acceptance and submission checks |
 | [Research](docs/RESEARCH.md) | Design precedents and sources |
 | [Contract v1.1](design/contract.md) | Concept, theme functions and input rules |
-| [Workflow](docs/WORKFLOW.md) | Generation sequence, test inputs and review protocol |
+| [Workflow and cases](docs/WORKFLOW.md) | Generation steps, development and validation requests, held-out policy |
+| [Evaluation protocol](evaluation/protocol.md) | Conditions, approvals, freezes, role boundaries and resource estimates |
+| [R1 rubric](evaluation/rubric.md) | Evidence rules and 30 scoring checks |
+| [Agent prompts](evaluation/roles.md) | Role-specific instructions and the plain prompt |
+| [Records](evaluation/records.md) | Run log, failure analysis and [offline checks](evaluation/check.py) |
+| [R1 manifest](evaluation/freeze.sha256) | SHA-256 pins for the evaluation design and initial Skill |
 | [P2 walkthrough](evaluation/p2/review.md) | Example responses, adjudication and limits of verification |
 | [Change log](CHANGELOG.md) | History and outstanding work |
 
