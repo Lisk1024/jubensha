@@ -1,5 +1,13 @@
 # Change log
 
+## 2026-12-20 · Iteration 01
+
+- Recorded P3b–P3c approval, verified the original manifest and pinned R1-T transport before the first generation.
+
+## 2026-12-19 · Runtime independence
+
+- Documented the boundary between multi-agent development and standalone Skill use in the README and requirements. Carried it into the handoff and Q7 checklist. The frozen files remain unchanged.
+
 ## 2026-12-19 · Skill packaging
 
 - Clarified the course directory rules and limited the single-file description to S0. Planned guidance and static templates for S1 with full-package validation after P3b. The Skill and R1 files remain unchanged.

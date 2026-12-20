@@ -4,6 +4,8 @@ An English-language NLP project for generating a playable mystery for four to si
 
 **Theme Set 11** — The Classroom at the End of the Corridor / Candle / Double
 
+Multi-agent orchestration is used exclusively for development and evaluation. The submitted Skill must run independently without any platform-specific agent functionality.
+
 ## Generate a game
 
 For the frozen single-file baseline (S0), give an instruction-following language model the full [SKILL.md](submission/jubensha/SKILL.md) as instructions and send a single JSON object as the request. No installation or tools are required.
@@ -26,6 +28,7 @@ Read [AGENTS.md](AGENTS.md), the [current handoff](docs/HANDOFF.md) and the [run
 |---|---|
 | [Requirements](docs/REQUIREMENTS.md) | Course deliverables, grading and report checklist |
 | [Runbook](docs/RUNBOOK.md) | Preflight, role dispatch, interrupted attempts and publication |
+| [Iteration 01](evaluation/runs/iteration-01/campaign.md) | Development and validation records |
 | [Plan](docs/PLAN.md) | Status, ownership, acceptance and submission checks |
 | [Research](docs/RESEARCH.md) | Design precedents and sources |
 | [Contract v1.1](design/contract.md) | Concept, theme functions and input rules |

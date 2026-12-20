@@ -10,10 +10,10 @@ This table tracks status. Hand off one task at a time after checking its accepta
 | P3a | Complete | Codex · 2026-12-19 | Prepare evaluation design only. Await user confirmation before experiments. |
 | Onboarding | Complete | Codex · 2026-12-19 | Check the [brief summary](REQUIREMENTS.md) and [runbook](RUNBOOK.md) in a fresh read-only handoff. |
 | Architecture | Complete | Codex · 2026-12-19 | Clarify the S0 baseline and planned modular S1. |
-| P3b | Awaiting user approval | Coordinator | Verify [F0](../evaluation/protocol.md) and record the authorised scope. Run S0 on T1–T3 in fresh sessions and obtain three evidence-based ratings. |
+| P3b | In progress | Codex · 2026-12-20 | Verify [F0](../evaluation/protocol.md) and record the authorised scope. Run S0 on T1–T3 in fresh sessions and obtain three evidence-based ratings. |
 | P3c | Pending P3b | Evaluation | Build modular S1 from development evidence and rerun a material failure for Q6. Compare the plain prompt, S0 and S1 on V1–V2, including V2 blind trials. Select and pin the candidate. |
 | P4 | Open | Generation | Save the candidate version's input.md and unedited output.md in submission/final/. Store provenance and the §§6 and 12 hosting, deduction and scoring review separately. |
-| P5 | Open | Report | Write submission/report.md. Answer Q1–Q7 with evidence. Make Q7 sufficient for a new operator. |
+| P5 | Open | Report | Write submission/report.md. Answer Q1–Q7 with evidence. Make Q7 sufficient for a new operator and state the runtime independence requirement from §2. |
 | P6 | Open | Independent review | Lock F1 and verify Q7 independently before commissioning H1 (formerly T4). Run the frozen Skill, obtain dual ratings and blind comparison, check originality against P4 and record findings in the campaign report. Verify final submission contents. |
 
 ## S1 design after P3b
