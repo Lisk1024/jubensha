@@ -2,6 +2,8 @@
 
 ## 2026-12-20 · Iteration 01
 
+- Completed P3c and selected [S1](evaluation/runs/iteration-01/campaign.md) at 0cc3e8a. [Paired validation](evaluation/runs/iteration-01/report.md) tied P at 29.5 and exceeded S0 by 1.5. Preserved ten games, 300 item verdicts, three player packets and independent comparison records. Added offline replay of message hashes and results. P4 is next and outside this approval.
+
 - Locked modular S1 including three guides and three templates. The matched T3 grade stayed at 29 with a different logic deduction.
 
 - P3b completed with three S0 games and 90 R1 rows. T3 selected for a knowledge gap and a read-aloud ambiguity. P3c started.

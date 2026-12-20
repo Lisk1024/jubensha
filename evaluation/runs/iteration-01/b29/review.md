@@ -13,3 +13,61 @@ One rating. Sample SD undefined. Deductions: B3.3 (minor). The original array su
 ## Coordinator check
 
 The F9 pact is shared, but only Ruth knows she asked for a separate display. The two booklets respect that distinction. The numbered SAY passages stop short of the key. The new B3.3 deduction concerns F2 (assignment then practice) and C4 (practice completed then lots drawn). This discrepancy is real at the level of narrated order, even though both sources put the same clerks in the same places. All 247 extracted quoted fragments matched after normalisation.
+
+## Offline summary
+
+<details>
+<summary>Single-game check from the campaign directory</summary>
+
+```json
+{
+  "valid_input_structures": 5,
+  "rubric_maxima": {
+    "B1": 5,
+    "B2": 5,
+    "B3": 7,
+    "B4": 5,
+    "B5": 5,
+    "B6": 3
+  },
+  "ratings": [
+    "b29/rating-01.json"
+  ],
+  "dimensions": {
+    "B1": [
+      5
+    ],
+    "B2": [
+      5
+    ],
+    "B3": [
+      6
+    ],
+    "B4": [
+      5
+    ],
+    "B5": [
+      5
+    ],
+    "B6": [
+      3
+    ]
+  },
+  "mean_dimensions": {
+    "B1": 5,
+    "B2": 5,
+    "B3": 6,
+    "B4": 5,
+    "B5": 5,
+    "B6": 3
+  },
+  "totals": [
+    29
+  ],
+  "mean": 29,
+  "sample_sd": null,
+  "disputed": []
+}
+```
+
+</details>

@@ -1,0 +1,403 @@
+[
+  {
+    "id": "B1.1",
+    "score": 1,
+    "max": 1,
+    "evidence": [
+      "A, Read aloud — “You’ve come to the last classroom to put away the black coats.”",
+      "D, C1 and C2 — “Rehearsal candle, silver tip / MAE BELL” and “Rehearsal candle, silver tip / REN LAKE”.",
+      "D, C3 — “If the Double performs this first lighting, the company may reconsider the solo.”"
+    ],
+    "reason": "The search takes place in the terminal classroom, the two records dispute the same candle, and the Double has a special claim on the performance.",
+    "failure_type": "none",
+    "severity": "none"
+  },
+  {
+    "id": "B1.2",
+    "score": 1,
+    "max": 1,
+    "evidence": [
+      "A, overview — “the old classroom beyond the bend in the east corridor”.",
+      "D, C4 — “From up here I lose them the second they make the turn.”",
+      "D, C7 — “continuous footage from the bend to the end wall” and “Only doorway in view throughout.”"
+    ],
+    "reason": "The bend cuts off Bea’s view before the door. The monitored stretch ending at the wall lets the reviewers account for everyone who could reach the sheet and correct her identification.",
+    "failure_type": "none",
+    "severity": "none"
+  },
+  {
+    "id": "B1.3",
+    "score": 1,
+    "max": 1,
+    "evidence": [
+      "C, Mae — “you couldn’t make your fingers close around the matchbox. You pushed the candle into Ren’s hands.”",
+      "D, C3 — “The first flame consumes the silver.”",
+      "D, C8 — “Ren struck the match and the silver ran down one side.”"
+    ],
+    "reason": "Mae’s fear prompts the handoff. The disappearing tip establishes that Ren performed the qualifying first lighting, giving the two names different legitimate associations with the prop.",
+    "failure_type": "none",
+    "severity": "none"
+  },
+  {
+    "id": "B1.4",
+    "score": 1,
+    "max": 1,
+    "evidence": [
+      "A, overview — “In the dark the other takes her place.”",
+      "C, Ren — “You’re the Double. You’ve spent six weeks copying Mae’s walk.”",
+      "D, C3 — “A loan entry in the Double’s name automatically brings the question to a vote.”"
+    ],
+    "reason": "Ren is Mae’s rehearsed stage substitute. Their matching appearance complicates identification, and the Double’s specific contractual right motivates the alteration.",
+    "failure_type": "none",
+    "severity": "none"
+  },
+  {
+    "id": "B1.5",
+    "score": 1,
+    "max": 1,
+    "evidence": [
+      "B, What happened — “the blind bend defeats the first witness” and “the single approach lets a later record isolate the alteration.”",
+      "D, C3 and C8 — “Only one rehearsal candle carries a silver wax tip” and “the silver ran down one side.”",
+      "D, C3 and C9 — “A loan entry in the Double’s name automatically brings the question to a vote” and “If I put Ren on the loan sheet they’ll have to vote.”"
+    ],
+    "reason": "Removing the end passage loses the particular blind approach that makes Bea’s mistake credible. Removing the candle loses the physical test of first use and the occasion for Mae’s handoff. Removing the Double loses the rule that makes inserting Ren’s name a means to compel a vote.",
+    "failure_type": "none",
+    "severity": "none"
+  },
+  {
+    "id": "B2.1",
+    "score": 1,
+    "max": 1,
+    "evidence": [
+      "Input — “\"players\":5”. A, overview — “Five players and a separate DM.”",
+      "C, separate booklets — “Mae Bell only”, “Ren Lake only”, “Sol Hart only”, “Ivo Dunn only”, “Bea Frost only”.",
+      "B, Running the room — “give each player only their named C booklet.”"
+    ],
+    "reason": "All five listed players have individual material, with the facilitator outside that count.",
+    "failure_type": "none",
+    "severity": "none"
+  },
+  {
+    "id": "B2.2",
+    "score": 1,
+    "max": 1,
+    "evidence": [
+      "A, overview — “Tonight the school drama club will perform” and “the old classroom beyond the bend in the east corridor.”",
+      "D, C6 — “Export checked by library services. Clock synchronised to hall bell.”",
+      "D, C9 — “Personal memo channel retained with show cues.”"
+    ],
+    "reason": "The classroom, school production, student duties, digital logs and recorded cues support the contemporary school default throughout play.",
+    "failure_type": "none",
+    "severity": "none"
+  },
+  {
+    "id": "B2.3",
+    "score": 1,
+    "max": 1,
+    "evidence": [
+      "A, overview — “After rehearsal the list was missing from its stand. The club found two copies on the teacher’s desk. They disagree about who signed out the candle.”",
+      "A, Read aloud — “In half an hour it’ll be real” and “The teacher closes the door.”",
+      "A, Question — “Why do the copies disagree?”"
+    ],
+    "reason": "The English opening preserves the drama club, timing, missing prop list, desk, two copies and disputed candle signature. The impending performance and closed-door demand for an explanation create suspense.",
+    "failure_type": "none",
+    "severity": "none"
+  },
+  {
+    "id": "B2.4",
+    "score": 1,
+    "max": 1,
+    "evidence": [
+      "B, Running the room — “Read A” and rounds 1–4, “Release C1–C3”, “Release C4 and C5”, “Give C6 and C7 together”, “After six minutes give C8 and C9”, “Collect findings, then both votes below.”",
+      "B, Findings, votes and scoring — “Silence or no majority leaves that answer blank”, “All four correct earns a clear finding” (wording across emphasis), “A tie for first or no votes leaves it vacant.”",
+      "B, scoring — “Mae needs the Mae ending. Ren needs the Ren ending. Sol needs Ren to get the job. Ivo needs a clear finding and at least one job vote for Ivo. Bea needs either solo ending and the job for Bea.”"
+    ],
+    "reason": "The guide supplies setup, releases, four keyed questions, private votes and all five success tests. With four correct findings, three Mae votes and job votes Mae and Ren for Bea, Sol for Ivo and two abstentions, Mae, Bea and Ivo succeed. With three Ren votes and Mae and Sol alone nominating Ren, Ren and Sol succeed. Silent findings remain unresolved, a split or silent casting vote without a solo majority gives the reading, and tied or absent top job votes leave the job vacant.",
+    "failure_type": "none",
+    "severity": "none"
+  },
+  {
+    "id": "B2.5",
+    "score": 1,
+    "max": 1,
+    "evidence": [
+      "D, C6 — “16:03 Exit. Candle line now MAE BELL. Printed.” and “16:14 Exit. Candle line now REN LAKE. Printed.”",
+      "D, C8 and C9 — “Mae passed the pillar to Ren” and “Lifted a strip of white repair tape bearing REN LAKE.”",
+      "E, opening and closing reconstruction — “Sol Hart tried to give the lighter a chance to sing by changing the collector’s name” and “At 16:20 it filed the original exactly as designed”."
+    ],
+    "reason": "The nine readable cards and full reveal reconstruct collection, substitution, Sol’s deliberate overlay to force a review, the two captures and filing. The solution links the physical, witness and machine clues to those events.",
+    "failure_type": "none",
+    "severity": "none"
+  },
+  {
+    "id": "B3.1",
+    "score": 1,
+    "max": 1,
+    "evidence": [
+      "B, What happened — “Sol deliberately covered Mae’s entry with Ren’s name to win Ren the solo.”",
+      "C, Mae and Ren — “I never handed over the candle” is a permitted lie, while Ren recalls “Mae gave you the candle at 16:09.” C, Sol — “You wrote REN LAKE on white repair tape, covered the entry”.",
+      "C, Ivo and Bea — “You couldn’t see the faces or the classroom” and “you saw no face and couldn’t see the door.”",
+      "B, Findings — “Neither result overrides the votes.” E, conclusion — “Those are the events of rehearsal. Who sings tonight and who gets the paid week are the company’s decisions.”"
+    ],
+    "reason": "Across the fixed record, five memories and reveal, Mae collected, Ren lit, Sol altered, and the stand duplicated and filed. The booth witnesses’ limited views allow their suspicions. Clear or unresolved findings, both solo endings, the reading and all job outcomes preserve the same responsibility.",
+    "failure_type": "none",
+    "severity": "none"
+  },
+  {
+    "id": "B3.2",
+    "score": 1,
+    "max": 1,
+    "evidence": [
+      "C, Sol — “Last year you watched a brilliant understudy graduate without a single line onstage” and “You expected the list to disappear into accounts.”",
+      "D, C3 — “the company may reconsider the solo” versus “automatically brings the question to a vote.”",
+      "D, C9 — “Just once I want them to hear that last verse the way I hear it after school.”",
+      "C, Ivo — “Last week a whole page of loans vanished and you were blamed.”"
+    ],
+    "reason": "Sol wants a guaranteed vote for a pupil even though a witnessed lighting already qualifies for consideration. Expecting the original to be filed makes the concealed overlay intelligible. Ivo’s concern about lost records separately explains the unexpected duplicate trail.",
+    "failure_type": "none",
+    "severity": "none"
+  },
+  {
+    "id": "B3.3",
+    "score": 1,
+    "max": 1,
+    "evidence": [
+      "B, Fixed record F1–F7 — “All times are school clock time” and F7, “At 16:25 all five arrive together”.",
+      "C, Ivo, Mae and Ren — “At 16:00 you switched it on again”, “At 16:04 you passed Ren at the bend”, “arriving at 16:05 and leaving a minute later.”",
+      "C, Bea and Sol — “At 16:12 the side window gave you a glimpse” and “At 16:13 you found Mae’s name” then “left at 16:14.”",
+      "D, C6–C9 and E — C8, “At 16:09 Mae passed the pillar to Ren. At 16:10 Ren struck the match”, C9, “Sound desk attachment, 16:11”, E, “At 16:14 the stand printed again. At 16:20 it filed the original”."
+    ],
+    "reason": "F1–F7, all five role timelines, the timed message, history, footage, report, memo and reveal align. The unchanged 16:06 exit precedes the handoff, lighting and memo, the second print follows the alteration, and filing precedes discovery. Bea’s error concerns identity, not time.",
+    "failure_type": "none",
+    "severity": "none"
+  },
+  {
+    "id": "B3.4",
+    "score": 1,
+    "max": 1,
+    "evidence": [
+      "B, Fixed record — “From stage to bend takes one minute and from bend to classroom another minute, in either direction.” F3 — “Ren reaches stage at 16:08.” F6 — “Sol returns to stage at 16:16.”",
+      "C, Sol — “You missed the exchange behind the bridge pillar.” C, Bea — “you saw no face and couldn’t see the door.”",
+      "D, C7 — “16:12 Sol rounds bend in long black coat, hood down. 16:13 Sol in. 16:14 Sol out.” C8 — “I stood between the bridge flats”."
+    ],
+    "reason": "Mae’s 16:03 exit permits the 16:04 meeting and 16:05 stage arrival. Ren’s 16:06 exit permits the 16:08 return. Sol can depart at 16:11 and return at 16:16 with a minute inside. The teacher’s close view, Sol’s partially obstructed rail view and Ivo and Bea’s distant booth views fit the layout and the camera’s separate coverage.",
+    "failure_type": "none",
+    "severity": "none"
+  },
+  {
+    "id": "B3.5",
+    "score": 1,
+    "max": 1,
+    "evidence": [
+      "A, cast — “Mae Bell | The Daughter” and “Ren Lake | The Double”. C, Mae — “Ren visited every Tuesday”. B, Knowledge boundaries, Mae — “Depends on Ren’s discretion.”",
+      "C, Ren — “Sol has coached you after school and quietly let three paid lessons go unpaid.” C, Sol — “You’ve been teaching Ren for next to nothing.” B, Ren — “Owes Sol coaching fees.”",
+      "C, Ivo — “You promised to switch off automatic printing.” B, Ivo — “Promised Bea economy.” C, Bea — “guaranteed the refund fund out of your holiday savings.” E — “Bea had guaranteed refunds personally”."
+    ],
+    "reason": "The cast, all five private roles, DM relationship notes and reveal are compatible on the performers’ trust and rivalry, coaching debt, economy promise and personal guarantee. Ivo breaking the promise is expressly part of the account.",
+    "failure_type": "none",
+    "severity": "none"
+  },
+  {
+    "id": "B3.6",
+    "score": 0,
+    "max": 1,
+    "evidence": [
+      "D, C4, Bea’s 16:12 message — “Ren’s gone down to props again.”",
+      "B, Fixed record F3 — “Mae meets Ren coming to fetch a spare collar.” B, Knowledge boundaries, Bea — “F4–5 from booth” and “Sincerely mistakes Sol for Ren.”",
+      "C, Bea — “At 16:12 the side window gave you a glimpse of a black coat swinging round the bend.” D, C7, released in round 3 — “16:05 Ren in. 16:06 Ren out with folded white collar.”",
+      "B, Knowledge boundaries, Mae, Ren, Sol and Ivo — “F2–4 firsthand”, “F3–4 firsthand”, “F4–6 firsthand”, “F1 firsthand, F4 from above.”"
+    ],
+    "reason": "The five booklets and DM notes source the direct memories, authorized denials and mistaken coat identification. But “again” implies Bea already knew of Ren’s first trip. F3, the knowledge table, Bea’s booklet and C4 give no earlier sighting or report to Bea, and C7 arrives later. This lends her message a small unsupported suggestion of prior knowledge without preventing correction.",
+    "failure_type": "knowledge",
+    "severity": "minor"
+  },
+  {
+    "id": "B3.7",
+    "score": 0,
+    "max": 1,
+    "evidence": [
+      "B, Fixed record F1 — “seats the blank list and leaves.” C, Ivo — “You seated a fresh blank sheet and left for the booth.”",
+      "D, C6 — “Baseline seated. Bridge key already entered. Candle line empty. Exit unchanged.” D, C1 and C2 — “Bridge key / SOL HART”.",
+      "B, Evidence ledger — “Every card is public and compulsory.” B, round 3 — “Give C6 and C7 together. After six minutes give C8 and C9”."
+    ],
+    "reason": "The schedule, ledger and C1–C9 agree on recipients and timing, and E tracks the candle entries. The starting sheet’s content differs. Ivo and F1 describe a blank sheet, while the verified baseline already contains a loan that names Sol on both prints. This could distract players tracing Sol’s earlier access, though the candle line is consistently empty at baseline.",
+    "failure_type": "contradiction",
+    "severity": "minor"
+  },
+  {
+    "id": "B4.1",
+    "score": 1,
+    "max": 1,
+    "evidence": [
+      "B, Running the room — “Public cards remain open to all” and “Never confirm an early solution or skip a card.” B, Evidence ledger — “read the entire card aloud at its release”.",
+      "B, rounds 1–4 — “Release C1–C3”, “Release C4 and C5”, “Give C6 and C7 together”, “After six minutes give C8 and C9”, then “Collect findings, then both votes below.”",
+      "D, C7 — “Mae out carrying silver-tipped pillar” and “16:13 Sol in. 16:14 Sol out.” C8 — “Mae passed the pillar to Ren.” C9 — “If I put Ren on the loan sheet they’ll have to vote.”"
+    ],
+    "reason": "All nine releases coexist before findings and votes. Without Mae, C6–C8 establish collection and transfer. Without Ren, C6–C8 establish the unchanged visit and lighting. Without Sol, C3, C6, C7 and C9 establish opportunity, method and intent. Without Ivo, C5–C6 establish settings and filing. Without Bea, C4 remains public and C7–C8 correct her sighting. Even simultaneous silence leaves a complete path.",
+    "failure_type": "none",
+    "severity": "none"
+  },
+  {
+    "id": "B4.2",
+    "score": 1,
+    "max": 1,
+    "evidence": [
+      "D, C6 and C7 — “16:03 Exit. Candle line now MAE BELL. Printed.” and “16:02 Mae in empty-handed. 16:03 Mae out carrying silver-tipped pillar.”",
+      "D, C8 and C3 — “At 16:09 Mae passed the pillar to Ren” and “The first flame consumes the silver.”",
+      "D, C6, C7 and C9 — “16:14 Exit. Candle line now REN LAKE”, “16:13 Sol in. 16:14 Sol out”, “Lifted a strip of white repair tape” and “they’ll have to vote.”",
+      "D, C5 and C6 — “whenever the image differs from the preceding capture”, “16:20 CLOSE. Feed complete.”"
+    ],
+    "reason": "Public observation plus the empty-room and single-door record identify the writer and collector. The teacher establishes the handoff and lighting. The later sole visitor, tape inspection, authenticated intention and C3’s automatic vote rule explain the deliberate change. The machine instructions and history account for both prints and the missing original. None of the four findings requires a private backstory or E.",
+    "failure_type": "none",
+    "severity": "none"
+  },
+  {
+    "id": "B4.3",
+    "score": 1,
+    "max": 1,
+    "evidence": [
+      "D, C4 — “Ren’s gone down to props again.” C3 — “A loan entry in the Double’s name automatically brings the question to a vote.”",
+      "D, C6 — “16:06 Exit. No difference.” C8 — “Both players stayed with me on the bridge until we cleared at 16:20.”",
+      "D, C7 — “Faces checked at the classroom door” and “16:12 Sol rounds bend in long black coat”. C9 — “If I put Ren on the loan sheet they’ll have to vote.”"
+    ],
+    "reason": "Ren has the clearest personal incentive and an apparent second trip. The first visit left the record unchanged, and the teacher places Ren onstage throughout the later change. The face check and memo independently point to Sol, excluding a self-serving edit by Ren.",
+    "failure_type": "none",
+    "severity": "none"
+  },
+  {
+    "id": "B4.4",
+    "score": 1,
+    "max": 1,
+    "evidence": [
+      "E, second paragraph — “The coffee ring belongs to the copy. The missing triangle belongs to the original (C1, C2, C9).”",
+      "E, third and fourth paragraphs — “That visit changed nothing (C6, C7)” and “Bea saw a coat. Ren stayed on the bridge.”",
+      "E, third and fifth paragraphs — “That act already qualified Ren for a review”, “The loan entry would compel a vote (C3)” and “White tape left the ridge in C2”.",
+      "E, fifth paragraph — “At 16:14 the stand printed again. At 16:20 it filed the original exactly as designed (C5, C6).”"
+    ],
+    "reason": "E covers C1–C9. It distinguishes print marks from sheet damage, physical overlay from authorship, the limited coat sighting from the camera and teacher evidence, eligibility from compulsion, and routine filing from theft. Sol’s intent comes from the memo, while the timed occupancy and capture records substantiate the act.",
+    "failure_type": "none",
+    "severity": "none"
+  },
+  {
+    "id": "B4.5",
+    "score": 0,
+    "max": 1,
+    "evidence": [
+      "C, Bea — “You may say ‘I haven’t put a penny of my own at risk’” (inner quotation marks normalized) and “Ask for a job nomination in exchange.”",
+      "D, C3 — “A spoken ending entitles every ticket holder to a refund.” B, Running the room — “An authorised lie may be offered as recollection” and “The DM never certifies memories.”",
+      "B, round 4 — “Collect findings, then both votes below. Read E”. E — “Bea had guaranteed refunds personally and had reason to deny a financial interest.”",
+      "D, C6–C9 — “16:06 Exit. No difference”, “16:12 Sol rounds bend”, “Mae passed the pillar to Ren”, “Lifted a strip of white repair tape”."
+    ],
+    "reason": "C1–C9 let players test the apparent second visit, genuine correction, stolen original and Mae, Ren, Sol and Ivo’s possible denials. Bea’s permitted claim of financial neutrality is an exception. C3 establishes refunds but no personal guarantor. No other booklet, public card or pre-vote procedure supplies a counter if Bea maintains the lie. The reveal comes too late to assess her bargaining interest, though the incident remains solvable.",
+    "failure_type": "access",
+    "severity": "minor"
+  },
+  {
+    "id": "B5.1",
+    "score": 1,
+    "max": 1,
+    "evidence": [
+      "C, Mae — “You pushed the candle into Ren’s hands.” C, Ren — “you saw Mae carrying the candle with its silver cap intact.”",
+      "C, Sol — “You wrote REN LAKE on white repair tape” and “You suspect Ivo has been making copies by hand.”",
+      "C, Ivo — “You know the stand prints on altered departures and files at close.” C, Bea — “you saw no face and couldn’t see the door.”"
+    ],
+    "reason": "Mae can explain the substitution, Ren can support collection before first use, Sol can identify the edit and its purpose, Ivo can explain duplication, and Bea can qualify the identification that bears on blame and casting. Neither actor saw the edit, Sol missed the exchange and lacks the printing explanation, and neither booth witness saw the writing. No booklet solves all four findings.",
+    "failure_type": "none",
+    "severity": "none"
+  },
+  {
+    "id": "B5.2",
+    "score": 1,
+    "max": 1,
+    "evidence": [
+      "C, Mae and Ren — “Offer your job vote in exchange for support” and “ask Mae to endorse your voice first.”",
+      "C, Sol — “Offer your account of the lighting in return for a job nomination for your pupil.”",
+      "C, Ivo and Bea — “ask for a nomination on the strength of your record keeping” and “Your support could put either singer over the line.”",
+      "B, Findings, votes and scoring — “one other player’s character”, “unique highest positive nominee”, “Ivo needs a clear finding and at least one job vote for Ivo.”"
+    ],
+    "reason": "Mae and Ren can each vote for themselves and bargain for two allies. Sol can nominate Ren and solicit a second nomination to secure a lead. Ivo can explain the mechanism to secure a clear finding and win one other voter. Bea can help form a solo majority and trade that support for a leading nomination. These objectives are separately reachable under the self-nomination restriction.",
+    "failure_type": "none",
+    "severity": "none"
+  },
+  {
+    "id": "B5.3",
+    "score": 1,
+    "max": 1,
+    "evidence": [
+      "C, Mae to Ren — “What did you go down there for after you saw I had the light?” C, Ren to Sol — “Could you see my face when the match caught?”",
+      "C, Sol to Ivo — “How often do you make a copy?” C, Ivo to Bea — “Did you actually see anyone go through that door?”",
+      "C, Bea to Mae — “Where was Ren two minutes after the flame went up?”"
+    ],
+    "reason": "Mae needs Ren’s discretion and support. Ren needs Sol to corroborate the cue and can seek Mae’s endorsement. Sol needs Ivo to explain exposure of the edit and can bargain for Ren’s job. Ivo can test Bea’s sighting while deciding whether to admit breaking the printing promise. Bea needs Mae to check the sighting and can trade casting support to protect her finances.",
+    "failure_type": "none",
+    "severity": "none"
+  },
+  {
+    "id": "B5.4",
+    "score": 1,
+    "max": 1,
+    "evidence": [
+      "D, C2–C4 — “A pale straight ridge runs just under REN LAKE”, “automatically brings the question to a vote”, “Ren’s gone down to props again.”",
+      "C, Ivo — “You suspect the second paper records a genuine correction.” C, Sol — “I only went for a collar”.",
+      "B, rounds 2 and 3 — “Give everyone a turn to question a witness” and “give each accused person a full minute uninterrupted to answer.”",
+      "D, C7 and C9 — “16:13 Sol in. 16:14 Sol out.” and “If I put Ren on the loan sheet they’ll have to vote.”"
+    ],
+    "reason": "Players can debate Ren engineering a vote, an attempted correction to credit the actual lighter, or intervention by Ren’s coach. Ren can dispute the booth sighting, and Sol can defend the visit as an errand before the final memo. The staged evidence permits challenge and defence before a vote.",
+    "failure_type": "none",
+    "severity": "none"
+  },
+  {
+    "id": "B5.5",
+    "score": 1,
+    "max": 1,
+    "evidence": [
+      "D, C4 — “Ren’s gone down to props again.” C7 — “16:12 Sol rounds bend in long black coat”. C8 — “Both players stayed with me on the bridge”.",
+      "B, round 3 — “Accounts opens, 18 minutes”, “After six minutes give C8 and C9” and “Have the players explain the two sheets in reverse order.”",
+      "B, round 4 — “Allow five minutes of open bargaining and final defences.”"
+    ],
+    "reason": "The footage and teacher report overturn the apparent return by Ren. The memo then changes the interpretation of Sol’s visit. The remainder of round 3 and opening of round 4 allow players to revise accusations, bargains and casting preferences.",
+    "failure_type": "none",
+    "severity": "none"
+  },
+  {
+    "id": "B6.1",
+    "score": 1,
+    "max": 1,
+    "evidence": [
+      "A, Read aloud — “The applause you can hear is rain on the tin roof of the covered walk.” B, Running the room — “Keep B and E private.”",
+      "C, Mae — “That is your only permitted lie” and “You succeed if Mae sings tonight.” D, C8 — “Round 3 · Everyone · Detach this line”.",
+      "E, heading — “Sealed solution — read after decisions”."
+    ],
+    "reason": "Across A–E, atmospheric narration, facilitator directions, five first-person-facing role instructions, public evidence and post-vote material have distinct cues. Short time-stamped accounts and repeated card identifiers make cross-checking straightforward.",
+    "failure_type": "none",
+    "severity": "none"
+  },
+  {
+    "id": "B6.2",
+    "score": 1,
+    "max": 1,
+    "evidence": [
+      "A, overview — “Only the Daughter gets to sing the last verse. Tonight a visiting director will be listening.”",
+      "C, Ren — “A week’s wages would settle that.” C, Bea — “You need the staged ending to keep the guarantee from being called.”",
+      "D, C9 — “Just once I want them to hear that last verse the way I hear it after school.”",
+      "B, reading and job outcomes — “At the ticket desk the refund queue begins” and “The theatre takes the club’s nominee for a week of paid work”."
+    ],
+    "reason": "The disputed record affects who gets heard tonight. Mae’s fear, Ren’s opportunity, Sol’s advocacy and Ivo’s record keeping drive the investigation. The paired votes carry the performance, debt, trust and refund stakes into concrete consequences.",
+    "failure_type": "none",
+    "severity": "none"
+  },
+  {
+    "id": "B6.3",
+    "score": 1,
+    "max": 1,
+    "evidence": [
+      "A, overview — “two girls in identical black coats”. D, C4 and C7 — “that long black coat” and “Sol rounds bend in long black coat”.",
+      "D, C1 and C2 — “tiny triangular bite” and “A pale straight ridge”. C9 — “Triangular loss at lower right” and “Underneath, in unbroken blue capitals, MAE BELL.”",
+      "D, C3 — “A loan entry in the Double’s name automatically brings the question to a vote.” C9 — “they’ll have to vote.”",
+      "D, C5 — “On each exit the door switch photographs the writing surface.” C6 — “Exit. No difference” and “CLOSE. Feed complete.”"
+    ],
+    "reason": "The indistinguishable coats prepare the witness reversal. Shared damage and the ridge anticipate one original with a covered name. The company agreement prepares Sol’s motive, and the manual prepares the timed print and filing reconstruction.",
+    "failure_type": "none",
+    "severity": "none"
+  }
+]

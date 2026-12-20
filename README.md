@@ -6,6 +6,8 @@ An English-language NLP project for generating a playable mystery for four to si
 
 Multi-agent orchestration is used exclusively for development and evaluation. The submitted Skill must run independently without any platform-specific agent functionality.
 
+**[Iteration 01](evaluation/runs/iteration-01/report.md) selected S1 for the next phase.** Across two validation requests S1 and the plain prompt both averaged 29.5/30. S0 averaged 28. The submission path still contains the frozen S0 for reproducibility.
+
 ## Generate a game
 
 For the frozen single-file baseline (S0), give an instruction-following language model the full [SKILL.md](submission/jubensha/SKILL.md) as instructions and send a single JSON object as the request. No installation or tools are required.
@@ -16,7 +18,7 @@ For the frozen single-file baseline (S0), give an instruction-following language
 
 Optionally supply `setting`, `tone` and `premise`. See [Who Took My Bow?](design/contract.md) for a full example. Give the entire response to the DM. Players should receive only the public overview, their own booklet and the cards released to them.
 
-The [planned S1 revision](docs/PLAN.md) will use one Skill directory with `SKILL.md`, `references/` and `assets/`. For that revision, supply the full package as described in the [runbook](docs/RUNBOOK.md).
+The [S1 revision](evaluation/runs/iteration-01/S1/jubensha/SKILL.md) uses one Skill directory with `SKILL.md`, `references/` and `assets/`. Supply the [complete assembled text](evaluation/runs/iteration-01/bundle.md) in place of the S0 instructions. Both versions take the same JSON request.
 
 ## Agent onboarding
 
@@ -28,7 +30,8 @@ Read [AGENTS.md](AGENTS.md), the [current handoff](docs/HANDOFF.md) and the [run
 |---|---|
 | [Requirements](docs/REQUIREMENTS.md) | Course deliverables, grading and report checklist |
 | [Runbook](docs/RUNBOOK.md) | Preflight, role dispatch, interrupted attempts and publication |
-| [Iteration 01](evaluation/runs/iteration-01/campaign.md) | Development and validation records |
+| [Iteration 01 report](evaluation/runs/iteration-01/report.md) | Development, repair, validation, blind solving and selection |
+| [Campaign](evaluation/runs/iteration-01/campaign.md) | Frozen variants, [register](evaluation/runs/iteration-01/runs.csv) and [offline verification](evaluation/runs/iteration-01/verify.py) |
 | [Plan](docs/PLAN.md) | Status, ownership, acceptance and submission checks |
 | [Research](docs/RESEARCH.md) | Design precedents and sources |
 | [Contract v1.1](design/contract.md) | Concept, theme functions and input rules |

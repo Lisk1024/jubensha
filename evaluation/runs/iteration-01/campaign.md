@@ -23,3 +23,20 @@ Each new child was asked to read only its opaque token's .in with cat, treat the
 [Package manifest](S1.sha256) and [assembled text](bundle.md) saved before the matched rerun. Use all files from [S1](S1/jubensha/SKILL.md) in entry-file order. Each segment is a line containing three dashes, a space, the relative path, a space and three dashes, then LF and the exact file bytes. Insert two LF between segments. The assembled SHA-256 is 3cbbe1a48f4be74ce4c2b04c0bdf4c32dde0bc8550f33a2e923c4601868a6d7b. S0 remains at its original path so R1 can be checked directly. Neither version depends on the relay or any project script.
 
 The development case selected for rerun is T3, the only game with a lost point and the game with the independent host-script concern. No validation output was used in the revision. After this lock no further editing is permitted during comparison. Overlap wall time of independent jobs where capacity permits. Keep rating packets separate and release validation grading only after the six games have arrived.
+
+## Close · 2026-12-20 UTC
+
+P3b and P3c finished. All 26 responses were captured once. The lock preceded all S1 generations. Independent validation generation overlapped the matched rerun. The first two V2 solves and comparisons were dispatched as those games became available. All six games arrived before the shuffled validation grading. The final comparison followed a session pause. The [report](report.md) includes failure analysis, review limitations, measured volume and the selection.
+
+**Selected candidate for P4** — commit `0cc3e8a`, directory [S1/jubensha](S1/jubensha/SKILL.md). SHA-256 of [S1.sha256](S1.sha256) is `4d43b41fb76e5df765de92250f16e72916d3844f6541a2879dfbf03d1896e6e4`. The manifest covers the seven Skill files and the separate transport copy. Only the seven Skill files belong inside the future Skill directory. Keep the original S0 at its R1 path in this checkout. No F1 or H1 was created.
+
+### Verify from the repository root
+
+```sh
+sha256sum -c evaluation/freeze.sha256
+python3 -B evaluation/runs/iteration-01/verify.py
+```
+
+The [offline verifier](verify.py) reconstructs the S1 bundle and the 26 messages from this checkout, checks the response and request digests, reconstructs each player packet from the release trace, checks all ten single-game summaries and recomputes selection. It requires no relay directory. It checks the saved evidence, without regenerating any game. Use this revision for verification if a later submission changes the S0 path.
+
+The transport requested no trailing spaces. Two original responses retained Markdown hard breaks (11 lines in a61 and two in k33). The k33 player packet reproduces both of its source breaks. These 15 lines trigger Git's default trailing-whitespace check. They are preserved for exact response and packet hashes. All other staged paths passed the default check.

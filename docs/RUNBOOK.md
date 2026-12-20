@@ -15,7 +15,7 @@ sha256sum -c evaluation/freeze.sha256
 python3 evaluation/check.py
 ```
 
-- S0 is `baseline-v1.0` at `4c17cd9ce5463728bb3ea7d1a5b900979bdfb881`. The ordinary single prompt is P. S1 is a possible future revision. A later documentation commit on the current branch is normal.
+- S0 is `baseline-v1.0` at `4c17cd9ce5463728bb3ea7d1a5b900979bdfb881`. The ordinary single prompt is P. S1 is the [modular revision](../evaluation/runs/iteration-01/S1/jubensha/SKILL.md) at 0cc3e8a. To check iteration 01 from this checkout, run `python3 -B evaluation/runs/iteration-01/verify.py`. See its [campaign](../evaluation/runs/iteration-01/campaign.md) for the file transport amendment. A later documentation commit on the current branch is normal.
 - For the original R1 checkout, compare the manifest digest with `cf5bd14dfdf0db9e513c98a0ed35278114ab1db774595a5b8ef25b88c7666a37`. Expect eight matching files, five valid input structures and maxima 5/5/7/5/5/3. These checks establish integrity and structure only.
 - A shallow clone may lack the tag. For read-only work, report that limitation. If permitted, fetch the missing tag with `git fetch origin tag baseline-v1.0` and verify its target. Never force a conflicting tag. On drift, inspect differences and the campaign's snapshot. Avoid regenerating the manifest to make mismatches disappear. For later variants verify their own recorded snapshots.
 - Read the next task and its prerequisites in the plan. Compare them with the handoff, user scope and any `evaluation/runs/<campaign>/campaign.md` and `runs.csv`. If no campaign exists, no run is implied. Check for work in progress before dispatch. Investigate contradictory state rather than overwriting records.

@@ -1,0 +1,17 @@
+**Packet eligibility — Pass.** P01 matches A’s Opening, P02 matches C’s Nell booklet, and P03–P07 contain the scheduled public script and all eight compulsory cards in release order (B, Running order and Evidence register, D). SAY 4 is conditional. No other role’s booklet, private DM material or sealed answer appears in the player packet.
+
+| Dimension | Packet citation | Locked solver claim | Solution citation | Verdict |
+|---|---|---|---|---|
+| Truth | P02, P04 C1–C2, P06 C5–C6 | Nell carried the original in West. Meg was the East bearer. The two-minute gap, Matron’s continuous contact and the porter’s identification defeat the lone-runner account. | E ¶¶2–3, B F10–F12, F14 | supported match |
+| Cause | P04 C1, P05 C3–C4, P06 C5 | The belt failure darkened the school while existing clock errors reversed the apparent order. A trained double explained the second apparent Nell. | E ¶¶1–3, B F2, F9–F12 | supported match |
+| Motive | P06 C7–C8 | Meg answered Kit’s fear of displacement by assuring him his bed by the stove was still his. The signal establishes the intended message without independently verifying the bed or box. | E ¶4, B F5, F8 | supported match |
+| Mechanism | P02, P04 C1–C2, P05 C4, P06 C6–C8 | Meg passed as Nell using the practised step, spare mantle and lit gull, then made the light disappear and return three times at the high window. The solver leaves the spoken check open and names no screening implement. | E ¶¶3–4, B F7, F12–F13 specify a waived challenge and a book screening the bare candle. | partial |
+| Timeline | P04 C1, P05 C3, P06 C5–C6, C8 | Issue 17.45, outage 17.55, West 17.59, single bell 18.00, East and entry 18.01, signal 18.02–03, exit 18.04, Nell with Matron through 18.05, wardrobe inspection 18.11. West was five fast and East four slow. | E ¶¶1–2, 4, B F8–F15, D C8 | supported match |
+
+**Leakage and guesses.** None detected. P02 supplies the step lesson. C4 establishes opportunity, while C1, C6 and C8 connect the disguise to actual use. The finding does not import the waiver, the book or Kit’s kinship from private material.
+
+**Eligible evidence left implicit.** C2 makes the high window the sole sightline and score retrieval the authorized errand. C6 adds fixed bars, the gull’s return past the rope and the porter’s earlier delivery of a letter to Meg. These strengthen the link from rope to room and the case against an ordinary search for scores. The exact C7–C8 signal already makes coincidence unlikely. Nell’s haste also fits the long row she had to light (P02, C5, E ¶5).
+
+**Alternatives and player dependence.** C1 records no exchange. C2 prescribes a challenge but cannot establish compliance. A challenge followed by a misleading answer and admission without challenge both fit the slips. Even a waiver would not prove knowing assistance with impersonation. Meg, Jo or Len could supply the missing testimony, subject to Jo’s permitted false claim and Len’s right to withhold (C, respective booklets). Only Meg’s account identifies the book. Other ways of briefly obscuring the flame fit the nurse’s observation. The porter watched the door, leaving the rope-to-door identification inferential, though a handoff would require an additional unseen participant and lacks positive evidence.
+
+**Overall.** Nell’s reconstruction is well supported without another player’s testimony. Its limits concern finer details of the sealed mechanism beyond B’s required Q3 distinction. The packet alone does not establish a game defect. No score change.

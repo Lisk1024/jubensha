@@ -1,0 +1,379 @@
+[
+  {
+    "id": "B1.1",
+    "score": 1,
+    "max": 1,
+    "evidence": [
+      "D, C4 identifies the stage substitute as “Meg Orr, her Double.”",
+      "D, C2 says “Beyond the rope the passage ends at the old classroom.”",
+      "D, C2 explains the red bird appears “when the candle burns.” C, Meg describes passing “a book across the fire three times.”"
+    ],
+    "reason": "Players encounter all three items in identifying the visitor, tracing her destination and reconstructing her signal.",
+    "failure_type": "none",
+    "severity": "none"
+  },
+  {
+    "id": "B1.2",
+    "score": 1,
+    "max": 1,
+    "evidence": [
+      "D, C2 places the room at the passage end and specifies “Only its high window clears the sea wall towards the cottage.”",
+      "D, C6 puts the porter “facing its only door” with “One entry” and “One exit”."
+    ],
+    "reason": "Meg must pass the rope to reach the one window visible to Kit. The terminal room also lets the porter connect the departing girl's face to the hooded arrival.",
+    "failure_type": "none",
+    "severity": "none"
+  },
+  {
+    "id": "B1.3",
+    "score": 1,
+    "max": 1,
+    "evidence": [
+      "C, Jo sees “a gull burning red under a bent chin and lifted the rope.”",
+      "D, C8 records “Went dark and came back three times” and “fresh soft wax in socket.”"
+    ],
+    "reason": "Burning the candle produces the apparent credential, supplies the light for the reply and leaves physical evidence of use.",
+    "failure_type": "none",
+    "severity": "none"
+  },
+  {
+    "id": "B1.4",
+    "score": 1,
+    "max": 1,
+    "evidence": [
+      "C, Nell says “you taught Meg the little dragging step”.",
+      "D, C4 records “Silent exchange passed without detection by the front row.” D, C1 describes the East bearer by “head down, dragging step.”"
+    ],
+    "reason": "The theatrical Double has the training and duplicate kit to be mistaken for Nell at the rope.",
+    "failure_type": "none",
+    "severity": "none"
+  },
+  {
+    "id": "B1.5",
+    "score": 1,
+    "max": 1,
+    "evidence": [
+      "D, C4 gives the Double a “duplicate mantle” and a “second gull”.",
+      "D, C2 locates the terminal room's sole view “towards the cottage”. D, C6 records “Fixed bars on the high casement.”",
+      "D, C2 requires “the burning gull”. D, C7 requests “show a light after the supper bell and hide it three times”."
+    ],
+    "reason": "Removing the Double loses the source of a convincing second Nell. Removing the end classroom loses the established viewing point and the closed route connecting entry to exit. Removing the candle disables both the gull pass and the coded blackout reply. Each removal independently breaks a link.",
+    "failure_type": "none",
+    "severity": "none"
+  },
+  {
+    "id": "B2.1",
+    "score": 1,
+    "max": 1,
+    "evidence": [
+      "A, header states “Six players and a separate DM.”",
+      "B, Running order says “Give each singer only their matching C booklet”. C supplies Nell Vale, Meg Orr, Ruth Bell, Ivo Dale, Jo Finch and Len Gray, each with a private account and “You succeed if” condition."
+    ],
+    "reason": "The six public duties each have a separate playable character, with the guide assigned to an additional moderator.",
+    "failure_type": "none",
+    "severity": "none"
+  },
+  {
+    "id": "B2.2",
+    "score": 1,
+    "max": 1,
+    "evidence": [
+      "A, header gives “St Bride's Residential School, a remote island off the Scottish coast, 21 December 1932.”",
+      "A, Opening sets the “Christmas boat” and the “senior choir”. D, C3 notes “drive belt parted at old splice” and “Both hall clocks spring driven.”"
+    ],
+    "reason": "The resident pupils' choir duties, dependence on a sailing and period lighting and timekeeping fit the requested school, island and year.",
+    "failure_type": "none",
+    "severity": "none"
+  },
+  {
+    "id": "B2.3",
+    "score": 1,
+    "max": 1,
+    "evidence": [
+      "A, Opening says “The dynamo failed just before supper” and “two of you saw Nell Vale carrying a lighted candle down the west aisle. Two others saw her carrying one at the east barrier.”",
+      "A, Opening continues “West puts her there before the supper bell, East after it. According to the clock faces, East saw her first.” It asks “How can both reports stand?”",
+      "A, Opening puts “the duty books beside your cold tea.” B, second outcome leaves “the windows open until the boat has gone.”"
+    ],
+    "reason": "The English opening enacts every requested sighting, clock and bell condition. Quiet suspicion over the keys and small details of waiting and loss sustain restrained, melancholy suspense across the script, booklets and outcomes.",
+    "failure_type": "none",
+    "severity": "none"
+  },
+  {
+    "id": "B2.4",
+    "score": 1,
+    "max": 1,
+    "evidence": [
+      "A, Opening gives the choice of audiences. B, Running order says “Cut D into cards” and schedules C1–2 at 8, C3–4 at 18 and C5–8 at 30 before SAY 6 and collection at 42–50.",
+      "B, SAY 6 states “Four matching correct answers establish a finding on each question” and “Two sponsors print each dedication.” B, 50–58 provides four required findings and says “Never pool fragments.”",
+      "B, outcomes give “East has four or more votes” and “Otherwise, including total silence”. B, scoring says “Require both conditions in each row, regardless of personal vote.”"
+    ],
+    "reason": "Setup, timed evidence, individual answers and independent outcome counts are runnable. With four East votes and two sponsors apiece for Names, Beds and Thanks, Meg, Ruth, Jo and Len succeed. With a 3–3 tie and the same sponsorship, Chapel wins and Nell, Ruth, Ivo and Len succeed. All blanks leave all findings unresolved, Chapel booked, no lines printed and no successful singer. These routes cover the six cast rows and both readings.",
+    "failure_type": "none",
+    "severity": "none"
+  },
+  {
+    "id": "B2.5",
+    "score": 1,
+    "max": 1,
+    "evidence": [
+      "D, C1–4 supply the two slips, “No other crossing remains”, “One supper stroke at 18.00” and the duplicate costume record. D, C5–8 supply the vigil, door watch, letter and call.",
+      "E, paragraphs 1–4 explain “The broken belt took the lights”, “Nell stayed at the rail”, “Meg carried the working stage gull” and “Meg wanted Kit to know that his bed by the stove was waiting.”"
+    ],
+    "reason": "The eight readable exhibits and keyed reconstruction give the blackout cause, true order, mistaken identification, means of entry and purpose and execution of the reply.",
+    "failure_type": "none",
+    "severity": "none"
+  },
+  {
+    "id": "B3.1",
+    "score": 1,
+    "max": 1,
+    "evidence": [
+      "B, Truth says “Meg passed for Nell in East” and “The power failure was accidental.” D, C3 records the failed splice.",
+      "C, Nell says “You never went east.” C, Meg says “passed Jo and Len a minute later in Nell's step.” C, Ruth and Ivo describe partial West views, while Jo and Len describe the gull and step, captured in D, C1 as “Nell Vale” in both places.",
+      "E identifies “the Double” at the rope. B, 50–58 directs “Read E” before selecting either outcome."
+    ],
+    "reason": "All six accounts fit the single staged likeness and genuine West vigil. The paired reports record the witnesses' impressions. Both venue results retain the same girls, purpose and accidental outage even if the players establish no findings.",
+    "failure_type": "none",
+    "severity": "none"
+  },
+  {
+    "id": "B3.2",
+    "score": 1,
+    "max": 1,
+    "evidence": [
+      "D, C7 asks for a light “If it's still mine”. C, Meg says “You made that bed yourself yesterday.”",
+      "D, C2 says “Keep East shut after lessons except to Nell Vale” and identifies the only window clearing the wall.",
+      "B, F8 records Meg “intending to signal at supper” before F9's belt failure. E says “There was a long row of candles to light.”"
+    ],
+    "reason": "Meg has a reason to reassure Kit at the requested time and to impersonate the sole authorised pupil to reach the window. The errand can be planned before the accidental outage. Nell's own duty explains her haste.",
+    "failure_type": "none",
+    "severity": "none"
+  },
+  {
+    "id": "B3.3",
+    "score": 1,
+    "max": 1,
+    "evidence": [
+      "B, F1–8 and C, six booklets place the loss in October, rehearsal “on the twelfth”, card on the eighteenth, note that afternoon, solo offer at four, waiver at 17.40 and lamps at 17.45.",
+      "D, C1 gives West “Dial 6.04. Bell afterwards at 6.05” and East “Bell at 5.56” then “5.57”. C3 gives “West gains five minutes on the reading, East lacks four.”",
+      "B, F9–15 and D, C3, C5–8 give outage 17.55, vigil through 18.05, entry 18.01, signal 18.02–03, exit 18.04, watch through 18.06, call 18.09 and inspection 18.11. E states “a journey allowed only two”."
+    ],
+    "reason": "Across the register, all six memories, dated exhibits and reveal, subtracting five in West and adding four in East yields 17.59 and 18.01 around the same 18.00 stroke. The reply fits inside the visit and the returns precede collection. The guide pauses fiction during table discussion.",
+    "failure_type": "none",
+    "severity": "none"
+  },
+  {
+    "id": "B3.4",
+    "score": 1,
+    "max": 1,
+    "evidence": [
+      "D, C2 gives “ten minutes walking” and a four-minute trial, consistent with B, Truth. D, C1 says “Screen hides rail.” C, Ruth loses the girl “behind the screen”, and C5 puts Matron on the other side.",
+      "C, Jo and Len see the bearer at the rope, with Len seeing “nothing inside the classroom.” D, C6 places the porter in “the map recess facing its only door”. C8 locates the light in “the high schoolroom pane.”"
+    ],
+    "reason": "Checking both girls' routes, both pairs, Matron, the porter and cottage observers shows no required crossing. The two-minute gap defeats a runner. West's screen and East's hood, recess and elevated window allow the different observations without giving anyone an impossible view.",
+    "failure_type": "none",
+    "severity": "none"
+  },
+  {
+    "id": "B3.5",
+    "score": 1,
+    "max": 1,
+    "evidence": [
+      "B, F1 and C, Ruth and Ivo agree that Ivo promised “the wind for the hymn”. F6 and C, Nell and Ruth agree she “refused through tears”.",
+      "B, F2 and C, Meg describe “Nell taught you to walk as her Double.” B, Truth names “her little brother Kit”, also identified in C, Meg and D, C7's “Your Kit”.",
+      "B, F3 and F7 match C, Jo and Len on May, the “promise to try” and their decision that “a burning gull would do.”"
+    ],
+    "reason": "The six booklets and DM record agree on the family ties, stage identities, solo offer, hymn and music promises and joint waiver. Ivo's possible denial is explicitly a permitted lie.",
+    "failure_type": "none",
+    "severity": "none"
+  },
+  {
+    "id": "B3.6",
+    "score": 1,
+    "max": 1,
+    "evidence": [
+      "B, F2, F5–7 and F8–14 source the six roles' knowledge in rehearsal, private exchanges and direct duty observations. C, Meg says “You do not know if Kit saw, or where Nell was.” C, Len says “You suspect a substitution.”",
+      "B, Cast register permits Meg to “deny wearing mantle”, Ivo to “deny promise” and Jo to “claim challenge”. Their C booklets allow those claims, while F8–14, F1 and F7 give the actual acts.",
+      "D, C1 reports “Nell Vale” in East on step and light. B, F12 says “Pair see step and gull.” C, Ruth wonders about running. E explains Nell's haste and the imitation."
+    ],
+    "reason": "Nell's training, Meg's note, Ruth and Ivo's memories and Jo and Len's agreement and observations all precede their use. Later independent confirmation comes from the cards. The guide identifies the available lies, mistaken identification and speculative journey, with no unexplained foreknowledge.",
+    "failure_type": "none",
+    "severity": "none"
+  },
+  {
+    "id": "B3.7",
+    "score": 1,
+    "max": 1,
+    "evidence": [
+      "B, Evidence register says “All releases compulsory.” Its C1–2, C3–4 and C5–8 rows match the 8, 18 and 30 minute Running order and D's respective “Round 1”, “Round 2” and “Round 3” cards for “Everyone”.",
+      "C, Meg says “You slipped his note inside the wardrobe book” and “returned the kit.” B, F5, F14–15 and D, C7–8 give the same daybook and second gull “on bench”.",
+      "E cites C1 and C3 for clock errors, C2 for travel, C5–6 for identification, C4 and C8 for the prop and C7–8 for the signal."
+    ],
+    "reason": "All eight cards have matching contents, rounds, public recipients and uses. The paired slips, official records, personal letter and returned props fit the private witnesses' access and subsequent collection.",
+    "failure_type": "none",
+    "severity": "none"
+  },
+  {
+    "id": "B4.1",
+    "score": 1,
+    "max": 1,
+    "evidence": [
+      "B, Evidence register directs “Place cards together face up and leave them there.” B, Running order gives C1–2 at 8, C3–4 at 18, C5–8 at 30 and lock after SAY 6 at 42–50.",
+      "D, C1 supplies both reports, C2 the sole route and pass, C3 the common stroke, C4 the stage switch, C5–6 the two identities, C7 the code and C8 the observed answer and used kit."
+    ],
+    "reason": "One ordinary run combines everything before commitment. Withhold Nell and C5 supplies her vigil. Withhold Meg and C4, C6–8 give role, visit, motive and signal. Withhold Ruth or Ivo individually and C1, C3 and C5 retain the West timing and identity. Withhold Jo and C1–2 retain the accepted visual sign and passage. Withhold Len and C4, C6 and C8 retain the costume link and identification. The scored third answer requires the costume, burning pass and three signals, so no confession of the waiver is needed.",
+    "failure_type": "none",
+    "severity": "none"
+  },
+  {
+    "id": "B4.2",
+    "score": 1,
+    "max": 1,
+    "evidence": [
+      "B, required findings 1–4 include “Double's costume and burning gull pass, three screened light signals” and “Reassure Kit his bed or place remains”.",
+      "D, C1–3 give offsets, one bell, a parted belt, a four-minute minimum and “Look for the burning gull”. C4 says “Both shades take a real candle.” C5–6 identify Nell and Meg. C7 asks to “hide it three times” and C8 counts three returns and records fresh wax.",
+      "C, Meg says “Neither challenged you.” C, Jo and Len independently know the waiver. B, SAY 1 permits disclosure."
+    ],
+    "reason": "Players can derive the clock reversal, accidental darkness, separate bearers, convincing stage credential and requested reply from the shared observations. The orders alone cannot establish compliance or its absence. The exact waiver and use of a book have player witnesses and neither detail is indispensable to the scored reconstruction.",
+    "failure_type": "none",
+    "severity": "none"
+  },
+  {
+    "id": "B4.3",
+    "score": 1,
+    "max": 1,
+    "evidence": [
+      "C, Ruth says “you wondered whether she meant to run somewhere.” D, C1 and C3 give sightings one minute either side of “One supper stroke at 18.00”.",
+      "D, C2 records “four minutes in the November trial. No other crossing remains.” C5 keeps Nell “shoulder against mine” through 18.05. C6 reports “One entry” and recognises Meg on exit."
+    ],
+    "reason": "A hurried Nell travelling between wings despite confusing clocks has only two minutes for a four-minute minimum. Even a challenge to that speed estimate fails against the overlapping vigil and continuous watch of the empty, single-door room identifying Meg.",
+    "failure_type": "none",
+    "severity": "none"
+  },
+  {
+    "id": "B4.4",
+    "score": 1,
+    "max": 1,
+    "evidence": [
+      "E, paragraphs 1–2 distinguish “the same stroke” from dial errors and connect “an empty room” to the watched exit, using D, C1–3 and C5–6.",
+      "E, paragraph 3 says “The loose lining and fresh wax fit its use that evening” and explains the captain's incentive. C, Jo confirms “spare the bearer the spoken challenge.”",
+      "E, paragraphs 4–5 give “His request and the nurse's count agree” and “a long row of candles to light.” D, C2, C4 and C7–8 supply the window, stage precedent, request and response. C, Meg describes the book."
+    ],
+    "reason": "The explanation covers all eight exhibits and the private haste, lining and waiver details. Close observation establishes identity, the kit corroborates imitation, and the letter gives meaning to light intervals the nurse could only observe. Meg's own account supplies the precise screening method.",
+    "failure_type": "none",
+    "severity": "none"
+  },
+  {
+    "id": "B4.5",
+    "score": 1,
+    "max": 1,
+    "evidence": [
+      "D, C1's reversed readings and duplicate “Nell Vale” meet C3's stable errors, C2's route and C5–6's close sightings. C5 describes lighting “the row” after Ruth saw haste.",
+      "D, C2's “retrieval of chapel scores” and C4's differing paint “Under house lights” can be tested against the outage, C7's code and C8's counted light and wax.",
+      "C, Meg may deny the mantle, Jo may claim “I gave the spoken challenge” and Ivo may say “I made Ruth no promise”. C, Len recalls the thread and waiver, Meg witnessed no challenge and Ruth heard the promise. B, SAY 5 permits “defence, corrections or silence.”"
+    ],
+    "reason": "The timing, runner, apparent authorisation, costume differences and innocent errand all have pre-lock checks. The three permitted falsehoods have contrary witnesses or physical corroboration available for challenge. Resolving the personal promise is unnecessary to identify either bearer.",
+    "failure_type": "none",
+    "severity": "none"
+  },
+  {
+    "id": "B5.1",
+    "score": 1,
+    "max": 1,
+    "evidence": [
+      "C, Nell has her vigil and step lesson. C, Meg knows the errand but says “You do not know if Kit saw, or where Nell was.”",
+      "C, Ruth offers “your memory of the pace”. C, Ivo remembers the “familiar shuffle” and stage change.",
+      "C, Jo knows why she “lifted the rope”. C, Len spots “a loose pale thread” and its rehearsal match."
+    ],
+    "reason": "Nell can challenge travel, Meg explain the signal, Ruth suggest a runner, Ivo compare gaits, Jo explain entry and Len test substitution. None has both wings' verified identities, calibrated times and the errand's confirmation at opening.",
+    "failure_type": "none",
+    "severity": "none"
+  },
+  {
+    "id": "B5.2",
+    "score": 1,
+    "max": 1,
+    "evidence": [
+      "C, six success lines and B, Cast register give Nell “Chapel and Names”, Meg “East and Beds”, Ruth “Names and Thanks”, Ivo “Chapel and Thanks”, Jo “East and Thanks” and Len “Beds and Names”.",
+      "B, SAY 1 allows “one” sponsorship per singer. SAY 6 says “Four votes carry East” and “Two sponsors print each dedication.”"
+    ],
+    "reason": "Each venue seeker can swing a 3–3 split versus four East votes and supply the second signature for their line. Ruth and Len can each bargain for a pair on one desired line and decide whether to complete the other pair. Six signatures permit all three lines and either venue is reachable.",
+    "failure_type": "none",
+    "severity": "none"
+  },
+  {
+    "id": "B5.3",
+    "score": 1,
+    "max": 1,
+    "evidence": [
+      "C, Nell asks Meg “Where did we put the other gull?” and can protect Ruth's confidence. Meg asks Len “Has anyone heard from the cottage?” while risking “your one good school reference.”",
+      "C, Ruth asks Ivo “Will you keep your October promise?” Ivo seeks credit and asks Jo “What did your dial say on the stroke?”",
+      "C, Jo asks Nell “What did you hear at the rope?” with her stripe at stake. Len asks Meg “Did you ever mend that lining?” and can protect Jo."
+    ],
+    "reason": "Each singer has a named interlocutor and a reason to trade specific observations, seek reassurance or manage the cost of disclosure. The linked promises and dedications also give Ruth, Ivo, Jo and Len bargaining interests beyond identification.",
+    "failure_type": "none",
+    "severity": "none"
+  },
+  {
+    "id": "B5.4",
+    "score": 1,
+    "max": 1,
+    "evidence": [
+      "D, C1 names Nell twice. C, Ruth recalls speed, and C, Jo says “You took the sign for permission.” D, C4 instead reports a “Silent exchange” and a second working shade.",
+      "B, SAY 2 invites comparisons at minute 8. SAY 3 asks for “two explanations that differ about the journey” with witness questions and replies. C5–6 arrive at 30, followed by SAY 5 defences."
+    ],
+    "reason": "The reports, haste and authorisation initially support one traveller if the clocks or bell reports mislead. The stage switch supports two bearers, with either partial sighting initially open to challenge. Calibration and travel constraints weaken the runner, and the close witnesses settle which wing had the substitute. Players have time to argue both before lock.",
+    "failure_type": "none",
+    "severity": "none"
+  },
+  {
+    "id": "B5.5",
+    "score": 1,
+    "max": 1,
+    "evidence": [
+      "D, C2 offers “retrieval of chapel scores”. D, C7 asks for three interruptions and C8 reports “Went dark and came back three times.”",
+      "B, 30–42 schedules “Six minutes open discussion, then one minute per singer” before the 42–50 bargains and writing."
+    ],
+    "reason": "The late letter and call turn an apparent duty errand into a personal reassurance. Players can revise accusations and decide whether to back the watch or absent pupils before writing.",
+    "failure_type": "none",
+    "severity": "none"
+  },
+  {
+    "id": "B6.1",
+    "score": 1,
+    "max": 1,
+    "evidence": [
+      "B, Running order specifies “Keep B and E behind a screen” and “Treat minutes as table time.” SAY 6 numbers the four answers.",
+      "C, each named account closes with “You succeed if”. D, C1–8 use round labels such as “Detach · Round 1 · Everyone”. E opens “The bell came between the girls.”"
+    ],
+    "reason": "The opening, read-aloud instructions, private memories, evidence and reveal are easy to separate. Repeated times serve comparison, and the table schedule is distinct from the fictional clocks.",
+    "failure_type": "none",
+    "severity": "none"
+  },
+  {
+    "id": "B6.2",
+    "score": 1,
+    "max": 1,
+    "evidence": [
+      "A, Opening says “one hymn left to give” and “She will honour your choice once she has your account.”",
+      "C, Ruth says “Mother has come for it.” C, Len describes May “asking for a song”. D, C7 gives Kit's fear for his bed.",
+      "B, East outcome has Ruth's mother folding “the unused music”. Chapel outcome leaves the nurse waiting “until the boat has gone.”"
+    ],
+    "reason": "The same divided school community motivates the disputed visit, the enquiry about trust and the choir's choice. Both readings show the cost to the audience left waiting.",
+    "failure_type": "none",
+    "severity": "none"
+  },
+  {
+    "id": "B6.3",
+    "score": 1,
+    "max": 1,
+    "evidence": [
+      "A, Opening says “According to the clock faces, East saw her first.” D, C1 pairs each reading with the bell and C3 supplies the errors. E opens “The bell came between the girls.”",
+      "C, Nell teaches the step and Len remembers the thread. D, C4's “Mend trailing thread” pays off in C8's “lining unravelling” and C6's identification.",
+      "A introduces children “in isolation across the cut”. D, C2 singles out the high window and C7 asks for three eclipses, fulfilled by the C8 call and E's explanation of Kit's bed."
+    ],
+    "reason": "The reversal, Double and private purpose each have earlier observable preparation. The late evidence makes the timing, costume detail and cottage view meaningful together.",
+    "failure_type": "none",
+    "severity": "none"
+  }
+]

@@ -6,7 +6,7 @@ This is an English working summary of the supplied *Jubensha.pdf*, §§1–14. I
 
 Multi-agent orchestration is used exclusively for development and evaluation. The submitted Skill must run independently without any platform-specific agent functionality.
 
-**One Skill directory can contain multiple files.** Under §2 only `SKILL.md` is mandatory. The course permits both `references/` and `assets/`. Under §11 A1, each resource should have a clear purpose. The frozen S0 baseline happens to use one file. The project plans to add both directories in S1 after development testing.
+**One Skill directory can contain multiple files.** Under §2 only `SKILL.md` is mandatory. The course permits both `references/` and `assets/`. Under §11 A1, each resource should have a clear purpose. The frozen S0 baseline happens to use one file. The [S1 package](../evaluation/runs/iteration-01/S1/jubensha/SKILL.md) uses both directories.
 
 ## Deliverables and marks (§§2, 8–11)
 

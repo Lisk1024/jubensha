@@ -1,0 +1,402 @@
+[
+  {
+    "id": "B1.1",
+    "score": 1,
+    "max": 1,
+    "evidence": [
+      "DM guide, map: the corridor passes the alcove and 'finally Room 19'.",
+      "Cards 1 and 2: 'Ivory candle' is checked out to Pip, but on the other sheet 'The candle borrower reads **Wren**'.",
+      "Public overview, club: Pip is 'Wren's rehearsal double'. Card 9 ends with 'Under the wig is Pip.'"
+    ],
+    "reason": "The terminal classroom is the film location, the candle is the contested loan, and the double actually performs in the submitted take.",
+    "failure_type": "none",
+    "severity": "none"
+  },
+  {
+    "id": "B1.2",
+    "score": 1,
+    "max": 1,
+    "evidence": [
+      "Public overview: 'Look down the long corridor from the stairs and you can see yourself coming the other way.'",
+      "Public overview, film: 'At the last classroom the pupil asks to be let in.'",
+      "DM guide, map: 'a straight corridor' ending with 'finally Room 19'. Card 9: 'Brightening the window reflection' reveals the people behind the camera."
+    ],
+    "reason": "The last door is the destination of the filmed walk and the cue for the answering voice. The club stages the encounter using the view toward that room's reflective windows, which later expose the performers. The evidence does not require that only an end room could have reflective glass.",
+    "failure_type": "none",
+    "severity": "none"
+  },
+  {
+    "id": "B1.3",
+    "score": 1,
+    "max": 1,
+    "evidence": [
+      "Pip, second bell: 'At 4:14 Cal saw me coming out from behind the screen with the candle.'",
+      "Cal, account: 'There was Pip's name for anyone to see.'",
+      "Card 3: 'A discrepancy on a solo entry requires a conversation with the teacher before submission.'"
+    ],
+    "reason": "Seeing Pip with the light alerts Cal to the substitution. Its signed loan creates a record that could trigger the teacher's inquiry and motivates the alteration.",
+    "failure_type": "none",
+    "severity": "none"
+  },
+  {
+    "id": "B1.4",
+    "score": 1,
+    "max": 1,
+    "evidence": [
+      "Wren, 4:08: 'You begged Pip to walk the part just once.'",
+      "Card 9: 'Both voices match Wren's mouth movements' and 'Under the wig is Pip.'",
+      "Card 10: 'The solo entrant must perform all movement and voices unaided.'"
+    ],
+    "reason": "The rehearsal double becomes the actual physical performer. Splitting the part disqualifies the film from an honest solo declaration and gives the vote real stakes.",
+    "failure_type": "none",
+    "severity": "none"
+  },
+  {
+    "id": "B1.5",
+    "score": 1,
+    "max": 1,
+    "evidence": [
+      "Public overview: 'At the last classroom the pupil asks to be let in.' Removing the end position loses the walk's terminal cue, though the reflection could be restaged.",
+      "Card 1: 'Ivory candle | 4:05 | Pip'. Card 2: 'The candle borrower reads **Wren**'. Removing the candle deletes the only disputed loan.",
+      "Card 9: 'a fifth person crosses behind the screen'. Card 10 requires 'all movement and voices unaided'. Removing the substitute leaves no divided performance to conceal."
+    ],
+    "reason": "Independently deleting the candle breaks the evidential link between the two sheets. Deleting the double breaks Cal's reason for suppressing scrutiny of the film. Those dependencies hold even if the classroom scene could be relocated.",
+    "failure_type": "none",
+    "severity": "none"
+  },
+  {
+    "id": "B2.1",
+    "score": 1,
+    "max": 1,
+    "evidence": [
+      "Subtitle: 'five players and a separate DM'.",
+      "Public overview, The club, and the five 'Private booklet' sections: Wren, Pip, Mo, Jules and Cal.",
+      "DM guide, setup: 'Cut or copy the five booklets separately.'"
+    ],
+    "reason": "Each of the five requested players has a distinct account, timed statements and goals. A separate facilitator manages the evidence and answers.",
+    "failure_type": "none",
+    "severity": "none"
+  },
+  {
+    "id": "B2.2",
+    "score": 1,
+    "max": 1,
+    "evidence": [
+      "Public overview: 'The school gets one entry in the county festival' and 'The five of you stayed after rehearsal to make the official take.'",
+      "Card 6: 'Corridor video, school clock'. Card 9: 'The speaker's timer log shows a five-second playback'.",
+      "Public overview, club: 'an amber battery flame'."
+    ],
+    "reason": "The after-school production, teacher supervision, school equipment and digital records fit a contemporary school drama club.",
+    "failure_type": "none",
+    "severity": "none"
+  },
+  {
+    "id": "B2.3",
+    "score": 1,
+    "max": 1,
+    "evidence": [
+      "Public overview: 'The five of you stayed after rehearsal' and 'The prop list has vanished from its clipboard.'",
+      "Public overview, 4:25: 'On the teacher's desk lie two photocopies. On one, Pip signed out the candle. On the other, Wren did.'",
+      "Public overview: 'All five of you are standing well away from the controls' and 'Before the teacher returns, find out what happened to the list'."
+    ],
+    "reason": "The English opening supplies every requested discovery and asks players to explain the discrepancy. The unexplained playback and the approaching teacher sustain suspense.",
+    "failure_type": "none",
+    "severity": "none"
+  },
+  {
+    "id": "B2.4",
+    "score": 1,
+    "max": 1,
+    "evidence": [
+      "DM guide, setup and three bells: 'Supply paper, pens and a timer', then 'Give cards 1–3', 'Give cards 4–6' and 'Give cards 7–10'.",
+      "DM guide, Decision: 'Collect answers to the six questions below before voting.' A 3–1–1 Ensemble majority reaches 'Five names'. A 1 Solo, 2 Ensemble, 2 Withdraw split with Solo ranking Withdraw next reaches 'The last classroom'.",
+      "Decision: 'Each player ranks all three without ties' and 'If tied for elimination, drop Solo first, then Ensemble, then Withdraw.'",
+      "Reconstruction sheet: 'one point per fully correct answer' and 'tied players contributing one word each'. All five 'Your goals' sections add two points apiece, covering Wren's disclosure, Pip's credit, Mo's copy, Jules's playback and Cal's identification plus their respective second conditions."
+    ],
+    "reason": "The guide gives a complete sequence through scoring and reveal. Five mandatory rankings prevent a final tie, and the elimination rule covers tied low totals. Voluntary silence can cost a public-action point but cannot veto the required statements or vote. The club-key threshold, top-score tie rule and group victory apply across roles.",
+    "failure_type": "none",
+    "severity": "none"
+  },
+  {
+    "id": "B2.5",
+    "score": 1,
+    "max": 1,
+    "evidence": [
+      "Cards 1–2 give jobs '208 / 16:09:12' and '209 / 16:21:12'. Cards 4–5 supply the 'perfect triangle' and 'white scrap still glued over half a blue backward P'.",
+      "Sealed solution: 'Mo made job 208 as insurance', 'Cal took the original at 4:15', 'glued it over Pip's' and 'deposited 209 face down at 4:20'.",
+      "Sealed solution: 'Cal hoped to prevent a teacher's inquiry and preserve Wren's solo eligibility' and 'The window reflection and the final frames settle that.'"
+    ],
+    "reason": "The handouts contain usable observations. The solution connects both copies, the original's destruction, the performance, the clock correction and the reason for concealment to the six answers.",
+    "failure_type": "none",
+    "severity": "none"
+  },
+  {
+    "id": "B3.1",
+    "score": 1,
+    "max": 1,
+    "evidence": [
+      "Wren: 'You spoke every word live'. Pip: 'You walked every step'. Jules: 'You could see Wren's lips move'. Mo: 'you made a private photocopy'. Cal: 'you cut out the signature'.",
+      "Rules of play: 'The facts of the afternoon stay fixed.' Sealed solution: 'Cal shredded the patched blue original'.",
+      "Endings, Solo: 'The last frames cost the school its entry.' Ensemble: 'Five names climb the screen.' Withdraw: 'The teacher locks the film in the archive'."
+    ],
+    "reason": "All five accounts, the guide's reconstruction, the solution and all three endings support the same split performance, precautionary first copy and deliberate forgery by Cal. Only the later disposition of the film changes.",
+    "failure_type": "none",
+    "severity": "none"
+  },
+  {
+    "id": "B3.2",
+    "score": 1,
+    "max": 1,
+    "evidence": [
+      "Cal: 'A solo win would make the head teacher's promise of a permanent room much easier to collect' and 'You thought the teacher would accept it as a routine replacement.'",
+      "Card 3: 'A discrepancy on a solo entry requires a conversation' and 'A clean photocopy may replace a damaged original.'",
+      "Mo: 'Someone had put your brother down for a missing sword' and 'You keep copies now.'",
+      "Wren: 'you got as far as the mark behind the screen and couldn't move'. Pip: 'You asked for a say in what happened to the take.'"
+    ],
+    "reason": "Wren's fear and Pip's conditional help explain the divided performance. A genuine signature on an apparently acceptable replacement could forestall questioning, and destroying the source would hide the patch. Mo's experience independently explains the surviving record Cal did not expect.",
+    "failure_type": "none",
+    "severity": "none"
+  },
+  {
+    "id": "B3.3",
+    "score": 0,
+    "max": 1,
+    "evidence": [
+      "Card 8, first recording: 'from 4:16:40 to 4:19:10'. Second recording: 'In the same interval' the camera shows Wren 'working glue out of Pip's hair until 4:20:00'.",
+      "Wren, second bell: 'from 4:17 until 4:20'. Pip, account: 'from 4:17 to 4:20'. Card 7: 'All other times in the evidence use school time.'",
+      "Cards 1, 2 and 7: subtract three minutes from 16:09:12 and 16:21:12. The resulting 4:06:12 and 4:18:12 fit Mo, Cal and the sealed solution."
+    ],
+    "reason": "The second recording is described as showing an endpoint 50 seconds beyond the stated common interval. The two booklets agree on the later endpoint, and there is no camera clock correction. This is a local inconsistency in the duration described on the card. Both recordings still cover the decisive 4:18:12 instant.",
+    "failure_type": "contradiction",
+    "severity": "minor"
+  },
+  {
+    "id": "B3.4",
+    "score": 1,
+    "max": 1,
+    "evidence": [
+      "DM guide, map: 'the equipment cage, the glass copy room, the dressing alcove and finally Room 19' and 'opaque blinds today'. Card 6: 'The corridor camera has no view into the copy room.'",
+      "Mo: 'At 4:06 you made a private photocopy' and 'put the blue sheet back'. Cal: 'at 4:15' took the list and 'left the new sheet face down on the desk at 4:20'. Jules: 'At 4:20 you came back to Room 19.'",
+      "Jules, take: 'You could see the shadow but couldn't see behind the screen.' Card 9: 'the walker steps around the paper edge'.",
+      "Card 8 places Mo and Jules in the cage and Wren and Pip in the alcove at 4:18:12. Card 6 sees Cal, Jules and Mo in Room 19 by 4:20:40."
+    ],
+    "reason": "The five routes fit nearby rooms on one corridor. Cal has time to move from the clip to the copier and back, and the cage pair can return after 4:19:10. The camera sees the walker directly only after the screen clears, while a reflection supplies the reverse view. No observation requires seeing through the blinds.",
+    "failure_type": "none",
+    "severity": "none"
+  },
+  {
+    "id": "B3.5",
+    "score": 1,
+    "max": 1,
+    "evidence": [
+      "Wren: 'Pip agreed on condition you watched the result together before deciding whether to enter.' Pip: 'You asked for a say in what happened to the take. Wren promised.'",
+      "Mo: 'you watched Pip sign'. Pip: 'Mo issued you the candle.' Jules: 'in the doorway beside Cal'. Cal: 'From the doorway you watched the shadow'.",
+      "Cal: 'the teacher promised to ask for a permanent room if the club won'. Sealed solution: 'with a permanent club room in mind'.",
+      "Public overview, The club: 'the solo entrant' and 'Wren's rehearsal double'. Sealed solution: 'Wren spoke both voices live while Pip carried the candle.'"
+    ],
+    "reason": "The five booklets and DM material agree on club roles, custody, who performed, Pip's condition and the basis of Cal's hopes. Cal's desire for a room does not depend on an unconditional guarantee. Pip distinguishes Wren's offer of prize money from the actual travel benefit.",
+    "failure_type": "none",
+    "severity": "none"
+  },
+  {
+    "id": "B3.6",
+    "score": 1,
+    "max": 1,
+    "evidence": [
+      "Wren, 4:03: 'you signed a green-bordered publicity slip'. Pip: 'You signed Pip in blue ink'. Mo: 'you watched Pip sign'. These precede their first-bell statements.",
+      "Jules: 'Cal was putting a sheet face down on the desk' and 'You set the speaker to replay'. Cal: 'Then at 4:14 Pip came out carrying the light'.",
+      "Pip: 'you pulled the school coat back on' precedes the evasive 'Since yesterday'. Mo: 'You assumed it was today's register.' Cal: 'You had no idea it existed.'",
+      "Sealed solution: 'Cal discovered the substitution when Pip emerged at 4:14', 'deposited 209 face down at 4:20' and 'Cal never knew about Mo's precaution.' Card 9 confirms Jules's timer."
+    ],
+    "reason": "Across all five accounts and both sets of required statements, signers, eyewitnesses and operators know what they report by the time they report it. Pip's quip evades Cal's question, Mo mistakes a face-down sheet and Cal assumes there is no backup. The private chronology and DM record distinguish those impressions from the actual events.",
+    "failure_type": "none",
+    "severity": "none"
+  },
+  {
+    "id": "B3.7",
+    "score": 1,
+    "max": 1,
+    "evidence": [
+      "DM guide, bells: 'Give cards 1–3', 'Give cards 4–6' and 'Give cards 7–10'. Rules: 'Leave all evidence on the table.'",
+      "Mo, second bell: 'I put it under the attendance book at 4:23.' Card 1: 'Under the attendance book'. Jules, second bell: 'At 4:20 I saw Cal leave a white sheet face down on the desk.' Card 2: 'Face down by the chalk box'.",
+      "Cal, second bell: 'I had the publicity slips in my folder'. Card 4: 'The publicity folder'. Cards 5–6 give the inspection and apparent alibi, 7–10 the clock, recordings, playback and rules. Sealed solution: 'The split triangle identifies the donor.'"
+    ],
+    "reason": "All ten cards are shared at the scheduled bells. The five roles' statements and the solution preserve the two sheets' distinct custody and locations, the donor slip and the staged discovery of the time correction and film evidence. No private handout is needed to complete a public card.",
+    "failure_type": "none",
+    "severity": "none"
+  },
+  {
+    "id": "B4.1",
+    "score": 1,
+    "max": 1,
+    "evidence": [
+      "Rules: 'Read any required statement exactly when instructed' and 'Leave all evidence on the table.' DM guide, map: 'Only the five club members were upstairs from 4:00 to 4:25.'",
+      "First bell, cards 1–3 and required statements: Pip says 'I took the candle out of the cupboard', Mo says 'I saw the borrower write the name', and Cal identifies the teacher's check.",
+      "Second bell, cards 4–6 and statements: Mo says 'I made one of these copies for myself' and gives its placement and time. Jules reports Cal's desk delivery, and the hole and glued fragments establish the alteration.",
+      "Third bell, cards 7–10: clock correction, simultaneous alibis, 'Under the wig is Pip' and the solo rule. Decision follows the discussion and 'one uninterrupted appeal' per player."
+    ],
+    "reason": "The DM can draw and explain the map and five-person limit at setup, then keep all releases together. Removing Wren's voluntary account leaves cards 4 and 9. Removing Pip's leaves the mandatory loan and emergence statements plus card 9. Removing Mo's leaves the mandatory witnessing, return and copy statements, the public props role and card 1. Removing Jules's leaves the desk statement and cards 8–9. Removing Cal's leaves the required check and folder statements and cards 3–5 and 7–10. Even simultaneous voluntary silence leaves a route to the six answers.",
+    "failure_type": "none",
+    "severity": "none"
+  },
+  {
+    "id": "B4.2",
+    "score": 1,
+    "max": 1,
+    "evidence": [
+      "Public overview: Mo is 'keeper of props'. First bell, Pip and Mo: 'I took the candle out of the cupboard' and 'I saw the borrower write the name.' Card 3: 'Borrower signs in person before taking an item.'",
+      "Mo, second bell: 'I put it under the attendance book at 4:23.' Cards 4–5: 'two halves form a perfect triangle', 'red foil dot reading 19C' and 'white scrap still glued over half a blue backward P'.",
+      "DM guide, corridor description: 'Only the five club members were upstairs'. Cards 2, 5, 7 and 8: 16:21:12 minus three minutes gives 4:18:12, a 'physical green button' press during four recorded alibis.",
+      "Cal, first bell: 'Our teacher checks the prop list before signing a solo declaration.' Cards 3, 9 and 10 link the required conversation, divided performance and 'all movement and voices unaided'."
+    ],
+    "reason": "The public props assignment, eyewitness statement and borrower rule support Mo issuing to Pip. The copy placement, matched donor, glued paper, shredder and corrected opportunity identify the method and maker. The guide can communicate the upstairs roster when presenting the corridor. Players can infer protection of the solo entry from the screening rule and film. Cal's deeper hope for a room and Mo's family history are unnecessary for the questions asked.",
+    "failure_type": "none",
+    "severity": "none"
+  },
+  {
+    "id": "B4.3",
+    "score": 1,
+    "max": 1,
+    "evidence": [
+      "Wren, first bell: 'I know that crown.' Card 6 places Cal with Jules and Mo 'From 4:20:40 until 4:22:00', apparently covering card 2's '16:21:12'.",
+      "Card 7: at the 4:00 bell the display reads '16:03:00' with 'no clock adjustments'. Card 5: 'No remote printing or delayed start.'",
+      "Card 8 places Wren with Pip from '4:17:00' and Mo with Jules from '4:16:40 to 4:19:10'. Jules, second bell: 'At 4:20 I saw Cal leave a white sheet face down on the desk.'"
+    ],
+    "reason": "Wren has a genuine signature, the award incentive and an apparent opportunity while Cal is on video. Correcting the time puts the required physical press at 4:18:12, when Wren and the other three alternatives are on camera elsewhere. The five-person roster leaves Cal, whose later delivery also fits.",
+    "failure_type": "none",
+    "severity": "none"
+  },
+  {
+    "id": "B4.4",
+    "score": 1,
+    "max": 1,
+    "evidence": [
+      "Sealed solution, paragraphs 1–2, cards 1–3: 'Mo made job 208 as insurance' and 'The empty return box survived because Mo stopped to fix the switch.'",
+      "Sealed solution, paragraph 3, cards 4–8: 'The split triangle identifies the donor', 'three-minute lead puts job 209 at **4:18:12**' and 'the foil dot and the glued fragment'.",
+      "Sealed solution, paragraph 4, cards 3, 9 and 10: 'Neither the handwriting nor a borrower's name alone could establish who walked behind the screen' and 'Jules scheduled the ghostly playback.'"
+    ],
+    "reason": "The explanation covers the shared form, second signature, missing original, empty box, timing, alibis, two desk deliveries, performance, incentive and playback. The corrected time makes card 6 a later observation. The solution distinguishes a genuine autograph from a genuine checkout and uses the film to identify the walker independently.",
+    "failure_type": "none",
+    "severity": "none"
+  },
+  {
+    "id": "B4.5",
+    "score": 1,
+    "max": 1,
+    "evidence": [
+      "Cards 1–3: empty candle return and conflicting names. Mo, first bell: 'The candle came back at 4:14.' Card 3: 'A double may collect props.'",
+      "Wren, first bell: 'I know that crown.' Cards 4–5: 'Even the stray pen dot above the crown matches' and a glued scrap covers the P.",
+      "Card 6: 'Wren and Pip are outside the frame.' Cards 7–8 move the relevant time to 4:18:12 and show both in the alcove.",
+      "Public overview: 'well away from the controls'. Card 9: 'a five-second playback scheduled by Jules for 4:25' and 'Under the wig is Pip.'"
+    ],
+    "reason": "Checking the opening, booklets, required statements and cards 1–10 gives pre-vote challenges to the apparent loss, autograph, borrower-as-performer assumption, apparent alibi and ghostly replay. Mo's mistaken register identification is also contestable from Jules's statement and the desk cards. The exact repair story is unnecessary to dispute a missing candle.",
+    "failure_type": "none",
+    "severity": "none"
+  },
+  {
+    "id": "B5.1",
+    "score": 1,
+    "max": 1,
+    "evidence": [
+      "Wren: 'You begged Pip to walk the part'. Pip: 'Cal was watching you emerge'. Mo: 'You tucked it inside your cue book'.",
+      "Jules: 'Its clock was ahead at lunchtime.' Cal: 'you cut out the signature' and, about Mo's sheet, 'You had no idea it existed.'",
+      "Reconstruction sheet, question 2: 'How did the first copy reach the teacher's desk?'"
+    ],
+    "reason": "Wren and Pip can explain the substitution and discovery, Mo the authentic copy, Jules the clock and playback, and Cal the forgery and stakes. Even Cal lacks Mo's backup history and placement. Mo lacks the forgery account, and the other three lack the full copy trail. All can inform the reconstruction or vote.",
+    "failure_type": "none",
+    "severity": "none"
+  },
+  {
+    "id": "B5.2",
+    "score": 1,
+    "max": 1,
+    "evidence": [
+      "Wren, goals: 'telling the group before voting whose idea the substitution was'. Pip, goals: 'You can ask for the credit directly.'",
+      "Mo, goals: 'Ask them to go on record.' Jules, goals: 'explaining the speaker before the third bell'.",
+      "Cal, goals: 'fewer than three other players correctly identify you on question 3' and 'A confession may buy you the second point.'",
+      "DM guide, Decision: 'Each player ranks all three without ties.'"
+    ],
+    "reason": "Wren can disclose the request, Pip can solicit a movement credit, Mo can identify job 208 and seek assurances, and Jules can explain the timer early. Cal can contest the timeline or admit the forgery and lobby for screening. Avoiding identification is difficult once the recordings arrive, but Cal can still meaningfully pursue a festival showing. Every role can also influence the ranking.",
+    "failure_type": "none",
+    "severity": "none"
+  },
+  {
+    "id": "B5.3",
+    "score": 1,
+    "max": 1,
+    "evidence": [
+      "Wren: 'They could never cover the train and lodging.' Pip: 'your grandmother to see your name on a cinema screen'.",
+      "Mo: 'Your cupboard key is on probation'. Jules: 'You have no wish to defend that microphone arrangement to a festival judge.'",
+      "Cal: 'a permanent room' and 'You can argue that a rehearsal double often collects props for a lead.'"
+    ],
+    "reason": "Wren needs Pip's consent and the group's support for a showing. Pip can ask Wren or Jules for a truthful credit. Mo needs Pip and another member to confirm safe return. Jules can use the recording to challenge Cal and persuade voters against Solo. Cal needs Pip and Wren to support sending the film despite exposure, giving Cal reason to bargain over a confession.",
+    "failure_type": "none",
+    "severity": "none"
+  },
+  {
+    "id": "B5.4",
+    "score": 1,
+    "max": 1,
+    "evidence": [
+      "Card 2: 'crowned W'. Wren, first bell: 'I signed my name once upstairs today.' Card 3: 'A double may collect props.'",
+      "Cal, second bell: 'I had the publicity slips in my folder.' Jules, second bell: 'I saw Cal leave a white sheet face down on the desk.'",
+      "Card 6 places Cal in Room 19 at the apparent copy time. DM guide, second bell: 'Ask players to indicate where they were when the second copy was made.'"
+    ],
+    "reason": "Wren could have used the genuine autograph to safeguard the course, with Cal apparently elsewhere at the footer time. Cal has access to the donor and is seen delivering a sheet, but can dispute the clock or argue that collection by a double was routine. The first two rounds allow both theories to be defended and challenged before the corrected opportunity evidence arrives.",
+    "failure_type": "none",
+    "severity": "none"
+  },
+  {
+    "id": "B5.5",
+    "score": 1,
+    "max": 1,
+    "evidence": [
+      "Cards 2 and 6: '16:21:12' falls within the footage of Cal in Room 19 from '4:20:40 until 4:22:00'.",
+      "Cards 7–8: '16:03:00' at the 4:00 bell changes the press to 4:18:12, when the other four are filmed elsewhere.",
+      "DM guide, 'Third bell, 17 minutes': 'Ask for a corrected timeline and let each player make one uninterrupted appeal'. Decision follows."
+    ],
+    "reason": "A seeming alibi for Cal gives way to exclusive opportunity. The same round reveals the split performance and festival terms, with time to revise both the reconstruction and voting strategy.",
+    "failure_type": "none",
+    "severity": "none"
+  },
+  {
+    "id": "B6.1",
+    "score": 1,
+    "max": 1,
+    "evidence": [
+      "Rules of play: 'Keep your booklet private.' DM guide, first bell: 'Start a timeline with separate columns for the list and the film.'",
+      "Wren, 'First bell': 'Say, “I signed my name once upstairs today. I know that crown.”' Mo, 'Your goals': 'Earn one point for identifying your copy by its job number'.",
+      "Card 5: 'One sheet per job today.' Reconstruction sheet: 'Short phrases suffice.'"
+    ],
+    "reason": "Across the overview, five booklets, three releases and guide, players can separate memories, mandatory speech, goals and public observations. Job numbers keep the sheets distinct. The imprecise recording interval on card 8 does not obstruct the comparison at the relevant instant.",
+    "failure_type": "none",
+    "severity": "none"
+  },
+  {
+    "id": "B6.2",
+    "score": 1,
+    "max": 1,
+    "evidence": [
+      "Public overview: 'find out what happened to the list and decide what to do with the film'.",
+      "Wren: 'a summer somewhere nobody knows that story'. Pip: 'your name on a cinema screen'. Cal: 'a permanent room'. Mo: 'A missing original could cost you the job you love.' Jules: 'a festival credit would help.'",
+      "Card 10: 'The travel award is unavailable.' Solo ending: 'cost the school its entry'. Ensemble: 'Five names climb the screen.' Withdraw: 'locks the film in the archive'."
+    ],
+    "reason": "The loan discrepancy exposes who made the film and why someone tried to hide that fact. All five personal interests bear on the inquiry or submission, and each ending follows from how the club handles credit and eligibility.",
+    "failure_type": "none",
+    "severity": "none"
+  },
+  {
+    "id": "B6.3",
+    "score": 1,
+    "max": 1,
+    "evidence": [
+      "Public overview: 'the windows of Room 19 turn into mirrors'. Card 9: 'Brightening the window reflection' exposes Wren and the others.",
+      "Card 2: 'A hairline rectangle' and 'A tiny black triangle'. Cards 4–5: 'the two halves form a perfect triangle' and 'raised paper edges produce fine rectangular shadows'.",
+      "DM guide, Opening: 'Some devices may disagree about the time.' Card 7: 'At the first stroke of the 4:00 school bell today, the copier display reads **16:03:00**.'",
+      "Public overview, Jules: 'recording the minutes between takes'. Card 9: 'playback scheduled by Jules for 4:25'."
+    ],
+    "reason": "The reflective setting, signature border, warning about device clocks and Jules's recording habit prepare the film identification, pasted autograph, reversed alibi and mundane explanation of the ghostly voice.",
+    "failure_type": "none",
+    "severity": "none"
+  }
+]

@@ -1,0 +1,391 @@
+[
+  {
+    "id": "B1.1",
+    "score": 1,
+    "max": 1,
+    "evidence": [
+      "Public overview: “the classroom at the end of the corridor” and “Ada carrying a lit candle”.",
+      "B2: “a backward 6 followed by a backward 1”. Sealed solution 3: “the pane acted as a mirror.”"
+    ],
+    "reason": "The classroom is the site of the alleged offence, the candle supplies the visible identifying marks, and Ada's reflected double accounts for the second apparent location.",
+    "failure_type": "none",
+    "severity": "none"
+  },
+  {
+    "id": "B1.2",
+    "score": 1,
+    "max": 1,
+    "evidence": [
+      "A2, West: “at the far end of West, apparently within the closed classroom”.",
+      "B1: “West looks towards the unlit classroom beyond it.”",
+      "A1: “A representative entering a room under a safety closure that day forfeits standing.”"
+    ],
+    "reason": "The room terminates the West observers' line of sight beyond the pane. This places the apparent figure in the particular space where entry would disqualify Ada.",
+    "failure_type": "none",
+    "severity": "none"
+  },
+  {
+    "id": "B1.3",
+    "score": 1,
+    "max": 1,
+    "evidence": [
+      "B2: “the light shining through the cut figures 16”.",
+      "C1: “the sudden dip of the flame and Ada's hand going to her mouth during that note.”"
+    ],
+    "reason": "The backlit numerals test reflection. The flame and burn reaction also let witnesses synchronize their accounts to the ship's whistle.",
+    "failure_type": "none",
+    "severity": "none"
+  },
+  {
+    "id": "B1.4",
+    "score": 1,
+    "max": 1,
+    "evidence": [
+      "B2: “Ada's apparent left hand. Robin's puts it in her right.”",
+      "Sealed solution 1 and 3: “one bearer, Ada Reid” and “West placed the image as far inside the classroom as Ada stood south of the junction.”"
+    ],
+    "reason": "The double is a laterally reversed image of a single pupil. Recognizing it reconciles the simultaneous reports and overturns the trespass allegation.",
+    "failure_type": "none",
+    "severity": "none"
+  },
+  {
+    "id": "B1.5",
+    "score": 1,
+    "max": 1,
+    "evidence": [
+      "B1: “the unlit classroom beyond it.” Removing the end room removes the apparent entry into a forbidden space.",
+      "B2 and C1: “opposite upper corners of the guard” and “sudden dip of the flame”. Removing the candle loses the paired guard test and shared flare of activity at the whistle.",
+      "Sealed solution 3: “turned west by reflection.” Removing the optical double leaves West without a view of Ada in the south passage."
+    ],
+    "reason": "Each independent removal breaks a different dependency in the accusation, corroboration or sight line.",
+    "failure_type": "none",
+    "severity": "none"
+  },
+  {
+    "id": "B2.1",
+    "score": 1,
+    "max": 1,
+    "evidence": [
+      "Subtitle: “six players and a separate DM”. DM guide: “Copy the six booklets separately.”",
+      "DM assignment table and corresponding private booklet headings: “Agnes Bell”, “Peter Firth”, “Lil Shaw”, “Marian Kerr”, “Jean Moss”, “Robin Vale”."
+    ],
+    "reason": "All six assigned players receive distinct accounts and aims. The DM handles absent people separately.",
+    "failure_type": "none",
+    "severity": "none"
+  },
+  {
+    "id": "B2.2",
+    "score": 1,
+    "max": 1,
+    "evidence": [
+      "Public overview: “Greyling Island Residential School, off the west coast of Scotland” and “Thursday, 15 December 1932”.",
+      "Public overview: “The winter steamer sails in the morning.” A1: “before six in the evening by the wireless standard.”"
+    ],
+    "reason": "The isolated boarding school, winter accommodation dispute, steamer travel and wireless timekeeping fit the specified place and period.",
+    "failure_type": "none",
+    "severity": "none"
+  },
+  {
+    "id": "B2.3",
+    "score": 1,
+    "max": 1,
+    "evidence": [
+      "Public overview: “In winter they can sometimes see a light.” and “a plate of bread cut very thin”.",
+      "Public overview: “the school generator failed”, “West Wing saw Ada carrying a lit candle” and “North Wing saw her carrying a lit candle”.",
+      "A2: “5.58” with “Supper followed.” versus “6.02” with “Supper over, meaning the ringing.”"
+    ],
+    "reason": "The English opening presents both groups, the same apparent pupil, blackout, conflicting dials and opposite bell orders. The sparse domestic details and uncertain fate of fourteen children sustain restrained, melancholy suspense.",
+    "failure_type": "none",
+    "severity": "none"
+  },
+  {
+    "id": "B2.4",
+    "score": 1,
+    "max": 1,
+    "evidence": [
+      "DM guide and Order of play: “six voting slips and a common answer sheet”, “Release A”, “Release B”, “Release C”, then “Finding and vote”.",
+      "Finding and vote: “On a tie record both answers” and “Four votes carry a motion. A tie leaves it defeated.” Sealed solution: “one point for each complete answer”.",
+      "Endings: “Hearth and Relief pass · The second teacher”, “Hearth passes, Relief fails · The long table” and “Hearth fails · Mainland lights”. Record: “A blank or divided identification means an inquiry into the whole staff.”",
+      "Sealed solution, scoring: “individual total out of twelve” and “Ties share it.” Each of Agnes, Peter, Lil, Marian, Jean and Robin has two “Earn one point” conditions."
+    ],
+    "reason": "The overview, timed releases and ten keyed answers support play through scoring. Four votes each for Hearth and Relief bring a replacement. Four for Hearth with Relief split three to three keep Marian on duty. Fewer than four for Hearth send the children away regardless of Relief. Record adds a separate consequence. A blank finding earns no complete-answer point, disputed answers require both correct, and silent players can still earn applicable outcome points. All six add two possible private points to the common ten.",
+    "failure_type": "none",
+    "severity": "none"
+  },
+  {
+    "id": "B2.5",
+    "score": 1,
+    "max": 1,
+    "evidence": [
+      "A3: “stamps and separates the two halves in one movement.” B1: “running northwest to southeast”. C3: “She moved the hands on to 5.50”.",
+      "Sealed solution 5–8: “at 5.58”, “North rang at 5.56 true time. West rang at 6.00”, “5.57” and “to defeat the petition and obtain leave to travel.”",
+      "Sealed solution 9–10: “The sealed door and corrected receipt” and “The gale broke the supply.”"
+    ],
+    "reason": "The printable returns, plan, physical comparisons, records and statements support a keyed explanation of the optical event, deliberate time change, motive, deposit and bell sequence, and independent outage.",
+    "failure_type": "none",
+    "severity": "none"
+  },
+  {
+    "id": "B3.1",
+    "score": 1,
+    "max": 1,
+    "evidence": [
+      "Agnes, Peter and Lil place the sighting in West “before” the bell or the bell “afterwards”. Marian, Jean and Robin in North report it had “already rung” or rang “before”. A2 records both versions.",
+      "Marian: “I” is the speaker of C3's account only through the caretaker's report of her explanation, “saying the box needed correcting”. Marian's booklet states “you advanced the North master by four minutes.”",
+      "Sealed solution 1, 8 and 10: “one bearer”, “Marian knowingly advanced North” and “The gale broke the supply.” Endings: “If Record passes” or “If Record fails”."
+    ],
+    "reason": "Across all six perspectives, the guide, exhibits and reveal, the two views and bell orders describe one event. Marian's excuse is expressly optional deception. The three residence outcomes and both reporting variants change consequences without changing who altered the clock or what caused the outage.",
+    "failure_type": "none",
+    "severity": "none"
+  },
+  {
+    "id": "B3.2",
+    "score": 1,
+    "max": 1,
+    "evidence": [
+      "Marian: “the only teacher assigned to winter residence”, “Your sister is to undergo an operation on Monday” and “no money in the ordinary account.”",
+      "Marian: “You knew the same movement drove the petition stamp.” C4: “Petition expected two minutes short of six. Have allowed four.”",
+      "A1: “The impression on the counterfoil shall be accepted unless a fault in the time can be shown.”"
+    ],
+    "reason": "The teacher has a reason to need leave, sees no funded replacement and expects a close delivery. A four-minute advance makes an on-time petition appear late under the presumptive receipt rule and would free her to travel.",
+    "failure_type": "none",
+    "severity": "none"
+  },
+  {
+    "id": "B3.3",
+    "score": 1,
+    "max": 1,
+    "evidence": [
+      "Agnes: “At half past five you checked both wing clocks”. Jean: “At 5.42 you lent Marian your accurate watch” and “Your watch then showed 5.56.”",
+      "C2: “at 5.45” and “At 6.10 wireless time West showed 6.10 and North 6.14.” Marian and C3: “At 5.46” the North dial moves to “5.50”.",
+      "A3: “NORTH MASTER · 6.01 PM.” Agnes, Peter, Lil and A2 West give “5.58”. Marian, Jean, Robin and A2 North give “6.02”. C1 gives “5.58 pm wireless time”.",
+      "Sealed solution 6–7: “North rang at 5.56 true time. West rang at 6.00.” and “one minute before the sighting.”"
+    ],
+    "reason": "All six retellings fit the same sequence. After the check, loan, outage and advance, North rings at true 5.56, the box stamps at true 5.57, the whistle and both views coincide at 5.58, and West rings at six. The later check retains the same offset.",
+    "failure_type": "none",
+    "severity": "none"
+  },
+  {
+    "id": "B3.4",
+    "score": 1,
+    "max": 1,
+    "evidence": [
+      "B1: “The box is a few yards west of the visible stretch”, “northwest to southeast” and “The lower boards hide the floor.” B3: “I stopped by the box to read the time twice.”",
+      "Peter: “from your left to your right.” Jean: “from your right to your left.” Sealed solution 4: “Facing south, North sees east on the left. Facing east, West sees the reflected movement towards the south on the right.”",
+      "Agnes: “cut off everything below her knees.” C2: “prevent either landing hearing the other's bell.”"
+    ],
+    "reason": "The minute between deposit and sighting allows a pause and a few yards eastward. For all three witnesses per landing the diagonal transmits the southward view and reflects northbound light westward, mapping eastward movement to apparent southward movement. The boarding and fire doors explain the missing view of the feet and limited hearing.",
+    "failure_type": "none",
+    "severity": "none"
+  },
+  {
+    "id": "B3.5",
+    "score": 1,
+    "max": 1,
+    "evidence": [
+      "Lil: “You had sewn that untidy white darn” and “You issued Ada candle number 16”. Agnes and Peter both recognize the “white darn”. Robin reads “16” and B3 lists “One guard, 16”.",
+      "Jean: “you gave Agnes the correct time” and “lent Marian your accurate watch.” Agnes checked the clocks and C3 records “Miss Kerr showed me a watch”.",
+      "Robin: “Marian wrote your reference” and “You tucked it into her register.” C4: “In Marian's register, in her hand.”",
+      "Lil promises to “keep the little ones busy” but misunderstands the need for “a qualified adult”. Marian is “the only teacher assigned to winter residence”. Relief offers “a qualified mainland relief teacher.”"
+    ],
+    "reason": "The six booklets, assignments, exhibits and outcomes agree on identities, loyalties and shared objects. Lil's explicitly mistaken belief explains why her promise cannot release Marian on its own.",
+    "failure_type": "none",
+    "severity": "none"
+  },
+  {
+    "id": "B3.6",
+    "score": 1,
+    "max": 1,
+    "evidence": [
+      "Agnes: “I saw her feet upon the boards.” versus “you never saw her feet” and “You wanted for once to be a witness whose word settled something.” B1 confirms “The lower boards hide the floor.”",
+      "Peter: “Last week you and the caretaker salvaged” the glass. Lil: “It was still in your pocket afterwards.”",
+      "Marian: “You called it a correction” versus “You intended the receipt to put the matter beyond dispute.” C3 records her prior question and C4 says “Have allowed four.”",
+      "Jean: “She returned it when the fast little North bell had just finished ringing.” Robin: “you found a discarded telegram draft”. DM guide: “Read everything before play.”"
+    ],
+    "reason": "All six have firsthand sources for their opening knowledge through witnessing, prior work, possession or participation. The DM can distinguish Agnes's embellishment, Lil's fleeting suspicion and Marian's cover story from the physical and written record. Later deductions have scheduled exhibits.",
+    "failure_type": "none",
+    "severity": "none"
+  },
+  {
+    "id": "B3.7",
+    "score": 1,
+    "max": 1,
+    "evidence": [
+      "Common rules: “The DM will read three packets in order.” Order of play places A after introductions, B at “Reconstruction” and C at “Inquiry”.",
+      "A1–A3: “Two more entries are in a single hand”, the two signed returns and “Found folded in Ada's left glove.” Robin reports the extra hand and “a little square of white paper”.",
+      "B1–B3: “Robin drew” and “Peter drew”, “One guard, 16”. Lil separately holds “number 19, in your pocket” and “The DM will confirm this.”",
+      "C1–C4: “Lil and Jean”, the engineer's checks, the caretaker's watch observation and “In Marian's register”. Robin says “You tucked it into her register.” Sealed solution 7 uses “6.01”."
+    ],
+    "reason": "A1–A3, B1–B3 and C1–C4 reach the whole council in the stated order. The six accounts support the reports, sketches, receipt, watch and telegram custody. The optional unused twin and Jean's inspectable watch are distinct from the mandatory exhibits. The reveal uses the same records.",
+    "failure_type": "none",
+    "severity": "none"
+  },
+  {
+    "id": "B4.1",
+    "score": 1,
+    "max": 1,
+    "evidence": [
+      "Order of play: “Release A” after introductions, “Release B” for reconstruction, “Release C” for inquiry, then “Finding and vote”. Common rules: “Anyone may take notes.”",
+      "Without Agnes, B1 gives “lower boards” and C2 the 5.30 check. Without Peter, B1 supplies the pane and B2 “a backward 6 followed by a backward 1”. Without Lil, B3 gives “One guard, 16” and C1 her recorded observation.",
+      "Without Marian, C3 gives “She moved the hands on to 5.50” and C4 “Certain now of getting away.” Without Jean, C1 supplies the shared event and C2–C3 the clock checks and watch. Without Robin, A1 gives “twelve children are uncontested”, B2 his sketch and C4 the draft."
+    ],
+    "reason": "The normal release path combines eligibility, reports and receipt with the geometry and inventory, then the time checks, whistle, outage and motive before any commitment. Removing each player's voluntary contribution in turn leaves the required facts available. Neither the spare candle nor the sister's illness is indispensable.",
+    "failure_type": "none",
+    "severity": "none"
+  },
+  {
+    "id": "B4.2",
+    "score": 1,
+    "max": 1,
+    "evidence": [
+      "A1: “by the wireless standard”. A3: “NORTH MASTER · 6.01 PM.” C2: “The North shaft also drives the box stamp.” C3: “5.46” to “5.50”.",
+      "B1: “North looks straight through it” and “intact paper seal”. B2: “opposite upper corners”. B3: “towards the east stair.” C1: “sole long whistle” at “5.58 pm wireless time”.",
+      "C2: “spring-driven bell tripped when its own dial reaches six” and “A gale brought the outside supply cable down”. C3: “make an application look late.” C4: “Certain now of getting away.”"
+    ],
+    "reason": "Before voting, players can derive a single mirrored bearer, the direction, true sighting time, bell order, 5.57 deposit, absence of trespass, intentional advance for travel and separate mechanical and electrical causes. The private family reason adds context beyond the required motive.",
+    "failure_type": "none",
+    "severity": "none"
+  },
+  {
+    "id": "B4.3",
+    "score": 1,
+    "max": 1,
+    "evidence": [
+      "A2: West sees Ada “apparently within the closed classroom” while North sees her “crossing south passage”.",
+      "C1: “sole long whistle” with “the sudden dip of the flame and Ada's hand going to her mouth” in both accounts.",
+      "B1: “only door, round the back, has an intact paper seal”. B2: “a backward 6 followed by a backward 1” and “opposite upper corners”."
+    ],
+    "reason": "A real classroom visit followed by a dash to North fits the apparent four-minute gap until the unique simultaneous event removes it. A second pupil in the room also fails the sealed entrance and the precise reversal of the same chipped guard and digits on the predicted reflection line.",
+    "failure_type": "none",
+    "severity": "none"
+  },
+  {
+    "id": "B4.4",
+    "score": 1,
+    "max": 1,
+    "evidence": [
+      "Sealed solution 2–5: “from the box towards the stair”, “turned west by reflection”, “reversed figures, exchanged hands, reversed chip and opposed apparent travel” and “the same small burn”.",
+      "Sealed solution 6–9: “Both groups reported the order honestly”, “Subtract four minutes from 6.01”, “obtain leave to travel” and “independently of her word.”",
+      "Sealed solution 10: “The outage made the reflection conspicuous”. A1 already establishes “The ordinary signatures of twelve children are uncontested.”"
+    ],
+    "reason": "The explanation connects the views, sketches, injury, whistle, checks, receipt, dial change, telegram and storm. It distinguishes apparent location from entry, displayed time from true time and visibility from the cause of the alteration. The eligibility threshold already holds without the two disputed entries, and travel intent requires no inference about the private illness.",
+    "failure_type": "none",
+    "severity": "none"
+  },
+  {
+    "id": "B4.5",
+    "score": 1,
+    "max": 1,
+    "evidence": [
+      "Agnes's “feet upon the boards” conflicts with B1's “lower boards hide the floor” and sealed door. Lil's “number 19” has a new wick, while B2 reverses the digits of 16 and B3 inventories 16.",
+      "Robin's “signed the petition twice” is answered by A1's “twelve children are uncontested”. A3's “6.01 PM” is corrected by C2–C3's four-minute advance.",
+      "A2's “Supper followed” versus “Supper over” is resolved by C1's whistle and C2's “Each wing calls its own residents”. C2 also says “Neither bell can be tripped by a failure of electric current.”",
+      "C3: “the box needed correcting” versus “The dial read the same.” C4: “Have allowed four.”"
+    ],
+    "reason": "Across all booklets and A–C the false eyewitness detail, spare candle, duplicate hand, apparent lateness, contradictory bell orders, possible electrical fault and claimed correction can each be tested before voting. No player's admission is required to defeat a misleading lead.",
+    "failure_type": "none",
+    "severity": "none"
+  },
+  {
+    "id": "B5.1",
+    "score": 1,
+    "max": 1,
+    "evidence": [
+      "Agnes: “you never saw her feet”. Peter: “You painted a white safety stripe”. Lil: “You issued Ada candle number 16”.",
+      "Marian: “you advanced the North master”. Jean: “Your watch then showed 5.56.” Robin: “a discarded telegram draft” and “signed the petition twice”.",
+      "Marian: “You had no idea anyone in West could see Ada.” Peter: “The figures on the brass looked wrong”."
+    ],
+    "reason": "Agnes can undermine trespass, Peter reconstruct the sight line, Lil test identity, Marian explain intent, Jean calibrate the bell and Robin address motive and eligibility. The clock changer lacks the West explanation and the optical witnesses lack the whole timing and intent case. No opening role settles everything.",
+    "failure_type": "none",
+    "severity": "none"
+  },
+  {
+    "id": "B5.2",
+    "score": 1,
+    "max": 1,
+    "evidence": [
+      "Agnes aims: “withdraw the claim” before C and pass Hearth. Peter: “explain the effect of the glass” before C and keep the fund. Lil: “show the unused candle” and pass Hearth and Relief.",
+      "Marian: “confess the intended effect” and be free to travel. Jean: “tell the group who had your watch” before C and secure the correct time and Hearth. Robin: “disclose the duplicate handwriting” and defeat Record.",
+      "Order of play: “Reconstruction, 20 minutes” before C and “Inquiry, 20 minutes” before the finding. Motions: “If Hearth fails, the money stays in the fund whatever the vote.”"
+    ],
+    "reason": "Each player can choose whether to make a specific, timely disclosure and can influence a second attainable outcome through argument or voting. Peter has B before his deadline. Marian can secure travel through Relief with Hearth or through Hearth's defeat. Conflicting preferences create achievable individual choices.",
+    "failure_type": "none",
+    "severity": "none"
+  },
+  {
+    "id": "B5.3",
+    "score": 1,
+    "max": 1,
+    "evidence": [
+      "Agnes wanted “a witness whose word settled something”. Peter sold paint “for the price of a Christmas parcel” and risks “no canvas”. Lil: “Your name heads the winter petition.”",
+      "Marian: “Your sister is to undergo an operation”. Jean: “lending school instruments costs a pupil a month in the wireless room.” Robin: “Marian wrote your reference” and “You fear an inquiry will touch your scholarship.”"
+    ],
+    "reason": "Agnes needs Peter's account of the barrier to reconsider her report. Peter can compare guard details with Robin and argue against Lil's spending plan. Lil needs Marian and Peter to reconcile winter lodging with relief. Marian needs Jean's discretion or support and Lil's votes for cover. Jean can corroborate timing with Agnes and challenge Marian at personal risk. Robin must weigh questioning Marian and defending the count to Agnes against exposing his sponsor.",
+    "failure_type": "none",
+    "severity": "none"
+  },
+  {
+    "id": "B5.4",
+    "score": 1,
+    "max": 1,
+    "evidence": [
+      "A2: “5.58” in the classroom and “6.02” in the south passage. A3: “NORTH MASTER · 6.01 PM.”",
+      "Peter: “a broad sheet of plate glass”. B2: “a backward 6 followed by a backward 1”. C1: “during that note.”",
+      "Marian: “You may maintain that account.” C3 says the change was called a correction. C4 says “Have allowed four.” Inquiry provides “one opportunity to challenge another player directly.”"
+    ],
+    "reason": "A genuine trespass followed by late filing initially has two signed reports and a receipt behind it. Reflection and a fast stamp gain support through the sketches and whistle. The council can also debate honest correction versus deliberate interference using the prior dial reading and draft before committing.",
+    "failure_type": "none",
+    "severity": "none"
+  },
+  {
+    "id": "B5.5",
+    "score": 1,
+    "max": 1,
+    "evidence": [
+      "A3: “6.01 PM.” B1: “an intact paper seal”. C3: “She moved the hands on to 5.50”. C4: “Certain now of getting away.”",
+      "Order of play: “First discussion, 15 minutes”, “Reconstruction, 20 minutes”, “Inquiry, 20 minutes”, then “Finding and vote”."
+    ],
+    "reason": "B recasts the apparent classroom visit. C turns the apparently disqualifying stamp into a timely receipt and supplies grounds for a staff inquiry. Players have a reconstruction period, a further discussion and a direct challenge before voting.",
+    "failure_type": "none",
+    "severity": "none"
+  },
+  {
+    "id": "B6.1",
+    "score": 1,
+    "max": 1,
+    "evidence": [
+      "Common rules: “Keep your booklet private. You may quote it.” DM guide: “Keep the solution and endings covered.”",
+      "Agnes: “You stood in West with Peter and Lil” followed by “Earn one point if you withdraw”. Order of play: “Release B.” Council sheet 7: “What time did the petition enter the box by wireless time?”"
+    ],
+    "reason": "The public rules, six personal accounts and aims, numbered exhibits, timed instructions, questions and corresponding answers are distinguishable throughout. Repeated times identify viewpoints and allow comparison without obscuring the instructions.",
+    "failure_type": "none",
+    "severity": "none"
+  },
+  {
+    "id": "B6.2",
+    "score": 1,
+    "max": 1,
+    "evidence": [
+      "Public overview: “Fourteen children have nowhere to spend the fortnight” and “trespass and lateness”.",
+      "Lil: “Your name heads the winter petition.” Marian: “a ticket south in the lining of your coat.” Peter: “If the fund goes, there will be no canvas.”",
+      "The second teacher: “the concert is given against a bare wall.” The long table: “she sets fifteen places.” Mainland lights: “Fourteen children sail with Marian.”"
+    ],
+    "reason": "The investigation determines whether the petition deserves certification. The motions let the council decide where the children sleep, who stays to teach and what the school sacrifices. The endings follow those same personal stakes.",
+    "failure_type": "none",
+    "severity": "none"
+  },
+  {
+    "id": "B6.3",
+    "score": 1,
+    "max": 1,
+    "evidence": [
+      "Peter: “The figures on the brass looked wrong”. B2 supplies “a backward 6 followed by a backward 1”. Sealed solution 3: “the pane acted as a mirror.”",
+      "Lil: “the steamer's deep note” and Jean: “as the steamer sounded”. C1 specifies the “sole long whistle”.",
+      "Agnes: “the petition stamp takes its time from North.” Jean: “you lent Marian your accurate watch.” Robin: “certain now of getting away”. C3–C4 reveal the advance and “Have allowed four.”",
+      "Peter: “a second stripe at eye level.” Record fails: “someone paints a second white stripe on the glass”."
+    ],
+    "reason": "The odd lettering prepares the reflected double, the two memories of the ship prepare synchronization, and the watch, stamp and travel draft anticipate the deliberate time change. Even the missing safety stripe has a possible closing payoff.",
+    "failure_type": "none",
+    "severity": "none"
+  }
+]

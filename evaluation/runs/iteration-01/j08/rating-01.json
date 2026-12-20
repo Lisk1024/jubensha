@@ -1,0 +1,428 @@
+[
+  {
+    "id": "B1.1",
+    "score": 1,
+    "max": 1,
+    "evidence": [
+      "A, Opening — “The classroom at the end of the corridor still smells of wet coats.”",
+      "D, C1 — “Candle 4 / Kit Dale / 16:06 / back 16:16 / V.”",
+      "D, C5 — “Kit Dale wearing the double's blue pass, carrying the lit taper.”"
+    ],
+    "reason": "Players encounter the room in the opening, the candle on the disputed paperwork and the double in the record of who went in.",
+    "failure_type": "none",
+    "severity": "none"
+  },
+  {
+    "id": "B1.2",
+    "score": 1,
+    "max": 1,
+    "evidence": [
+      "D, C2 — “From the crossing the corridor ends in one room with one door and fixed windows.”",
+      "D, C5 — “Swept playing side and dead end to crossing. Empty.”",
+      "E, performer reconstruction — “The marshal had swept the dead end and watched its sole approach continuously.”"
+    ],
+    "reason": "The dead end makes one marshal's sweep and watch sufficient to exclude anyone waiting beyond the crossing or entering from farther down the corridor.",
+    "failure_type": "none",
+    "severity": "none"
+  },
+  {
+    "id": "B1.3",
+    "score": 1,
+    "max": 1,
+    "evidence": [
+      "D, C2 — “Performer personally signs out Candle 4, our battery taper.”",
+      "D, C2 — “Winning club certifies the actual performer from the issue sheet for one £90 fare.”",
+      "D, C9, 16:20 — “If I can get my name on the candle line they'll issue me the fare.”"
+    ],
+    "reason": "The candle has a personal issue requirement that makes changing this particular entry a means of claiming the travel award.",
+    "failure_type": "none",
+    "severity": "none"
+  },
+  {
+    "id": "B1.4",
+    "score": 1,
+    "max": 1,
+    "evidence": [
+      "A, public positions — Kit Dale is “Lark's double”.",
+      "D, C2 — “Either lead or double may play.”",
+      "D, C10, 15:50 — “Kit gets it too. From front row I can't tell which one I'm watching.”",
+      "C, Moss — “You'd have bet your headphones on Lark.”"
+    ],
+    "reason": "Kit is the trained substitute who can legally earn the fare and whose imitation makes Moss's identification unreliable.",
+    "failure_type": "none",
+    "severity": "none"
+  },
+  {
+    "id": "B1.5",
+    "score": 1,
+    "max": 1,
+    "evidence": [
+      "D, C2 and C5 — Remove the terminal room and “No other movement across tape” cannot exclude access from another approach.",
+      "D, C2 and C9 — Remove the candle and the personal checkout linking the performer to “the candle line” disappears.",
+      "B, F6 and D, C10 — Remove the double and “Ren sends Kit in privately” loses its authorized substitute, while “Keep both doing it” loses its explanation for the misleading shadow."
+    ],
+    "reason": "Each independent removal breaks a different dependency in the proof of identity, incentive to falsify the list or substitution during the solo.",
+    "failure_type": "none",
+    "severity": "none"
+  },
+  {
+    "id": "B2.1",
+    "score": 1,
+    "max": 1,
+    "evidence": [
+      "A, overview — “Five players and a separate DM”.",
+      "C, five booklet headings — “Lark Bell · Lead Passenger”, “Kit Dale · Double”, “June Park · Props captain”, “Ren Cole · Student director”, “Moss Hill · Sound operator”.",
+      "B, Running order — “Prepare five private booklets”."
+    ],
+    "reason": "The requested five players each receive a distinct role with private history and a success condition. The DM runs the game separately.",
+    "failure_type": "none",
+    "severity": "none"
+  },
+  {
+    "id": "B2.2",
+    "score": 1,
+    "max": 1,
+    "evidence": [
+      "A, overview — “Each drama club in the district gets one judged rehearsal of a three-minute solo”.",
+      "A, Opening — “the teacher's desk”.",
+      "D, C4 and C6 — “Checked Kit Dale's photo pass” and “Machine stores page images at START.”"
+    ],
+    "reason": "School drama rehearsal, teacher oversight, photo passes and a badge-operated digital copier fit the contemporary school default.",
+    "failure_type": "none",
+    "severity": "none"
+  },
+  {
+    "id": "B2.3",
+    "score": 1,
+    "max": 1,
+    "evidence": [
+      "A, overview — “Your club won today's £90 festival coach fare.”",
+      "A, Opening — “For twenty minutes you've been turning out bags, looking for the prop list. Now there are two copies on the teacher's desk.”",
+      "A, Opening — “On one, Kit signed out the candle. On the other, Lark did.”",
+      "A, Opening — “Downstairs, a coach engine turns over.” and “Why do the copies disagree?”"
+    ],
+    "reason": "The English opening places the club after its judged rehearsal with the missing list, two desk copies and the required disputed signer. The waiting coach and six o'clock decision create suspense.",
+    "failure_type": "none",
+    "severity": "none"
+  },
+  {
+    "id": "B2.4",
+    "score": 1,
+    "max": 1,
+    "evidence": [
+      "A, overview and B, Running order — “Keep B and E behind a screen.” At 6, 16 and 28 minutes release C1–C3, C4–C6 and C7–C10, then collect papers at 48–54.",
+      "B, SAY 6 and DM ONLY — “Three correct responses earn one accurate group finding.” Four answer keys cover performer, copies, alteration and motive.",
+      "B, SAY 7 — “Three votes certify an actor.” and “Three votes for the same person send a referral.”",
+      "B, DM ONLY — “Announce all successes independently” and “Ren needs Monday and no referral.”",
+      "B, SAY 7 — “Ties get the same defaults. Findings never change votes.”"
+    ],
+    "reason": "With three correct papers on all questions, three Kit votes and three Lark referrals, Kit gets the fare, Lark faces review and Kit, June and Moss succeed. With a 2–2 actor split, one blank and no majority referral, Monday follows and Ren and Lark succeed. If answers are also blank all findings stay open, June and Moss fail, and Kit loses certification. Setup, release, scoring and consequences cover every role.",
+    "failure_type": "none",
+    "severity": "none"
+  },
+  {
+    "id": "B2.5",
+    "score": 1,
+    "max": 1,
+    "evidence": [
+      "D, C6 — “811 | June Park 16:17 | Looping signature” and “812 | Lark Bell 16:23 | Square capitals”.",
+      "D, C7–C9 — “press it across the candle row”, “Underneath, the looping signature Kit Dale” and “We can't pay the £90.”",
+      "E, opening and closing — “Lark changed the list to take it.” and “At 16:42 the clerk refilled the copier”.",
+      "E, performer reconstruction — “Nobody could replace Kit behind the partition before the exit at 16:14.”"
+    ],
+    "reason": "The ten playable records and sealed account trace Kit's performance, June's first scan, Lark's financial motive, the label and second scan, disposal and delayed delivery. The solution ties those steps to the main evidence.",
+    "failure_type": "none",
+    "severity": "none"
+  },
+  {
+    "id": "B3.1",
+    "score": 1,
+    "max": 1,
+    "evidence": [
+      "B, Private briefing — “Ren quietly sent Kit in. Kit earned the fare.”",
+      "C, Kit and Ren — “played the whole solo” and “You're on. Take the real candle.”",
+      "C, June and Lark — “Kit's name was there.” and “You covered the signature with your costume label”.",
+      "C, Moss — “All you actually saw was a silhouette.”",
+      "B, DM ONLY, ending 2 — “The judge accepts your stamp. Lark gets the ticket.”",
+      "E, opening — “Kit earned the fare. Lark changed the list to take it.”"
+    ],
+    "reason": "All five accounts fit the briefing and reveal, including Moss's limited observation. Certification of either actor, reassessment and any review change the consequences alone. Even the false certification leaves Kit the true performer and Lark the person who changed the list.",
+    "failure_type": "none",
+    "severity": "none"
+  },
+  {
+    "id": "B3.2",
+    "score": 1,
+    "max": 1,
+    "evidence": [
+      "C, Lark — “You can't go without help.” and “You wanted that seat.”",
+      "D, C2 — “No transfer.”",
+      "D, C9, 16:20 — “I sat out but we've won. If I can get my name on the candle line they'll issue me the fare.”",
+      "B, Private briefing — “June had already made a precautionary copy.”",
+      "C, Lark — “The second print was a shock.”"
+    ],
+    "reason": "Financial need, withdrawal and a nontransferable award explain why Lark would use a personal label to claim credit and file the altered version. Ignorance of June's queued image explains taking the risk.",
+    "failure_type": "none",
+    "severity": "none"
+  },
+  {
+    "id": "B3.3",
+    "score": 1,
+    "max": 1,
+    "evidence": [
+      "B, F1–F6 and C, Ren — winter gift, September key loan, October training, Thursday promise, Friday appeal and withdrawal. “A few minutes later you told Kit in the foyer”.",
+      "B, F7–F10, C, Kit and June, D, C3–C6 — “16:10 first bell” to “16:13 sea” falls between 16:07 entry and 16:14 exit, after 16:06 issue and before 16:16 return and 16:17 scan.",
+      "B, F11–F14, C, Lark, D, C6–C9 and E — “At 16:19 the result went up.” Then 16:20 slip, 16:23 scan, 16:24 deposit by departure, 16:25–45 search, 16:42 refill and “Opened locked box at 16:46.”",
+      "A, Opening — “For twenty minutes you've been turning out bags”. B, Fact register — “Play starts at 17:00.”"
+    ],
+    "reason": "The dated events in all five booklets, register, cards and reveal follow the same order and clock. The solo lasts three minutes and the search lasts twenty. The opening describes discovery before the records briefing. The clerk's assigned location creates a separate route problem.",
+    "failure_type": "none",
+    "severity": "none"
+  },
+  {
+    "id": "B3.4",
+    "score": 0,
+    "max": 1,
+    "evidence": [
+      "B, Fact register preface — “The foyer contains the issue shelf, box and copier.” and “Allow one minute from there to the crossing, another to the classroom and two from foyer to office.”",
+      "D, C6 — “Reloaded 16:42. Watched two waiting jobs emerge in queue order and carried both straight upstairs.”",
+      "B, F13–F14 — “delivers both prints to desk” followed by “16:46–17:00 | Office, clerk | Clerk empties sealed returns box”.",
+      "D, C8 — “Opened locked box at 16:46.”",
+      "D, C2 and C5 — “A floor-to-ceiling paper partition seals the playing area from our seats.” Kit crosses at 16:07 and 16:14 around the 16:10–13 solo."
+    ],
+    "reason": "Kit's travel and the limited views of Moss, the judge and Ives work. The clerk can reach the classroom at 16:44 and get back to the foyer at 16:46 at best. That permits opening the foyer box there, but F14 places the emptying in the office, another two minutes away, without moving the box. This local error in the recovery route leaves the physical evidence usable.",
+    "failure_type": "contradiction",
+    "severity": "minor"
+  },
+  {
+    "id": "B3.5",
+    "score": 1,
+    "max": 1,
+    "evidence": [
+      "B, F1, C, Lark and Kit — “You owe me nothing” matches “said you owed nothing.”",
+      "B, F2, C, June and Moss — “key returned that day” matches “You gave it back the same day” and “for one afternoon”.",
+      "B, F3, C, Ren, Lark, Kit and Moss — “Moss went home. Then you drilled Kit” fits Moss's “You left before the end of rehearsal.”",
+      "B, F4 and C, June and Ren — “signed receipts for every paper transfer” and “agreed on signed handovers”.",
+      "B, F6 and C, Kit and Ren — both report “You're on. Take the real candle.”"
+    ],
+    "reason": "The five linked accounts and DM register agree on the gift, loan, roles, training, handover promise and substitute instruction. Kit's fear of repayment coexists with Lark's original assurance.",
+    "failure_type": "none",
+    "severity": "none"
+  },
+  {
+    "id": "B3.6",
+    "score": 1,
+    "max": 1,
+    "evidence": [
+      "B, Cast knowledge and C, Lark — “Kit probably performed from signature” matches “You guessed Kit had gone on.” Lark may say “I covered no writing.”",
+      "B, F6–F9 and C, Kit — “Kit hears only instruction” explains “You suspect Ren finally preferred your performance.”",
+      "B, F9–F10 and C, June — “without receipt” versus permitted “I obtained a signed handover.” The empty tray explains the failed-job inference.",
+      "B, Cast knowledge and C, Ren — “Who crossed, later copying” are unknown because “You spent the solo downstairs collecting programmes.”",
+      "B, F3 and F8, C, Moss and D, C10 — “Moss misses Kit's lesson” and “All you actually saw was a silhouette.”"
+    ],
+    "reason": "Each role knows what it witnessed or was told, with guesses distinguished from observation. The DM identifies both authorized lies and the sources of Kit's, June's and Moss's possible mistakes. Later records arrive before the final claims.",
+    "failure_type": "none",
+    "severity": "none"
+  },
+  {
+    "id": "B3.7",
+    "score": 1,
+    "max": 1,
+    "evidence": [
+      "B, Evidence register — “Every entry is an unconditional public release at the indicated round's start.”",
+      "B, Running order and D, C1–C10 headings — “Put out C1–C3”, “Add C4–C6”, “Add C7–C10” match “Round 1 · Everyone”, “Round 2 · Everyone” and “Round 3 · Everyone”.",
+      "C, Kit and June, D, C4 — “You saw June take the sheet” agrees with “passed sheet to June Park.”",
+      "C, Lark, D, C7–C8 and E — “posted the sheet in returns”, “straight through the returns slot”, “One sheet inside” and “The missing page was in locked returns.”"
+    ],
+    "reason": "Across all ten cards the contents, recipients and rounds match the register and schedule. The booklets and solution track the same candle, original and copies through their holders. The location error at inspection does not change custody or the time players receive C8.",
+    "failure_type": "none",
+    "severity": "none"
+  },
+  {
+    "id": "B4.1",
+    "score": 1,
+    "max": 1,
+    "evidence": [
+      "B, Evidence register and Running order — “Keep earlier cards visible.” and “Skip no releases.” C1–C3 at 6 minutes, C4–C6 at 16, C7–C10 at 28, papers at 48–54.",
+      "D, C7–C9 without Lark — “watched Lark press it across the candle row”, underlying signature and “We can't pay the £90.”",
+      "D, C2–C5 without Kit — “One entry at 16:07, Kit Dale” plus isolated room, issue, timed performance and exit.",
+      "D, C4 and C6 without June — “passed sheet to June Park” at 16:16 then “June Park 16:17” with the matching signature and stored image.",
+      "D, C2 and C10 without Ren — “Either lead or double may play” and “Kit gets it too.” D, C3 and C10 without Moss — “Beautiful inward turn of wrist” and both actors' training."
+    ],
+    "reason": "The compulsory public route places the complete set together before voting. Removing each player's disclosures in turn still leaves the relevant observations. June's immediate custody corroborates the badge record, and the actual performer can be established without Ren's private instruction or Moss's opinion.",
+    "failure_type": "none",
+    "severity": "none"
+  },
+  {
+    "id": "B4.2",
+    "score": 1,
+    "max": 1,
+    "evidence": [
+      "D, C2–C5 and C10 — “No other movement across tape” during a single judged take in the sealed area, and “I can't tell which one I'm watching.”",
+      "D, C1, C4 and C6 — “passed sheet to June Park”, the 16:17 June job, the 16:23 Lark job and “Machine stores page images at START.”",
+      "D, C7–C8 — “I watched Lark press it across the candle row” and “Underneath, the looping signature Kit Dale matches the first job”.",
+      "D, C2 and C9 — “No transfer”, “I'll have to give up my seat” and “I sat out but we've won.”"
+    ],
+    "reason": "Players can reconstruct all four scored answers. Exclusive access places Kit onstage. Direct transfer to June one minute before her badge scans the same sheet supports the first operator independently of the badge alone. Ives and the layers establish the second operator and act. Stored images and refill explain simultaneous appearance. The rule and two slips establish motive without needing the private financial history.",
+    "failure_type": "none",
+    "severity": "none"
+  },
+  {
+    "id": "B4.3",
+    "score": 1,
+    "max": 1,
+    "evidence": [
+      "D, C1 and C3 — “LARK BELL” and “Beautiful inward turn of wrist on second bell.”",
+      "D, C4–C5 — “watched Kit sign the blank candle cell” and “No other movement across tape.”",
+      "D, C7–C8 — “I handed it over” to Lark and “the looping signature Kit Dale matches the first job down to a dot of ink in the K.”",
+      "D, C9–C10 — “I sat out” and “Kit gets it too.”"
+    ],
+    "reason": "The strongest rival is that Lark really performed and corrected Kit's provisional checkout after a handoff. The empty sweep and watched sole approach exclude that handoff. Both actors knew the gesture, Lark admitted sitting out, and the matching signature under the label rules out an independent second checkout.",
+    "failure_type": "none",
+    "severity": "none"
+  },
+  {
+    "id": "B4.4",
+    "score": 1,
+    "max": 1,
+    "evidence": [
+      "E, performer paragraph on C2–C5 and C10 — “An honest identification by gesture could easily go wrong”.",
+      "E, scan paragraph on C1, C4 and C6 — “The empty tray delayed the paper, while the machine retained the image”.",
+      "E, motive paragraph on C2, C3 and C9 — “Lark acknowledged sitting out and proposed getting the fare through the candle line”.",
+      "E, alteration and recovery paragraphs on C1 and C6–C8 — “Ives watched Lark apply a costume label” and “The recovered original has Kit's very same signature underneath.”"
+    ],
+    "reason": "The explanation integrates C1 through C10. It separates gesture from identity, scan from print time, intent from action and the observer's view of placement from the clerk's evidence of what lay beneath. The locked original and delayed output explain both disappearance and duplication.",
+    "failure_type": "none",
+    "severity": "none"
+  },
+  {
+    "id": "B4.5",
+    "score": 1,
+    "max": 1,
+    "evidence": [
+      "C, Moss and D, C3, C5, C10 — “You'd have bet your headphones on Lark” can be challenged with “Kit gets it too” and the sole entry.",
+      "C, Kit and Ren — “You suspect Ren finally preferred your performance” can be compared to “I'm out.” D, C9 independently says “I sat out”.",
+      "C, June and D, C4, C6 — “the job had probably failed” conflicts with “Watched two waiting jobs emerge”. “I obtained a signed handover” can be questioned against Vale's transfer to June and the absence of an identified onward recipient.",
+      "C, Lark and D, C1, C7–C9 — “I covered no writing” meets the witnessed placement, “raised rectangle” and underlying Kit signature.",
+      "B, F1–F2 and C, Kit, June and Moss — “You owe me nothing” and “key returned that day” place the gift and cabinet loan outside Friday's chain."
+    ],
+    "reason": "Players can test the apparent second sign-out, wrist identification, suspected preference, failed print and denial before deciding. Ren can press June for the promised receipt or recipient. Even if June stays silent, a supposed handover cannot explain away the witnessed alteration. The earlier favors have independent accounts and do not establish Friday access.",
+    "failure_type": "none",
+    "severity": "none"
+  },
+  {
+    "id": "B5.1",
+    "score": 1,
+    "max": 1,
+    "evidence": [
+      "C, Lark — “The second print was a shock.” Lark knows the label and financial purpose.",
+      "C, Kit — “played the whole solo” and “You saw June take the sheet.”",
+      "C, June — “You left the original on the shelf without a receipt”.",
+      "C, Ren — “Lark showed you shaking fingers” and “you told Kit in the foyer”.",
+      "C, Moss — “At the second bus bell you saw that very turn.”"
+    ],
+    "reason": "All five can influence attribution, copy order, certification or review with distinct firsthand information. Lark lacks June's prior job and direct stage knowledge, Kit lacks the alteration, June lacks later custody, Ren lacks the stage and copying events, and Moss lacks the second lesson and paperwork.",
+    "failure_type": "none",
+    "severity": "none"
+  },
+  {
+    "id": "B5.2",
+    "score": 1,
+    "max": 1,
+    "evidence": [
+      "C, Lark — “Offer the location of the original for discretion.” C, Kit — “demonstrate the wrist turn for a public endorsement.”",
+      "C, June — “Trade the time of your copy request” or admit the unattended sheet.",
+      "C, Ren — “Offer your rehearsal history for support for Monday.”",
+      "C, Moss — “retract your identification in front of the whole group or defend it as an impression.”",
+      "B, SAY 6–7 — “three matching answers in substance” and “Three votes for the same person send a referral.”"
+    ],
+    "reason": "Lark can bargain against referral, Kit solicit certification, June help secure three accurate copy accounts, Ren build support for Monday without review, and Moss correct the performer finding and lobby for a referral. Each can cast a deciding vote or supply a third matching answer. The conflicting goals are individually reachable.",
+    "failure_type": "none",
+    "severity": "none"
+  },
+  {
+    "id": "B5.3",
+    "score": 1,
+    "max": 1,
+    "evidence": [
+      "C, Lark to June — “When did you last see the sheet?”",
+      "C, Kit to Ren — “Why did you send me?”",
+      "C, June to Moss — “Could you see the actor's face?”",
+      "C, Ren to Lark — “Can I tell them what happened at four?”",
+      "C, Moss to Kit — “What did your hand do on the second bell?”"
+    ],
+    "reason": "Lark needs June's custody history to judge exposure. Kit needs Ren's backing for the seat. June wants Moss's help separating stage identity from paperwork while protecting her office. Ren wants to explain the change without cornering Lark. Moss needs Kit's account to check a portfolio credit. The receipt, gift and key loan give these exchanges personal costs.",
+    "failure_type": "none",
+    "severity": "none"
+  },
+  {
+    "id": "B5.4",
+    "score": 1,
+    "max": 1,
+    "evidence": [
+      "D, C1 — “a looping signature” versus “square capitals” with the same issue and return times.",
+      "D, C3 and C, Moss — “Beautiful inward turn of wrist” supports Moss's initial identification of Lark.",
+      "D, C4–C6 — “watched Kit sign the blank candle cell” and the later 16:23 capitals job favor alteration after Kit performed.",
+      "B, SAY 4–5 — “Prepare two competing accounts” and “Then go round again for defences.”"
+    ],
+    "reason": "Early players can defend Lark as performer with a corrected list or Kit as performer whose credit was overwritten. The gesture, warning line, signature, access and copier records provide successive grounds for challenge. Both accusation and defense turns precede commitment.",
+    "failure_type": "none",
+    "severity": "none"
+  },
+  {
+    "id": "B5.5",
+    "score": 1,
+    "max": 1,
+    "evidence": [
+      "D, C1 — “A faint straight line runs under the capitals.”",
+      "D, C8 — “a raised rectangle printed LARK BELL” with Kit's signature underneath.",
+      "D, C3 and C10 — “Beautiful inward turn of wrist” becomes shared technique when “Kit gets it too.”",
+      "B, Running order — “28–40 | Add C7–C10”, “40–48 | SAY 5” and “48–54 | SAY 6 then SAY 7”."
+    ],
+    "reason": "The last envelope turns an ambiguous print mark into evidence of concealment and weakens an apparent identification. Players have twelve minutes for competing accounts and eight more for accusations and defenses before writing.",
+    "failure_type": "none",
+    "severity": "none"
+  },
+  {
+    "id": "B6.1",
+    "score": 1,
+    "max": 1,
+    "evidence": [
+      "B, Running order — “Before locking decisions read only A's opening, specified SAY blocks and released cards.”",
+      "C, June — “To protect your position you may say” and “You can't invent a signatory.”",
+      "D, C7 — “Round 3 · Everyone” followed by “Volunteer A. Ives · signed Friday 16:51”.",
+      "E — “Read only after all papers are locked.”"
+    ],
+    "reason": "Across the overview, script, five booklets, ten cards and reveal, players can distinguish memories, allowed claims, objectives and witness records. Timing and audience cues separate facilitator actions from speech without obstructing the story.",
+    "failure_type": "none",
+    "severity": "none"
+  },
+  {
+    "id": "B6.2",
+    "score": 1,
+    "max": 1,
+    "evidence": [
+      "A, Opening — “Whose name, if anyone's, will you put in that envelope?”",
+      "C, Kit and Lark — “You dread being asked to pay it back tonight” and “You can't go without help.”",
+      "B, SAY 3 — “Try tracing the candle and the sheet separately.”",
+      "B, endings — “the double takes the front seat”, “Lark gets the ticket” or “On Monday the screen comes down.”"
+    ],
+    "reason": "The ticket links the friends' reversed financial circumstances to a disputed performance and altered record. Investigating those two histories informs the opening choice, the fate of the seat and the separate conduct decision.",
+    "failure_type": "none",
+    "severity": "none"
+  },
+  {
+    "id": "B6.3",
+    "score": 1,
+    "max": 1,
+    "evidence": [
+      "A, overview and D, C3 — “Lark's double” and “Beautiful inward turn of wrist” prepare C10's “Kit gets it too.”",
+      "D, C1 — “A triangular bite” and “A faint straight line” prepare C8's “Torn triangle matches both prints” and “raised rectangle”.",
+      "C, June — “The copier said it needed paper.” D, C6 — “Machine stores page images at START.”",
+      "A, overview and D, C2 — “£90 festival coach fare” and “No transfer” prepare C9's “I'll have to give up my seat.”"
+    ],
+    "reason": "The early shadow, matching damage, line, paper warning and fare restriction each acquire a specific later meaning. The substitute, single altered original, simultaneous prints and reason for the deception all have prior preparation.",
+    "failure_type": "none",
+    "severity": "none"
+  }
+]

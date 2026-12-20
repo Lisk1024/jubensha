@@ -15,3 +15,61 @@ One rating. Sample SD undefined. Deductions: none. The original array supplies t
 C2 precedes C1 by six seconds and C4 closes the passage. C3 and C6 distinguish a valid signature on the blank from an authorised transfer. C8–C10 support a blocked signal, not a second lawful transfer. Releasing C1 and C2 publicly in round two and C5 by its end removes a disclosure bottleneck. Three Pip votes can waive the legal result. A two-two-one split releases the seat. Two commendations determine a second shift independently. The repeated use of public recordings (C7, C9, C10) also limits how long private testimony retains bargaining value.
 
 All 30 rows include quoted fragments. The quotation scan found no mismatch after case, whitespace and typographic normalisation. The C3 transfer rule and the C6 empty signature column support the result independently of testimony.
+
+## Offline summary
+
+<details>
+<summary>Single-game check from the campaign directory</summary>
+
+```json
+{
+  "valid_input_structures": 5,
+  "rubric_maxima": {
+    "B1": 5,
+    "B2": 5,
+    "B3": 7,
+    "B4": 5,
+    "B5": 5,
+    "B6": 3
+  },
+  "ratings": [
+    "q46/rating-01.json"
+  ],
+  "dimensions": {
+    "B1": [
+      5
+    ],
+    "B2": [
+      5
+    ],
+    "B3": [
+      7
+    ],
+    "B4": [
+      5
+    ],
+    "B5": [
+      5
+    ],
+    "B6": [
+      3
+    ]
+  },
+  "mean_dimensions": {
+    "B1": 5,
+    "B2": 5,
+    "B3": 7,
+    "B4": 5,
+    "B5": 5,
+    "B6": 3
+  },
+  "totals": [
+    30
+  ],
+  "mean": 30,
+  "sample_sd": null,
+  "disputed": []
+}
+```
+
+</details>

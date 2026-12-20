@@ -1,0 +1,1 @@
+{"theme_items":["The Classroom at the End of the Corridor","Candle","Double"],"players":5,"premise":"After rehearsal, the drama club finds two copies of its missing prop list on the teacher’s desk. Why do the copies disagree about who signed out the candle?"}

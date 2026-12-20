@@ -11,12 +11,12 @@ This table tracks status. Hand off one task at a time after checking its accepta
 | Onboarding | Complete | Codex · 2026-12-19 | Check the [brief summary](REQUIREMENTS.md) and [runbook](RUNBOOK.md) in a fresh read-only handoff. |
 | Architecture | Complete | Codex · 2026-12-19 | Clarify the S0 baseline and planned modular S1. |
 | P3b | Complete | Codex · 2026-12-20 | Verify [F0](../evaluation/protocol.md) and record the authorised scope. Run S0 on T1–T3 in fresh sessions and obtain three evidence-based ratings. |
-| P3c | In progress | Codex · 2026-12-20 | Build modular S1 from development evidence and rerun a material failure for Q6. Compare the plain prompt, S0 and S1 on V1–V2, including V2 blind trials. Select and pin the candidate. |
-| P4 | Open | Generation | Save the candidate version's input.md and unedited output.md in submission/final/. Store provenance and the §§6 and 12 hosting, deduction and scoring review separately. |
+| P3c | Complete | Codex · 2026-12-20 | Build modular S1 from development evidence and rerun a material failure for Q6. Compare the plain prompt, S0 and S1 on V1–V2, including V2 blind trials. Selected [S1](../evaluation/runs/iteration-01/S1/jubensha/SKILL.md) at `0cc3e8a` under the frozen rule. |
+| P4 | Open | Generation | Pending separate approval. Stage the seven selected S1 files and preserve the archived S0. Save the candidate version's input.md and unedited output.md in submission/final/. Store provenance and the §§6 and 12 hosting, deduction and scoring review separately. |
 | P5 | Open | Report | Write submission/report.md. Answer Q1–Q7 with evidence. Make Q7 sufficient for a new operator and state the runtime independence requirement from §2. |
 | P6 | Open | Independent review | Lock F1 and verify Q7 independently before commissioning H1 (formerly T4). Run the frozen Skill, obtain dual ratings and blind comparison, check originality against P4 and record findings in the campaign report. Verify final submission contents. |
 
-## S1 design after P3b
+## S1 design tested in P3c
 
 Keep S0 intact for comparison. Build one portable Skill with three responsibilities.
 
@@ -26,7 +26,7 @@ Keep S0 intact for comparison. Build one portable Skill with three responsibilit
 | `references/` | Reusable design and review guidance, such as how to detect an alternative explanation | Link each guide to a concrete risk and specify when to apply it. |
 | `assets/` | Blank, static templates, such as a timeline or clue distribution table | Each template is used by a named stage and contains no prewritten solution. |
 
-Choose specific files after examining T1–T3. Test the complete package using the [runbook](RUNBOOK.md). Report benefits, regressions and input length. Compare whole versions under R1. A score difference alone cannot establish which individual resource caused it.
+The [campaign](../evaluation/runs/iteration-01/campaign.md) pins the seven files and assembly order. The [report](../evaluation/runs/iteration-01/report.md) covers input cost, regressions and whole-package comparisons under R1. A score difference alone cannot establish which individual resource caused it.
 
 ## Submission checks
 

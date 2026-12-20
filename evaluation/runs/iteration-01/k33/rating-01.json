@@ -1,0 +1,428 @@
+[
+  {
+    "id": "B1.1",
+    "score": 1,
+    "max": 1,
+    "evidence": [
+      "D, C6, Room register — “Sole door at the end of the central corridor.”",
+      "C, Nell — “In the last classroom you followed the chalk line north” and “held the light behind the paper.”",
+      "D, C9 — “Chipped saucer, short candle and work slip in Nell Wade's hand.”",
+      "B, The fixed history — “A newly fitted turning mirror gave West a virtual double of the pupil East saw directly.”"
+    ],
+    "reason": "Players investigate a single terminal classroom, the use of an actual candle there and a second apparent Nell produced by reflection. All three items occur in the action or in evidence players can examine.",
+    "failure_type": "none",
+    "severity": "none"
+  },
+  {
+    "id": "B1.2",
+    "score": 1,
+    "max": 1,
+    "evidence": [
+      "D, C6 — “Sole door at the end of the central corridor.”",
+      "D, C7 — “Both wings end against the south wall of the same classroom.”",
+      "B, Closing procedure, answer 1 — “Nell alone walked north inside the terminal classroom.”"
+    ],
+    "reason": "The central corridor delivers Nell into the one room at the ends of both wings. Its controlled entrance and shared sight lines let one occupancy record constrain both sightings.",
+    "failure_type": "none",
+    "severity": "none"
+  },
+  {
+    "id": "B1.3",
+    "score": 1,
+    "max": 1,
+    "evidence": [
+      "B, F6 — “Both pairs saw the flame dip when Nell stumbled and caught the saucer.”",
+      "D, C9 — “Fresh wax on the loose bottom edge of the roll.”",
+      "D, C9 — “Held against a lamp, tiny holes below the lettering spell EWAN SAYER.”"
+    ],
+    "reason": "The candle reveals the missing name during the outage, leaves a trace on the paper and supplies a distinctive movement that links the eyewitness accounts.",
+    "failure_type": "none",
+    "severity": "none"
+  },
+  {
+    "id": "B1.4",
+    "score": 1,
+    "max": 1,
+    "evidence": [
+      "A, overview — “An accusation of impersonation would end the school's experiment with pupil custody of the memorial.”",
+      "D, C3 — “Two matching grey capes”",
+      "E, solution — “West looked into a mirror that showed the same line from the side.”"
+    ],
+    "reason": "Double means a reflected second appearance. A costumed substitute offers a competing reading with consequences for Kit and the pupils' custody of the roll.",
+    "failure_type": "none",
+    "severity": "none"
+  },
+  {
+    "id": "B1.5",
+    "score": 1,
+    "max": 1,
+    "evidence": [
+      "D, C6–C7 — “No other traffic.” and “Both wings end against the south wall of the same classroom.”",
+      "D, C1 and C9 — “The light fell sharply and rose.” and “Try a light behind the pin marks for Kit.”",
+      "D, C7–C8 — “Old clear pane behind it wholly covered.” and “On repetition from West I saw him cross right”"
+    ],
+    "reason": "Remove the shared room at the corridor end and the one gate no longer establishes who was in both lines of sight. Remove the candle alone and the blackout prevents the backlighting as described and removes the shared dip. Remove the optical double alone and the westward vantage no longer explains the apparent rightward crossing and changed shoulder.",
+    "failure_type": "none",
+    "severity": "none"
+  },
+  {
+    "id": "B2.1",
+    "score": 1,
+    "max": 1,
+    "evidence": [
+      "A, Company — “Six players and a separate DM.”",
+      "C, separate booklet headings — “Nell Wade”, “Ruth Penn”, “Orrin Vale”, “Kit Sayer”, “Alice Bly”, “Hugh Dane”.",
+      "B, Running the hearing — “give each player only their booklet.”"
+    ],
+    "reason": "The six public identities each have their own playable material. The confidential guide assigns facilitation to an additional person.",
+    "failure_type": "none",
+    "severity": "none"
+  },
+  {
+    "id": "B2.2",
+    "score": 1,
+    "max": 1,
+    "evidence": [
+      "A, Setting — “Greyling Island Residential School, 17 November 1932”",
+      "A, Read aloud — “the lights of the fishing fleet lying quite still beyond the reef” and “The mason sails at dawn.”",
+      "B, F2 — “while the school attended chapel” and “He left on the afternoon boat.”",
+      "D, C4–C5 — “by wireless signal” and “Both mechanical clocks running continuously”"
+    ],
+    "reason": "The residential school routine, isolation by sea, period communications and mechanical timekeeping support the requested island setting in 1932 throughout the hearing.",
+    "failure_type": "none",
+    "severity": "none"
+  },
+  {
+    "id": "B2.3",
+    "score": 1,
+    "max": 1,
+    "evidence": [
+      "A, overview — “Tonight, during a blackout, two groups reported seeing Nell Wade carrying a lit candle in different wings.”",
+      "A, overview — “East places the passage before the six o'clock supper bell, West after it.”",
+      "A, Read aloud — “leaving six pale rings on the table” and “tell me how these two accounts can stand together.”",
+      "D, C1–C2 — “East dial then 5:56.” and “West dial 6:02.”"
+    ],
+    "reason": "The English opening poses the exact paired-sighting puzzle with the discrepant clocks and opposite bell placements. Quiet images of abandoned supper and an impending permanent omission sustain the restrained, melancholy suspense.",
+    "failure_type": "none",
+    "severity": "none"
+  },
+  {
+    "id": "B2.4",
+    "score": 1,
+    "max": 1,
+    "evidence": [
+      "B, Running the hearing — “Read A, then give each player only their booklet.” Rounds 1–3 release “C1–C3”, “C4–C6” and “C7–C10”.",
+      "B, Closing procedure — “Four raised hands adopt that answer.” and “An absent proposal, split vote or fewer hands leaves that question unanswered.”",
+      "B, Closing procedure — “Four or more Add and accurate”, “Four or more Release” and “Otherwise — The empty wall.”",
+      "B, Running the hearing — “A no or silence leaves it out.”",
+      "B, Personal success table — “Seven names and Ruth undertakes repairs.” and “Alice accepts responsibility and Hugh declines recognition.”"
+    ],
+    "reason": "The guide supplies setup, timing, four answer keys and deterministic outcomes. Adopt all four correct answers by at least four hands each and vote four Add for Seven names. Four Release yields Six names even with missing answers. A 3–3 slate vote, general abstention or inaccurate Add majority leaves the wall empty. Silent undertakings are omitted. The table resolves Nell by Seven and repairs, Ruth by cape and resignation, Orrin by accuracy and retention, Kit by Seven and recognition, Alice by Six and deposit, and Hugh by Alice's admission and his refusal.",
+    "failure_type": "none",
+    "severity": "none"
+  },
+  {
+    "id": "B2.5",
+    "score": 1,
+    "max": 1,
+    "evidence": [
+      "D, C6 — “IN 17:58:30, OUT 18:01:20, both key 4.”",
+      "D, C9 — “Try a light behind the pin marks for Kit.”",
+      "E, solution — “Both give 5:59 (C5).” and “Hugh rang at six (C4).”",
+      "E, solution — “North became rightward motion.” and “Alice omitted him on orders, despite an intact transfer of seven names (C10).”"
+    ],
+    "reason": "C1–C10 are readable evidence. The fixed history and solution reconstruct Nell's errand, the exclusion of another walker, the two views, the clock corrections and bell, and the hiring dispute behind the missing name.",
+    "failure_type": "none",
+    "severity": "none"
+  },
+  {
+    "id": "B3.1",
+    "score": 0,
+    "max": 1,
+    "evidence": [
+      "B, The fixed history, opening — “Nell wanted to recover the spelling of the relief hand's surname”",
+      "C, Nell — “Kit asked you to settle whether his father's first name had one n or two. You promised to look tonight.”",
+      "D, C9 — “Ewan Sayer. One n.”",
+      "E, solution — “Nell walked once.” and “Her slip, the wax and the illuminated letters tell us why (C9).”",
+      "B, Running the hearing — “No undertaking changes the past.”"
+    ],
+    "reason": "Across all six accounts and three endings the same pupil, mirror, clocks and bell account for the incident. The guide nevertheless gives a different spelling problem as the reason for the errand. The promised check and its recorded answer concern Ewan, the only part containing an n. No second request about Sayer is established. This local discrepancy changes what Nell set out to verify while leaving the full name and adjudication intact.",
+    "failure_type": "contradiction",
+    "severity": "minor"
+  },
+  {
+    "id": "B3.2",
+    "score": 1,
+    "max": 1,
+    "evidence": [
+      "A, overview — “Tomorrow a mason will take the paper away to copy it onto slate.”",
+      "C, Nell — “Last January you pricked the letters through an old draft” and “You had no leave to lift the paper.”",
+      "D, C9 — “Get the spelling before they take it away.”",
+      "D, C10 — “Letter only the six established hands.”"
+    ],
+    "reason": "Nell knows an unlettered name survives in the perforations, has promised Kit help and faces a deadline. Backlighting retrieves the spelling of both parts of the name. Her lack of permission explains secrecy, and the governors' employment objection explains Alice's omission.",
+    "failure_type": "none",
+    "severity": "none"
+  },
+  {
+    "id": "B3.3",
+    "score": 1,
+    "max": 1,
+    "evidence": [
+      "B, F4–F5 — “Ruth lent her the candle in its chipped saucer there at 17:56” and “a thirty-second walk” to entry “at 17:58:30.”",
+      "C, Ruth — “The clock showed 17:56 there too. The bell followed.” C, Orrin — “I read 17:56 as the candle dipped.”",
+      "C, Kit and Alice — “The clock showed 18:02.” and “West read 18:02.”",
+      "D, C5 — “17:45 | 17:42 | 17:48” and “18:10 | 18:07 | 18:13”.",
+      "C, Nell and Hugh — “You copied it before hearing the bell.” and “At 18:04 in the vestry you found a chipped saucer”.",
+      "B, F8 — “Nell left at 18:01:20” and “at 18:02.” E — “Both give 5:59 (C5).”"
+    ],
+    "reason": "F1–F8, the six booklets, C1–C10 and E fit one sequence. Ruth can reach East at 17:57 station time. Her second 17:56 is a slow dial reading at 17:59, the same minute as West's fast 18:02. Nell enters after the 17:58 failure, reads the margin before the 18:00 stroke, exits after restoration and has forty seconds for the thirty-second return before Hugh finds the packet. The later checks are separate from the incident.",
+    "failure_type": "none",
+    "severity": "none"
+  },
+  {
+    "id": "B3.4",
+    "score": 1,
+    "max": 1,
+    "evidence": [
+      "B, F4–F5 — “walked the minute to East” and “Nell took the central corridor, a thirty-second walk”.",
+      "D, C7 — “East clear, looking straight up the northbound chalk line.” and “reflecting the view from due east into West.”",
+      "D, C8 — “From East I saw him recede.” and “from West I saw him cross right, rag on the arm nearest me, looking like his right.”",
+      "C, Hugh — “You saw neither wing.” B, F7 — “West heard nothing through the shut storm doors.”"
+    ],
+    "reason": "The route times accommodate Ruth, Nell and the returned items. Ruth and Orrin face up the line behind Nell. Kit and Alice look north but the plate turns their view east, giving them her left side and mapping north to apparent right. Hugh's yard station requires no view of either port. The positions and trial support all six accounts.",
+    "failure_type": "none",
+    "severity": "none"
+  },
+  {
+    "id": "B3.5",
+    "score": 1,
+    "max": 1,
+    "evidence": [
+      "B, People at the outage, Nell — “Own walk and promise to Kit”",
+      "C, Nell and Kit — “You promised to look tonight.” and “Nell promised to look for his name.”",
+      "C, Kit and Hugh — “Your father Ewan boarded the lost launch after Hugh called at your cottage.” and “You hired Kit's father without the governors' authority”.",
+      "C, Ruth and Kit — “You sewed another such cape for Kit's understudy work” and “You borrowed Ruth's second cape”.",
+      "C, Alice — “you watched Nell prick the draft” and D, C10 — “Wade transferred all seven names by needle.”",
+      "C, Orrin — “At East beside Ruth” and C, Ruth — “Beside Orrin”."
+    ],
+    "reason": "The linked roles and DM record agree about kinship, hiring, the two witness pairs, the extra costume, the shared January work and Nell's promise to check Kit's father's name. The guide's discrepancy about which part interested Nell does not give Kit or Nell a conflicting promise to another person or a different undertaking.",
+    "failure_type": "none",
+    "severity": "none"
+  },
+  {
+    "id": "B3.6",
+    "score": 1,
+    "max": 1,
+    "evidence": [
+      "B, People at the outage — “Only the quoted cover statements there may be knowingly false.”",
+      "C, Nell and Kit — “The holes read Ewan Sayer” and “You have no idea whether she found it.”",
+      "C, Orrin — “because it did last week.” C, Alice — “The West port was clear yesterday.”",
+      "B, People at the outage, Kit and Hugh — “Thinks Nell came through West” and “Suspects a late bell report means a second trip.”",
+      "E, last explanatory paragraph — “Ruth and Kit feared the consequences of the extra cape” and “Orrin missed his check and wanted to keep his allowance.”"
+    ],
+    "reason": "The booklets and DM limits distinguish Nell's direct discovery, Ruth's sewing and loan, Orrin's prior clock experience, Kit's rehearsal and unconfirmed hope, Alice's outdated view and Hugh's hiring, stroke and later find. The public reports are available before questioning. The guide identifies each allowed denial or excuse, the mistaken interpretations and the limits of each witness's access.",
+    "failure_type": "none",
+    "severity": "none"
+  },
+  {
+    "id": "B3.7",
+    "score": 1,
+    "max": 1,
+    "evidence": [
+      "B, Evidence register — “All recipients are the whole table. Each release is automatic.”",
+      "B, Running the hearing — “Release C1–C3.”, “Release C4–C6.” and “Release C7–C10.”",
+      "D, C1, C5 and C9 headers — “Round 1 — Everyone”, “Round 2 — Everyone” and “Round 3 — Everyone”.",
+      "C, Hugh — “At 18:04 in the vestry you found a chipped saucer, candle and a slip bearing Ewan's name.” D, C9 — “Found at 18:04 by H. Dane.”",
+      "E — “the single gate recorded nobody else before she left at 18:01:20 (C6).”"
+    ],
+    "reason": "The register, staged instructions and all ten card labels agree. C1–C3 match the witness and costume histories, C4–C6 the independent logs, C7–C8 the fitting and later trial, and C9–C10 the returned material and January records. The six booklets and reveal place the same evidence with its sources without requiring premature distribution.",
+    "failure_type": "none",
+    "severity": "none"
+  },
+  {
+    "id": "B4.1",
+    "score": 1,
+    "max": 1,
+    "evidence": [
+      "B, Running the hearing — “Read released D cards verbatim to everyone and repeat on demand.” and “Never skip a release.”",
+      "B, rounds 1–4 — “Release C1–C3.” then “Release C4–C6.” then “Release C7–C10.” before “Take answers and decisions as specified.”",
+      "D, C6 — “I watched Nell take key 4 into the corridor alone and return it herself.”",
+      "D, C9–C10 — “Try a light behind the pin marks for Kit.” and “Relief hand Ewan Sayer, engaged by me this morning.”"
+    ],
+    "reason": "A table can pass every private turn and still combine both reports and the costume book in round 1, timing and occupancy in round 2, then optics, trial, errand and hiring in round 3 before voting. Remove Nell's account and C6/C9 recover her movement and purpose. Without Ruth, C1/C3/C9 give the cape, dip and saucer. Without Orrin, C1/C4/C5 supply the time sequence. Without Kit, C2/C3/C6 establish the view, disguise lead and exclusion. Without Alice, C2/C7/C8/C10 supply the view and omission. Without Hugh, C4/C9/C10 give the stroke, find and hiring. None requires an undertaking.",
+    "failure_type": "none",
+    "severity": "none"
+  },
+  {
+    "id": "B4.2",
+    "score": 1,
+    "max": 1,
+    "evidence": [
+      "D, C1–C2 — “star at her left shoulder” and “Star on the near shoulder, apparently her right.”",
+      "D, C4–C5 — “At 18:00 precisely by wireless signal” and “untouched between checks, usual steady rates.”",
+      "D, C6–C8 — “No other traffic.”, “opaque silvered plate” and “On repetition from West I saw him cross right”.",
+      "D, C2 — “We heard no bell. We put it after supper call by the time.”",
+      "D, C9–C10 — “Fresh wax on the loose bottom edge of the roll.” and “We did not approve Dane's engagement of Sayer.”"
+    ],
+    "reason": "Before closing, the register and plate identify one walker, the direct view and trial establish direction and shoulder, and the two three-minute corrections put both sightings at 17:59 before Hugh's stroke. West explicitly explains its inference. The work slip, wax, pinholes and January orders supply Nell's purpose, method, result and cause of the omission. The precise state of the storm doors that night is unnecessary to the required inference that West relied on its dial.",
+    "failure_type": "none",
+    "severity": "none"
+  },
+  {
+    "id": "B4.3",
+    "score": 1,
+    "max": 1,
+    "evidence": [
+      "D, C3 — “First issued to N. Wade, second to K. Sayer for rehearsal.”",
+      "D, C6 — “At 17:50 I checked the navigation classroom empty” and “IN 17:58:30, OUT 18:01:20, both key 4.”",
+      "D, C6 — “I watched Nell take key 4 into the corridor alone and return it herself.”",
+      "D, C7 — “Old clear pane behind it wholly covered.”"
+    ],
+    "reason": "A second cape suggests a stand-in making the other passage, possibly beyond the West port. The empty room, secured openings, single-person gate and witnessed key use exclude another walker inside. The opaque plate excludes a visible crossing behind it. These constraints discriminate even if Kit's denial is distrusted.",
+    "failure_type": "none",
+    "severity": "none"
+  },
+  {
+    "id": "B4.4",
+    "score": 1,
+    "max": 1,
+    "evidence": [
+      "E, paragraphs 2–3 — “The two capes made Kit a plausible stand-in (C3).” and “Both pairs caught the same dip of light over a chipped rim (C1, C2).”",
+      "E, paragraphs 2–3 — “A silvered plate covered it completely (C7).” and “exactly as in the rag trial (C8).”",
+      "E, paragraph 4 — “Add three minutes to East's 5:56. Subtract three from West's 6:02.” and “Hugh rang at six (C4).”",
+      "E, paragraph 5 — “Her slip, the wax and the illuminated letters tell us why (C9).” and “Alice omitted him on orders, despite an intact transfer of seven names (C10).”"
+    ],
+    "reason": "E accounts for C1–C10. The cape establishes opportunity, the gate and blocked pane exclude the alternative, the later trial demonstrates the optics and the common dip supports the match. The correction resolves the apparent interval and distinguishes a heard stroke from a judgment by clock. Physical traces corroborate the slip, and the orders explain the blank. The solution also explains the possible denials.",
+    "failure_type": "none",
+    "severity": "none"
+  },
+  {
+    "id": "B4.5",
+    "score": 1,
+    "max": 1,
+    "evidence": [
+      "B, Running the hearing — “Seen, heard or supposed?” and “Public cards take precedence.”",
+      "D, C2–C3 — “We put it after supper call by the time.” and “Two matching grey capes”.",
+      "D, C5–C8 — “usual steady rates”, “No other traffic.”, “Old clear pane behind it wholly covered.” and “looking like his right.”",
+      "D, C9–C10 — “tiny holes below the lettering spell EWAN SAYER.” and “Letter only the six established hands.”"
+    ],
+    "reason": "The apparent second journey, opposite shoulder and old clear view can be tested against the offsets, gate, fitting and trial. Of the six covers, C9 challenges Nell's denial, C3 challenges Ruth and Kit, C10 challenges Alice's excuse and Hugh's denial, and Moss's independent C5 checks let players challenge Orrin's claimed diligence and bypass his confidence. Proving who personally checked a dial or sewed a cape is unnecessary.",
+    "failure_type": "none",
+    "severity": "none"
+  },
+  {
+    "id": "B5.1",
+    "score": 1,
+    "max": 1,
+    "evidence": [
+      "C, Nell — “You copied it before hearing the bell.” C, Ruth — “without charging the cloth to wardrobe.”",
+      "C, Orrin — “You missed today's radio check” and C, Kit — “left it under your seat at West before the outage.”",
+      "C, Alice — “The West port was clear yesterday.” C, Hugh — “You hired Kit's father without the governors' authority”.",
+      "B, People at the outage, Nell — “Has never seen the new apparatus from West.”"
+    ],
+    "reason": "Nell can explain the errand, Ruth the costume and loan, Orrin why to verify time, Kit the cape's whereabouts, Alice the old view and omission, and Hugh the hiring and bell. Each can inform the reconstruction or slate decision. No booklet combines the new optics, clock calibration, occupancy proof and errand.",
+    "failure_type": "none",
+    "severity": "none"
+  },
+  {
+    "id": "B5.2",
+    "score": 1,
+    "max": 1,
+    "evidence": [
+      "B, Running the hearing — “Each player controls one independent undertaking” and “Saying yes at closing enters it in the minutes regardless of the vote.”",
+      "B, Personal success, Nell and Kit — “Seven names and Ruth undertakes repairs.” and “Seven names and Hugh signs recognition.”",
+      "B, Personal success, Ruth and Orrin — “Kit offers the cape and Orrin resigns.” and “Group accurate and he retains office by declining resignation.”",
+      "B, Personal success, Alice and Hugh — “Six names and Nell deposits the private copy.” and “Alice accepts responsibility and Hugh declines recognition.”"
+    ],
+    "reason": "Nell and Kit can build an accurate Add majority and bargain for repairs and recognition. Ruth can trade repairs to secure the cape and press for resignation. Orrin can lead the correction and keep office. Alice can vote Release and negotiate a deposit. Hugh can seek Alice's admission and withhold his signature. All six paths are legal, including the costly concessions opposed by another player's objective. Individual votes, disclosures and promises give each player leverage.",
+    "failure_type": "none",
+    "severity": "none"
+  },
+  {
+    "id": "B5.3",
+    "score": 1,
+    "max": 1,
+    "evidence": [
+      "C, Nell — “Which shoulder did you mark on my cape?” C, Ruth — “Where did you leave the rehearsal cape?”",
+      "C, Orrin — “What did you use to time the bell?” and “The fee allowance keeps you here.”",
+      "C, Kit — “Could you read the last line?” and “Hugh's signed recognition of your father.”",
+      "C, Alice — “Did you actually hear the bell after the light?” and “keeping a private record for the family.”",
+      "C, Hugh — “Who told you to leave a man off the roll?” and “Your pension depends on their goodwill.”"
+    ],
+    "reason": "Nell needs Ruth's sewing evidence and repairs. Ruth needs Kit's cooperation and wants Orrin's fee benefit. Orrin needs Hugh's timing to establish the sequence while protecting his place. Kit needs Nell's result and Hugh's signature. Alice can check Orrin's hearing and seek Nell's deposit while obeying the governors. Hugh wants Alice to own the omission so he can protect his pension.",
+    "failure_type": "none",
+    "severity": "none"
+  },
+  {
+    "id": "B5.4",
+    "score": 1,
+    "max": 1,
+    "evidence": [
+      "D, C1–C2 — “The light fell sharply and rose.” and “A nick in the saucer showed when the flame dipped and recovered.”",
+      "D, C3 — “Two matching grey capes, each with a silver star sewn to the left shoulder.”",
+      "B, Examination — “Ask for two possible routes for the light.”",
+      "B, Reconstruction — “Give every player an opportunity to accuse or propose a reconstruction and every challenged person a reply.”"
+    ],
+    "reason": "Different movements, times and a spare costume initially support impersonation or two journeys. The matched stumble and rim support a single event. Players can defend either reading, test the apparent interval against C5, then use C6–C8 to challenge a second walker and explain the view before voting.",
+    "failure_type": "none",
+    "severity": "none"
+  },
+  {
+    "id": "B5.5",
+    "score": 1,
+    "max": 1,
+    "evidence": [
+      "D, C2 — “West dial 6:02.” and “apparently her right.”",
+      "D, C5 — “17:45 | 17:42 | 17:48”.",
+      "D, C8 — “rag on the arm nearest me, looking like his right.”",
+      "B, Running the hearing — “Examination, 18 minutes.”, “Reconstruction, 20 minutes.” and “Allow final negotiations.”"
+    ],
+    "reason": "The second release turns an apparent six-minute gap into coincident clock minutes. The third makes the apparently wrong shoulder evidence for a reflection. Timed discussion, replies and negotiation precede the separate closing round.",
+    "failure_type": "none",
+    "severity": "none"
+  },
+  {
+    "id": "B6.1",
+    "score": 1,
+    "max": 1,
+    "evidence": [
+      "A, Read aloud — “The power is back.”",
+      "B, Running the hearing — “Keep B and E closed. Read released D cards verbatim to everyone and repeat on demand.”",
+      "C, Kit — “You may say ‘I never borrowed a cape’” and “Decide whether to make that offer in the minutes.”",
+      "D, C7 — “Round 3 — Everyone” and E heading — “Sealed solution — read after decisions”."
+    ],
+    "reason": "The public speech, facilitator directions, six personal accounts, optional covers, decisions, ten numbered releases and final reading have distinct audiences and clear cues. Repeated observations support comparison across roles. The local spelling discrepancy does not obstruct following the procedure.",
+    "failure_type": "none",
+    "severity": "none"
+  },
+  {
+    "id": "B6.2",
+    "score": 1,
+    "max": 1,
+    "evidence": [
+      "A, overview — “Six names appear on the paper memorial in the navigation classroom.” and “An addition requires a satisfactory account of the sightings.”",
+      "C, Kit — “Your father Ewan boarded the lost launch”",
+      "D, C9 — “Get the spelling before they take it away.”",
+      "B, Closing procedure, endings — “The key stays on Nell's ribbon.”, “the blank below the sixth name will be stone.” and “The boat casts off without the paper.”"
+    ],
+    "reason": "The threatened loss of a family name motivates the candle errand. Suspicion about that errand endangers pupil custody, and the hearing determines whether the name is added, omitted permanently or deferred. The private promises give those same outcomes personal consequences.",
+    "failure_type": "none",
+    "severity": "none"
+  },
+  {
+    "id": "B6.3",
+    "score": 1,
+    "max": 1,
+    "evidence": [
+      "A, Read aloud — “It was already past six.” D, C2 — “We heard no bell.”",
+      "D, C1–C2 — “star at her left shoulder” and “Star on the near shoulder, apparently her right.”",
+      "C, Alice — “The West port was clear yesterday.” D, C7 — “I fitted an opaque silvered plate”.",
+      "C, Nell — “you pricked the letters through an old draft” and D, C9 — “tiny holes below the lettering spell EWAN SAYER.”",
+      "A, overview — “whose employment the governors dispute.” D, C10 — “We did not approve Dane's engagement of Sayer.”"
+    ],
+    "reason": "West's wording prepares the clock correction. The shared dip, changed shoulder and yesterday's clear port prepare the new mirror and rag demonstration. The earlier needle work prepares the recoverable name, while the disputed job prepares the written exclusion order.",
+    "failure_type": "none",
+    "severity": "none"
+  }
+]
