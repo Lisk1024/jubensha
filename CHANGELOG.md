@@ -2,6 +2,8 @@
 
 ## 2026-12-20 · Iteration 01
 
+- Locked modular S1 including three guides and three templates. The matched T3 grade stayed at 29 with a different logic deduction.
+
 - P3b completed with three S0 games and 90 R1 rows. T3 selected for a knowledge gap and a read-aloud ambiguity. P3c started.
 
 - Recorded P3b–P3c approval, verified the original manifest and pinned R1-T transport before the first generation.

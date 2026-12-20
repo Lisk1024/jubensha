@@ -23,3 +23,26 @@ The selected [T3 input](z17/input.md) asks which of two conflicting school closu
 3. **Length.** Repetition across the fact register, knowledge map and card schedule may contribute to overshoot. Word counting includes table markup. Treat length as an engineering observation, not an extra deduction.
 
 The two T3 issues point to the same rerun under the predeclared selection rule. Test whether every character's initial certainty, including side relationships, has an accessible source. Read all pre-decision instructions literally and check for answers. Compare the grade as well as these two mechanisms. Fresh content can change the opportunities for a particular error.
+
+## Intervention
+
+The [S1 entry](S1/jubensha/SKILL.md) now calls three short guides and three blank templates. The [character record](S1/jubensha/assets/character-template.md) pairs claims with their sources and distinguishes inference from observation. [Audit steps 3–4](S1/jubensha/references/consistency-checklist.md) cover personal ties and a literal rehearsal of everything read to players. The guide requires numbered SAY blocks separated from the scoring key. The timeline and evidence tables support the movement and withholding checks. The narrative and clue guides encourage a decision natural to the setting and evidence with believable limits. No development story or worked answer appears in the package.
+
+| Treatment | Instruction words | UTF-8 bytes |
+|---|---:|---:|
+| Ordinary prompt P | 173 | 1,125 |
+| Original S0 | 1,588 | 10,254 |
+| Modular S1 | 2,152 | 13,980 |
+
+Counts include the common role text and wrapper and exclude the request. S1 adds 564 words (35.5%) over S0. It changes several instructions and the format simultaneously. Any observed difference compares complete packages. This design cannot attribute effects to individual templates.
+
+## Same-input repair · T3
+
+| Trial | B1 | B2 | B3 | B4 | B5 | B6 | Total | Words |
+|---|---:|---:|---:|---:|---:|---:|---:|---:|
+| [S0 · The Third Bell](z17/review.md) | 5 | 5 | 6 | 5 | 5 | 3 | 29 | 3,931 |
+| [S1 · The Winter Register](b29/review.md) | 5 | 5 | 6 | 5 | 5 | 3 | 29 | 4,265 |
+
+Identical requests, one new game. B3.6 recovered. In S1, F9 separates Ruth and Len's shared exhibition promise from Ruth's private request. Jo's suspicion about Asa stays an inference. The host can read SAY 1–8 without revealing the private ruling. Neither original symptom recurred. This checks a new story, so it cannot show how the instructions would handle every instance of Mara's situation.
+
+B3.3 lost one point. F2 puts assignment before practice while the agent's docket C4 puts the draw after practice. The likely source is two separately written accounts of activity inside the same timestamp. Both agree on the eventual posts. A future audit should check order *within* an event as well as its time. The total stayed flat and the new game grew by 334 words (8.5%). S1 remained locked for validation.

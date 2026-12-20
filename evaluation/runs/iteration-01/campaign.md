@@ -17,3 +17,9 @@ Transport amendment before any generation. The native child interface has no aut
 ### Relay receipt convention
 
 Each new child was asked to read only its opaque token's .in with cat, treat the entire file as one message and write the raw answer to a new .out via a single no-clobber literal heredoc. The same transport envelope requested no other access, no trailing spaces and a receipt or exposure report. This wrapper is outside the experiment message hash. Responses were copied byte-for-byte. CSV times are delivery times from file metadata, not model runtime measurements. The event digest covers the complete role message including attachments. The generator instruction digest in runs.csv excludes the final blank line and input. Reconstruct messages by calling relay.packet with the trial ID, task (gen/rate/solve/match) and generation arm for gen. Use the archived package for S1. Output words use whitespace splitting including Markdown table syntax.
+
+## S1 lock · 2026-12-20 UTC
+
+[Package manifest](S1.sha256) and [assembled text](bundle.md) saved before the matched rerun. Use all files from [S1](S1/jubensha/SKILL.md) in entry-file order. Each segment is a line containing three dashes, a space, the relative path, a space and three dashes, then LF and the exact file bytes. Insert two LF between segments. The assembled SHA-256 is 3cbbe1a48f4be74ce4c2b04c0bdf4c32dde0bc8550f33a2e923c4601868a6d7b. S0 remains at its original path so R1 can be checked directly. Neither version depends on the relay or any project script.
+
+The development case selected for rerun is T3, the only game with a lost point and the game with the independent host-script concern. No validation output was used in the revision. After this lock no further editing is permitted during comparison. Overlap wall time of independent jobs where capacity permits. Keep rating packets separate and release validation grading only after the six games have arrived.

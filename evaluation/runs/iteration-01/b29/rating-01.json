@@ -1,0 +1,394 @@
+[
+  {
+    "id": "B1.1",
+    "score": 1,
+    "max": 1,
+    "evidence": [
+      "D, C3, End classroom: “Use the last room because its only entrance faces the blind end of the passage.”",
+      "D, C5: “Set our one reading candle on the indoor shelf”.",
+      "D, C3: “Station the Double there to guard the door and take a separate reading”. D, C4: “Bell inside, Pike Double.”"
+    ],
+    "reason": "Players encounter the specific room, the light used during the outage and the named office held by the second reader in evidence they must interpret.",
+    "failure_type": "none",
+    "severity": "none"
+  },
+  {
+    "id": "B1.2",
+    "score": 1,
+    "max": 1,
+    "evidence": [
+      "D, C3: “its only entrance faces the blind end of the passage” and “Windows are fixed above the quarry.”",
+      "D, C4: “Pike stayed beside me at panel.” B, history: “There is no second way in to check the labels without breaking isolation.”"
+    ],
+    "reason": "The district chooses the end room so one outside checker can guard access and read the panel independently. That post puts Nell on the reverse face throughout the count.",
+    "failure_type": "none",
+    "severity": "none"
+  },
+  {
+    "id": "B1.3",
+    "score": 1,
+    "max": 1,
+    "evidence": [
+      "D, C5: “Lights went a minute after the bell” and “a handspan from the middle of the two stacks.”",
+      "D, C7: “When Vi brought the candle up I could make out every round in black through the white sheets.”"
+    ],
+    "reason": "Backlighting lets Nell count both piles during the outage while leaving their identities unresolved. She can therefore submit the correct quantities under the wrong headings.",
+    "failure_type": "none",
+    "severity": "none"
+  },
+  {
+    "id": "B1.4",
+    "score": 1,
+    "max": 1,
+    "evidence": [
+      "D, C3: “take a separate reading from the back of the door panel” and “Both returns required by that hour for winter fuel relief whatever the result.”",
+      "D, C4: “Pike Double.” D, C2: “Motion carried. Signed Nell Pike.”"
+    ],
+    "reason": "The Double is an independent checker whose required second return creates the dispute and whose position explains the mirrored reading.",
+    "failure_type": "none",
+    "severity": "none"
+  },
+  {
+    "id": "B1.5",
+    "score": 1,
+    "max": 1,
+    "evidence": [
+      "D, C3: “Use the last room because its only entrance faces the blind end of the passage.”",
+      "D, C5 and C7: “our one reading candle” and “I could make out every round”.",
+      "D, C3 and C4: “Station the Double there” and “Her envelope first, Bell’s through slit second.”"
+    ],
+    "reason": "Removing the end location loses the district’s stated rationale for stationing a guard there, though another two-sided door could still reverse the view. Removing the candle independently loses the documented way to see the piles after power fails. Removing the Double independently loses the second mandated reading and hence the pair of opposing returns.",
+    "failure_type": "none",
+    "severity": "none"
+  },
+  {
+    "id": "B2.1",
+    "score": 1,
+    "max": 1,
+    "evidence": [
+      "Input: “players” is 6. A, overview: “Six players and one separate DM.”",
+      "C, six private booklets: “Ruth Bell · Chair”, “Asa Lane · Transport delegate”, “Kit Wren · Premises delegate”, “Jo Fen · Attendance secretary”, “Len Pike · Archive keeper”, “May Orr · Treasurer”.",
+      "B, running order: “separate C by name.”"
+    ],
+    "reason": "All six listed members get individual material. The facilitator runs the guide separately.",
+    "failure_type": "none",
+    "severity": "none"
+  },
+  {
+    "id": "B2.2",
+    "score": 1,
+    "max": 1,
+    "evidence": [
+      "A, Setting: “Grey Beck village night school, 14 December 2026.” and “The last class of the term serves as the six elected members of the learners’ committee. A blizzard has trapped them inside.”",
+      "A, Opening: “The snow has covered the lower panes.” and “Tonight the caretaker brought up both surviving returns.”"
+    ],
+    "reason": "The present-day class remains inside the specified school handling a school decision during the storm. The 2006 material is an investigation conducted from that setting.",
+    "failure_type": "none",
+    "severity": "none"
+  },
+  {
+    "id": "B2.3",
+    "score": 1,
+    "max": 1,
+    "evidence": [
+      "A, Setting: “Under the spring merger all teaching contracts pass to the town college.”",
+      "A, Opening: “Twenty years ago the village held a vote on closing this branch.” and “Each carries a different majority.”",
+      "A, Opening: “Which record reflects the decision that night?” and “If you let the booking lapse, the county takes back the money.”",
+      "D, C1 and C2: “Motion lost.” versus “Motion carried.”"
+    ],
+    "reason": "The English opening and evidence preserve both opposed closure records and the requested question amid a renewed merger. Quiet details about snow, deadlines and lost services sustain the serious, restrained tone.",
+    "failure_type": "none",
+    "severity": "none"
+  },
+  {
+    "id": "B2.4",
+    "score": 1,
+    "max": 1,
+    "evidence": [
+      "A, Around the table and B, running order: “Prepare six blank papers and pencils, cut D into cards and separate C by name.” Releases at 5, 15, 22 and 37 precede “65–70” collection and “70–80” reveal.",
+      "B, SAY 7: “Four matching answers settle each finding independently.” and “Blanks, multiple choices, invalid entries and silence give no support on that item.” B, lock decisions: “Give one point per correct group finding out of three.”",
+      "B, SAY 7 and lock decisions, route one: four Coach votes and three endorsements of Asa from others, the rest passing, produce “six rows on the evening coach” and Asa’s appointment.",
+      "B, SAY 7 and lock decisions, route two: four Tutor votes and two valid endorsements apiece for Jo and Len, the rest passing, produce “a tutor for two nights a week” and “the job to the county.” A 3–3 split or general silence yields “No grant means no job.”",
+      "B, cast map, all six Success entries and lock decisions: “Crediting Oren requires point one, identifying reversal requires point two.” “Count valid endorsements even on unfunded ballots for personal tests.”"
+    ],
+    "reason": "The guide supports setup through reveal and resolves equivalent, wrong, tied, invalid and absent votes. Ruth and Len each need a specific group finding and the other’s support. Asa and Kit need their service and specified support. Jo has appointment or Tutor with Asa’s support. May needs funding with neither herself nor Kit appointed. Each can be scored from the collected papers and outcome.",
+    "failure_type": "none",
+    "severity": "none"
+  },
+  {
+    "id": "B2.5",
+    "score": 1,
+    "max": 1,
+    "evidence": [
+      "D, C1–C8 supply two filled returns, instructions, docket, incident report, job slip, letter and exercise. C6: “Bridged split above KEEP with one strip of brass”. C7: “I used the desk drill”.",
+      "E, Sealed solution: “Five voted to keep the branch and two to close it.” “Her two went into KEEP and her five into CLOSE.” “Nell feared losing fuel relief if the second filing ran late.”",
+      "E, sequence: “At 18:55 Vi saw the higher stack under that repair.” “At 18:56 the candle lit the paper from inside.” “She filed at 19:01, a minute before Oren.”"
+    ],
+    "reason": "The handouts contain usable observations and the solution connects the repair, immobilised count, outage, opposite views, practice habit and deadline to a specific accidental reversal and the correct record.",
+    "failure_type": "none",
+    "severity": "none"
+  },
+  {
+    "id": "B3.1",
+    "score": 1,
+    "max": 1,
+    "evidence": [
+      "B, history: “Oren Bell filed the correct return.” and “Nell Pike, serving as the independent checker called the Double, accidentally reversed the result.”",
+      "C, Ruth: “You never saw your father at the count.” C, Len: “You suspect the writers worked independently.” D, C2 claims “Motion carried.” E explains “Her two went into KEEP and her five into CLOSE.”",
+      "B, running order: “Read E, then the applicable ending and appointment”. B, lock decisions: “A wrong majority is recorded as such and earns no accuracy point.”"
+    ],
+    "reason": "Across the guide, six booklets, both signed accounts, supporting cards and solution, the contrary claim is the documented mistake. None of the present members supplies a competing eyewitness truth. Coach, Tutor, lapse and all appointments preserve Oren’s result and Nell’s responsibility even if players vote incorrectly.",
+    "failure_type": "none",
+    "severity": "none"
+  },
+  {
+    "id": "B3.2",
+    "score": 1,
+    "max": 1,
+    "evidence": [
+      "D, C3: “File separately by 19:05. Both returns required by that hour for winter fuel relief whatever the result.”",
+      "D, C7: “There was time to knock and wait for permission, perhaps.” and “I kept thinking of the coal bin and what five past would cost us.”",
+      "D, C8: “Both copied practice piles across in order.” E: “Nothing in that allowance gave her a reason to secure closure.”"
+    ],
+    "reason": "The incentive rewards prompt filing regardless of winner. With consultation restricted and labels missing, fear of delay plausibly explains Nell relying on a familiar routine and filing early. The reversal follows from that routine on the other side.",
+    "failure_type": "none",
+    "severity": "none"
+  },
+  {
+    "id": "B3.3",
+    "score": 0,
+    "max": 1,
+    "evidence": [
+      "B, history F2, 12 Dec 18:30: “the district agent assigns Oren the room, Nell the corridor. Both practise with the same desk sheet.”",
+      "D, C4, agent’s docket: “Practice completed together at desk. Lots drawn. Bell inside, Pike Double.”",
+      "B, F3–F8 and E otherwise align on the bell, outage and collection. D, C2 stamps “19:01” and C1 “19:02”. C, all six booklets and B, F9–F12 align on October, 3 November, 20 November and the opening tonight."
+    ],
+    "reason": "The history narrates assignment followed by practice, while the agent records completed practice followed by the draw assigning positions. Grouping both at 18:30 leaves this local order discrepancy unexplained. Both accounts still put the same clerks in the same places by voting time, so the deduction survives.",
+    "failure_type": "contradiction",
+    "severity": "minor"
+  },
+  {
+    "id": "B3.4",
+    "score": 1,
+    "max": 1,
+    "evidence": [
+      "B, history: “Counters sit directly against the paper.” D, C5: “Looking straight at the panel from the desks” and “a handspan from the middle of the two stacks.”",
+      "D, C6: “room face only” and “Outside cover left clear.” C7: “I stood close enough to fog the glass.”",
+      "D, C4: “Pike stayed beside me at panel. Her envelope first, Bell’s through slit second.”",
+      "C, Asa: “you drove Jo over the proposed route at class finishing time.” C, Jo: “Asa drove you from town to your evening handover.” B, F10: “twelve minutes.”"
+    ],
+    "reason": "The stacks can be seen against the paper from the corridor with light behind them. Vi can see the brass from inside. Both deposits work without crossing the shut door or requiring a trip between stamps. The paired accounts of the test drive, stove inspection, exhibition and box opening require no incompatible travel or sight line.",
+    "failure_type": "none",
+    "severity": "none"
+  },
+  {
+    "id": "B3.5",
+    "score": 1,
+    "max": 1,
+    "evidence": [
+      "B, F9: “Ruth and Len agree to exhibit both family names.” C, Ruth: “Oren was your father. Nell was Len’s mother.” C, Len: “Nell was your mother” and “Ruth, whose father Oren signed the other return.”",
+      "B, F10: “Jo and Asa try the town run together.” C, Asa: “You both checked the clock”. C, Jo: “the clock you both checked.”",
+      "B, F11: “May offers her own savings for repair.” C, Kit: “She offered to pay for repairs herself.” C, May: “you offered those savings for repairs.”"
+    ],
+    "reason": "All three linked pairs agree with the record on identities, shared events and commitments. Ruth’s later private request complicates an acknowledged pact. Asa’s application and Kit’s subsequent patch are likewise private developments compatible with the partners’ accounts.",
+    "failure_type": "none",
+    "severity": "none"
+  },
+  {
+    "id": "B3.6",
+    "score": 1,
+    "max": 1,
+    "evidence": [
+      "B, F9–F12 and cast map: “Only Ruth knows request”, “Only Asa knows application”, “Only Kit knows patch”, Len supplied the letter “unread in sealed sleeve”.",
+      "C, Ruth, Asa and Kit permit denials of “separate request”, “application pending” and work “since the inspection”. C, Jo, Len and May permit claims “the trial ended on time”, denial of “supplying family papers” and “only to find a tradesperson”.",
+      "B, F10–F12 record “twelve minutes”, “family loan from Len” and “her own savings”. C, Len: “You haven’t read it.” B, card register: C7 “Public” access via R3 table at “Minute 37”.",
+      "B, F5–F6: “Nell sees dark rounds” and “Nell copies apparent left then right”. D, C7: “No words on it.”"
+    ],
+    "reason": "The guide identifies the truth behind all six optional falsehoods and the historical copying error. Witnessed events and personal acts supply starting facts. Guesses about votes, work and promises remain uncertain, and the letter becomes readable during play before anyone needs to rely on its contents.",
+    "failure_type": "none",
+    "severity": "none"
+  },
+  {
+    "id": "B3.7",
+    "score": 1,
+    "max": 1,
+    "evidence": [
+      "B, card register and running order: “Give C1 and C2 privately as labelled, C3 centrally.” D, C1: “R1 · Ruth · Public at minute 15”. D, C2: “R1 · Len · Public at minute 15”.",
+      "B, running order: “22–37” with “C4–C5” and “37–53” with “C6–C8”. D, C3–C8 labels are respectively “R1 · Table”, two “R2 · Table” and three “R3 · Table”.",
+      "C, Len and D, C7 share “From Nell, vote night”. E references “C1, C2, C5” for quantities, C3 for majority, C4 for collection, “C5–C7” for visibility and C8 for practice."
+    ],
+    "reason": "All eight cards match the schedule, register, named recipients and uses in the solution. Len’s supply of the sealed letter does not put its contents in his opening booklet. Publication of the originals is compulsory.",
+    "failure_type": "none",
+    "severity": "none"
+  },
+  {
+    "id": "B4.1",
+    "score": 1,
+    "max": 1,
+    "evidence": [
+      "B, running order: “Read public cards when placed centrally and leave them visible.” At 5 C3 is central, at 15 “Retrieve and publish C1 and C2 regardless of prior sharing.”",
+      "B, running order: at 22 add “C4–C5”, at 37 add “C6–C8”, at “65–70” collect slips. B, SAY 7: “Once collected, everything is final.”",
+      "D, C4: “original lock and district seal intact”. C6: “Bridged split above KEEP”. C7: “I used the desk drill”. C3: “Both returns required by that hour”."
+    ],
+    "reason": "All eight remain together from minute 37 before commitment. Remove Ruth’s disclosures and C1 still becomes public. Remove Len’s and C2, C4 and C7 supply the return, custody and letter. Remove Kit’s and C6 still identifies the repair. Remove Asa’s or Jo’s separately and only voluntary route information is lost. Remove May’s and only present repair financing is affected. No historical finding needs any of these voluntary accounts.",
+    "failure_type": "none",
+    "severity": "none"
+  },
+  {
+    "id": "B4.2",
+    "score": 1,
+    "max": 1,
+    "evidence": [
+      "D, C1 and C2: “Five | Two” and “Two | Five”. C3: “More discs decide the motion.” C5: “Seven rounds showing” and “the higher pile came up towards the little brass repair”. C6: “above KEEP”.",
+      "D, C4: “Bell inside, Pike Double.” C3: “from the back of the door panel.” C6: “Washed off both peeling passage legends.” C5 and C7 establish candle placement and “every round in black”.",
+      "D, C8: “KEEP on the left, CLOSE on the right.” C7: “left pile in the first space and right in the next” and “what five past would cost us.” C3: “winter fuel relief whatever the result.”"
+    ],
+    "reason": "The shared quantities and independently identified higher stack pick C1. Reversing the room view puts CLOSE first from outside. The blank cover, light, drill and letter explain how the smaller count entered KEEP and why Nell rushed. The exact bell minute supplied in the reveal is unnecessary to any finding.",
+    "failure_type": "none",
+    "severity": "none"
+  },
+  {
+    "id": "B4.3",
+    "score": 1,
+    "max": 1,
+    "evidence": [
+      "D, C2: “Motion carried.” C4: “Her envelope first”.",
+      "D, C5: “the higher pile came up towards the little brass repair directly over its channel” and “both my paper tabs across the pins whole.”",
+      "D, C6: “Bridged split above KEEP with one strip of brass, room face only. Checked both riveted words against channels.” C3: “More discs decide the motion.”"
+    ],
+    "reason": "The strongest rival is that Nell correctly recorded a closure majority and Oren inverted it. Vi’s observation before the outage and Ed’s earlier identification of the repaired channel independently put the majority in KEEP. The intact pins prevent rescuing the rival by positing different counts at the two readings. Filing first gives Nell no evidential priority.",
+    "failure_type": "none",
+    "severity": "none"
+  },
+  {
+    "id": "B4.4",
+    "score": 1,
+    "max": 1,
+    "evidence": [
+      "E, first deduction: “Both returns agree on piles of five and two (C1, C2, C5).” “Under the majority rule in C3 the motion failed.” The same paragraph links Vi’s observation to Ed’s repair in C6.",
+      "E, rival reading and custody: “the tabs remained whole through clearance (C5)” and “the box came back sealed (C4).”",
+      "E, reconstruction: “nothing on her side named either pile (C5–C7)” and “Left went into KEEP (C8).”",
+      "E, limits: “The stamps tell us who was quickest. They confer no priority.” “Her own account, the stripped glass and the exact reversal support a hurried mistake.”"
+    ],
+    "reason": "The reveal uses all eight cards for their respective functions. It takes the exact split from agreement between the returns, direction from the repair, continuity from the pins and custody, and the copying mechanism from orientation and habit. It treats the self-interested account of intent as corroborated by circumstances and the neutral deadline.",
+    "failure_type": "none",
+    "severity": "none"
+  },
+  {
+    "id": "B4.5",
+    "score": 1,
+    "max": 1,
+    "evidence": [
+      "D, C1–C4: stamps “19:02” and “19:01” versus “More discs decide the motion” and “boxed immediately”.",
+      "D, C5–C8: “paper tabs across the pins whole”, “Washed off both peeling passage legends”, “the coal bin” and “Both copied practice piles across in order.” B, SAY 5: “You can revise an accusation.”",
+      "B, SAY 1: “tell only the specific lie your part permits.” C, Jo and Asa both know “twelve minutes” or “Twelve minutes late.” C, Kit and May share the offer. D, C7 shows the sleeve. B, SAY 6: “Anyone seeking the organiser’s wage should say whose needs will come first.”"
+    ],
+    "reason": "Across C1–C8 the first stamp, apparent second tally, possible tampering and suspicion of intentional closure can be tested against the rule, pins, custody, predictable inversion and result-independent subsidy. Across the six roles, partners can dispute the drive and savings claims. Ruth’s request, Len’s loan, Asa’s bid and Kit’s patch can be questioned or disclosed in bargaining, though private denials need not be independently disproved. None establishes a premise required for the historical decision.",
+    "failure_type": "none",
+    "severity": "none"
+  },
+  {
+    "id": "B5.1",
+    "score": 1,
+    "max": 1,
+    "evidence": [
+      "C, Ruth: “asking for a display just for your father.” C, Len: “break two separate envelope seals.” B, running order gives them C1 and C2 separately.",
+      "C, Asa: “You applied for the maintenance work”. C, Jo: “You fear losing shifts if that gets around.”",
+      "C, Kit: “Later you filled it alone.” C, May: “putting money aside for a bookkeeping course.”",
+      "C, Len: “You haven’t read it.” B, running order holds “C6–C8” until minute 37."
+    ],
+    "reason": "Ruth and Len can influence trust, advocacy and endorsements. Asa and Jo bring conflicting income and timing interests to the coach choice. Kit and May reveal repair risk and its personal cost for the tutor choice. None of the six opening accounts supplies the complete historical chain.",
+    "failure_type": "none",
+    "severity": "none"
+  },
+  {
+    "id": "B5.2",
+    "score": 1,
+    "max": 1,
+    "evidence": [
+      "C, Ruth and Len success terms: “correctly credits Oren with the result and Len endorses you” and “correctly explains the reversal and Ruth endorses you.”",
+      "C, Asa and Kit: “Coach is funded and at least one other member endorses you” and “Tutor is funded and May endorses you.”",
+      "C, Jo and May: “if appointed organiser, or if Tutor is funded and Asa endorses you” and “the grant is spent and neither you nor Kit is appointed.”",
+      "B, SAY 7: “Four matching service votes spend the grant.” “the unique highest candidate with at least two endorsements takes the job.”"
+    ],
+    "reason": "Ruth and Len can argue the two correct findings and reciprocate endorsements. Asa can win a coach coalition and one supporter by negotiating departure time. Kit can win May’s vote for organiser by offering inspection alongside Tutor. Jo can seek a plurality or bargain with Asa for Tutor support and his endorsement. May can vote to fund a service and rally two or more endorsements for another member. Each role can affect its feasible result even though allies are needed.",
+    "failure_type": "none",
+    "severity": "none"
+  },
+  {
+    "id": "B5.3",
+    "score": 1,
+    "max": 1,
+    "evidence": [
+      "C, Ruth to Len: “What condition were the papers in when they came back?” C, Len to Ruth: “Will both names still go up if one of them was wrong?”",
+      "C, Asa to Jo: “How much time would you need between the last lesson and your shift?” C, Jo to Asa: “Who would get to change the departure hour?”",
+      "C, Kit to May: “Would you still stand behind this room if it needed work?” C, May to Kit: “When did you last touch that stove?”"
+    ],
+    "reason": "Ruth needs Len’s custody account and support while Len wants protection for his mother’s reputation. Asa needs Jo’s timing requirements and support for Coach while Jo wants a safe handover and timetable influence. Kit needs May’s backing despite the patch while May needs honest repair information to protect her savings. All three pairs have reasons to ration disclosures and bargain.",
+    "failure_type": "none",
+    "severity": "none"
+  },
+  {
+    "id": "B5.4",
+    "score": 1,
+    "max": 1,
+    "evidence": [
+      "D, C1: “Motion lost.” C2: “Motion carried.” C4: “Bell inside, Pike Double” and “Her envelope first”. C5: “little brass repair” without its label.",
+      "B, SAY 4: “Choose two people to take opposite readings of the returns.” B, running order, 22–37: “assign Ruth and Len respectively to advocate C1 and C2.”",
+      "B, SAY 5: “an error or deliberate interference” and “equal time to reply.”"
+    ],
+    "reason": "Until the repair is identified one can defend either Oren’s direct inside reading or Nell’s separately filed and earlier stamped check, blaming the other clerk. Both sides get advocacy and questioning before the later evidence opens debate over intention.",
+    "failure_type": "none",
+    "severity": "none"
+  },
+  {
+    "id": "B5.5",
+    "score": 1,
+    "max": 1,
+    "evidence": [
+      "D, C5 at 22: “higher pile came up towards the little brass repair”. D, C6 at 37: “above KEEP”. C7: “I used the desk drill”. C8: “facing its room face.”",
+      "B, running order: “37–53” accusations and replies, “53–65” bargaining, then “65–70” collection. B, SAY 5: “You can revise an accusation.”"
+    ],
+    "reason": "The initially unnamed taller channel becomes decisive for Oren, and the practice sheet and letter turn Nell’s contrary signature into evidence of a comprehensible mistake. Players have time to challenge that account and change advocacy or endorsements before lock.",
+    "failure_type": "none",
+    "severity": "none"
+  },
+  {
+    "id": "B6.1",
+    "score": 1,
+    "max": 1,
+    "evidence": [
+      "A: “Opening — read aloud”. B, running order: “Before lock read only A’s opening, the specified SAY blocks and released public cards.”",
+      "C, Jo: “You work in home care.” then “Ask Asa” and “You succeed if appointed organiser”. D, C1: “Detach · R1 · Ruth · Public at minute 15”. E: “Read only after lock.”"
+    ],
+    "reason": "Throughout A–E the read-aloud material, DM facts, six role narratives and choices, eight handouts and locked answer are distinguishable. The repeated release details and success conditions serve the people using separate pieces and remain easy to follow.",
+    "failure_type": "none",
+    "severity": "none"
+  },
+  {
+    "id": "B6.2",
+    "score": 1,
+    "max": 1,
+    "evidence": [
+      "A, Opening: “All winter you have heard their children arguing about what the village wanted.” and “The county radio net will take your grant instruction at nine.”",
+      "C, Len: “Will both names still go up if one of them was wrong?” C, Jo: “a timetable designed around shift work.” C, Kit: “a proper inspection.”",
+      "B, SAY 6: “The organiser sets the timetable within the chosen contract.” B, endings: “drain the classroom pipes”, “The stove will have to pass inspection” or “the grant goes back into the county pool.”"
+    ],
+    "reason": "The renewed merger makes the old vote personally important to the signers’ families and gives all six a current choice over preserving local instruction. Trust and endorsements connect the investigation to the organising job, while the route and stove risks carry through to practical consequences.",
+    "failure_type": "none",
+    "severity": "none"
+  },
+  {
+    "id": "B6.3",
+    "score": 1,
+    "max": 1,
+    "evidence": [
+      "D, C1–C2 show “Five | Two” and “Two | Five”. C3 specifies “the back of the door panel”. C4 supplies “Practice completed together at desk.”",
+      "D, C5 introduces “the little brass repair” and “our one reading candle”. C6 identifies “above KEEP”. C7 recalls “the desk drill”. C8 gives “KEEP on the left”.",
+      "D, C3: “winter fuel relief whatever the result.” C7: “what five past would cost us.” E: “Her two went into KEEP and her five into CLOSE.”"
+    ],
+    "reason": "The mirrored totals, reverse viewpoint and shared practice prepare the transposition. The repair becomes an independent check on the winner, the candle explains what could still be seen, and the early filing rule gives the coal reference its payoff as the reason for haste.",
+    "failure_type": "none",
+    "severity": "none"
+  }
+]
