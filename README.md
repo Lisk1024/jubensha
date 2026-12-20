@@ -30,6 +30,7 @@ Read [AGENTS.md](AGENTS.md), the [current handoff](docs/HANDOFF.md) and the [run
 |---|---|
 | [Requirements](docs/REQUIREMENTS.md) | Course deliverables, grading and report checklist |
 | [Runbook](docs/RUNBOOK.md) | Preflight, role dispatch, interrupted attempts and publication |
+| [Supplemental S0 tests](evaluation/runs/dev02/report.md) | Separate P3b sample on T1–T3, excluded from candidate selection |
 | [Iteration 01 report](evaluation/runs/iteration-01/report.md) | Development, repair, validation, blind solving and selection |
 | [Campaign](evaluation/runs/iteration-01/campaign.md) | Frozen variants, [register](evaluation/runs/iteration-01/runs.csv) and [offline verification](evaluation/runs/iteration-01/verify.py) |
 | [Plan](docs/PLAN.md) | Status, ownership, acceptance and submission checks |

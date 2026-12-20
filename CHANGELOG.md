@@ -1,5 +1,9 @@
 # Change log
 
+## 2026-12-20 UTC · Supplemental P3b records
+
+- Archived [three additional S0 games and ratings](evaluation/runs/dev02/report.md) from 71bd27d and the [initial provider errors](evaluation/runs/dev01/campaign.md). Preserved Iteration 01 and its S1 selection.
+
 ## 2026-12-20 · Iteration 01
 
 - Completed P3c and selected [S1](evaluation/runs/iteration-01/campaign.md) at 0cc3e8a. [Paired validation](evaluation/runs/iteration-01/report.md) tied P at 29.5 and exceeded S0 by 1.5. Preserved ten games, 300 item verdicts, three player packets and independent comparison records. Added offline replay of message hashes and results. P4 is next and outside this approval.

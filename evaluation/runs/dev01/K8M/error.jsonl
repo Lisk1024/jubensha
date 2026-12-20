@@ -1,0 +1,5 @@
+{"type":"thread.started","thread_id":"01a2945d-5e0a-7233-9a6d-3bca326399ee"}
+{"type":"item.completed","item":{"id":"item_0","type":"error","message":"Model metadata for `gpt-6` not found. Defaulting to fallback metadata; this can degrade performance and cause issues.","severity":"warning"}}
+{"type":"turn.started"}
+{"type":"error","message":"The 'gpt-6' model is not supported when using Codex with a ChatGPT account."}
+{"type":"turn.failed","error":{"message":"The 'gpt-6' model is not supported when using Codex with a ChatGPT account."}}

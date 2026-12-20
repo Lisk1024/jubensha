@@ -1,0 +1,448 @@
+[
+  {
+    "id": "B1.1",
+    "score": 1,
+    "max": 1,
+    "evidence": [
+      "B, Physical arrangement: \"Room 19 occupies the blind end of a straight, thirty-metre corridor.\"",
+      "D, C8: \"a small fresh deposit of blue wax\"",
+      "D, C9: \"Observers saw two overlapping profiles of slightly different sizes.\"",
+      "D, C10: \"Robin's twin, Rowan\""
+    ],
+    "reason": "All three themes occur within the investigation. The terminal classroom constrains access, the candle leaves physical evidence, and Double appears through both the duplicated silhouette and the twins.",
+    "failure_type": "none",
+    "severity": "none"
+  },
+  {
+    "id": "B1.2",
+    "score": 1,
+    "max": 1,
+    "evidence": [
+      "B, Physical arrangement: \"A security camera above the drinking fountain records the final twelve metres, including the entire doorway.\"",
+      "D, C6: \"Ellis never appeared in this recording.\"",
+      "E, What stood behind the blind: \"The position of Room 19 and the continuous doorway recording rule that explanation out.\""
+    ],
+    "reason": "The classroom's terminal position makes the final approach unavoidable and distinguishes Ellis's corridor excursion from an actual visit to Rowan.",
+    "failure_type": "none",
+    "severity": "none"
+  },
+  {
+    "id": "B1.3",
+    "score": 1,
+    "max": 1,
+    "evidence": [
+      "D, C2: \"Only the single candle supplied by the school may be lit.\"",
+      "D, C9: \"Extinguishing the smaller flame removed one profile and reduced the brightness of the blind.\"",
+      "D, C8: \"Thirty centimetres to its right is a small fresh deposit of blue wax\""
+    ],
+    "reason": "The additional candle creates the apparent visitor, leaves recoverable evidence and establishes a rule violation relevant to the settlement.",
+    "failure_type": "none",
+    "severity": "none"
+  },
+  {
+    "id": "B1.4",
+    "score": 1,
+    "max": 1,
+    "evidence": [
+      "D, C3: \"Both hands touch the corresponding ear.\"",
+      "D, C10: \"Two little blue candles, one apiece.\"",
+      "E, What stood behind the blind: \"The second figure was Rowan's own shadow.\""
+    ],
+    "reason": "Double has two connected meanings. The twins explain the second flame, and the resulting duplicate shadow generates the allegation.",
+    "failure_type": "none",
+    "severity": "none"
+  },
+  {
+    "id": "B1.5",
+    "score": 1,
+    "max": 1,
+    "evidence": [
+      "B, Physical arrangement: \"A recessed trophy cabinet halfway along the corridor lies outside its view.\"",
+      "D, C9: \"Each flame cast its own shadow\"",
+      "D, C10: \"Rowan still lights Robin's whenever there's something important they ought to have done together.\""
+    ],
+    "reason": "Removing the terminal classroom breaks the established distinction between the unrecorded cabinet excursion and the unavoidable final approach. Removing the second candle eliminates the optical cause and wax evidence. Removing Double eliminates the apparent second person and the paired memorial custom that motivates the incident.",
+    "failure_type": "none",
+    "severity": "none"
+  },
+  {
+    "id": "B2.1",
+    "score": 1,
+    "max": 1,
+    "evidence": [
+      "A, overview: \"Four, plus a separate DM\"",
+      "C, booklet headings: \"Rowan Bell — private\", \"Ellis Ward — private\", \"Kit Mercer — private\", \"June Park — private\"",
+      "B, Setup and rules: \"Give everyone section A and their own booklet.\""
+    ],
+    "reason": "The requested four players receive distinct character materials, with an additional DM responsible for administration.",
+    "failure_type": "none",
+    "severity": "none"
+  },
+  {
+    "id": "B2.2",
+    "score": 1,
+    "max": 1,
+    "evidence": [
+      "A, overview: \"Contemporary school, Thursday 17 October, after lessons\"",
+      "A, Background: \"Westmere School holds an evening assembly\"",
+      "D, C4: \"Confiscated mobile telephone\"",
+      "D, C6: \"continuous recording of the final twelve metres of corridor\""
+    ],
+    "reason": "The school competition, memorial assembly, mobile phone and security recordings consistently support the contemporary-school default.",
+    "failure_type": "none",
+    "severity": "none"
+  },
+  {
+    "id": "B2.3",
+    "score": 1,
+    "max": 1,
+    "evidence": [
+      "A, Opening: \"Two black profiles lean towards the same sheet of paper.\"",
+      "A, Opening: \"You've got until six.\"",
+      "A, Your task: \"Determine what produced the two silhouettes, who was responsible and why.\""
+    ],
+    "reason": "The English opening establishes suspense through an ambiguous photograph, conflicting accounts and a deadline. The invented incident supplies a concrete investigative question and consequential decision.",
+    "failure_type": "none",
+    "severity": "none"
+  },
+  {
+    "id": "B2.4",
+    "score": 1,
+    "max": 1,
+    "evidence": [
+      "B, Setup and rules: \"Separate the evidence cards by ID.\"",
+      "B, Rounds 1–5: \"Release C1 and C2 publicly\" through \"Resolve the group finding and settlement separately.\"",
+      "B, Final finding: \"Three or four complete answers establish an accurate group finding.\"",
+      "B, Declarations and voting: \"Share wins with at least three votes and both consents.\"",
+      "B, Declarations and voting: \"Every other result, including a tie or failed consent, produces Empty Lectern.\"",
+      "B, Individual success: \"Award success independently, even if the group finding is inconclusive.\""
+    ],
+    "reason": "Setup, releases, answers and all four personal success conditions are executable. Three Share votes with both consents yield £600 each. Three Replace votes give Ellis £1,200. A split vote or missing Share consent produces Empty Lectern. Silence defaults are specified for declarations, and finding abstentions count as incomplete.",
+    "failure_type": "none",
+    "severity": "none"
+  },
+  {
+    "id": "B2.5",
+    "score": 1,
+    "max": 1,
+    "evidence": [
+      "D, C1–C11: \"The courtyard photograph\" through \"Preparation sheet\"",
+      "E, What stood behind the blind: \"At 16:11 Rowan lit a small blue candle beside the school's white one.\"",
+      "E, What stood behind the blind: \"Rowan wanted to remember Robin\"",
+      "E, What stood behind the blind: \"At 16:13 Rowan extinguished Robin's candle.\""
+    ],
+    "reason": "All eleven cards contain usable evidence. The solution identifies the responsible person, motive, optical mechanism, sequence, relevant breaches and supporting clues.",
+    "failure_type": "none",
+    "severity": "none"
+  },
+  {
+    "id": "B3.1",
+    "score": 1,
+    "max": 1,
+    "evidence": [
+      "B, The truth: \"Rowan broke the candle rule and received no assistance.\"",
+      "C, Rowan: \"Nobody entered or communicated with you.\"",
+      "C, June: \"honestly what you thought you saw\"",
+      "E, What stood behind the blind: \"Rowan Bell was alone.\"",
+      "B, Final finding: \"Neither result overrides the ceremony vote.\""
+    ],
+    "reason": "The guide, four accounts and reveal support one underlying incident. Ellis's excursion and Kit's absence coexist with Rowan's solitude. June's error is explained. Share, Confirm, Replace and Empty Lectern change consequences without changing responsibility.",
+    "failure_type": "none",
+    "severity": "none"
+  },
+  {
+    "id": "B3.2",
+    "score": 1,
+    "max": 1,
+    "evidence": [
+      "C, Rowan: \"Since Robin died, you have continued lighting both.\"",
+      "D, C10: \"Two little blue candles, one apiece.\"",
+      "C, Ellis: \"your enamel school badge was missing\"",
+      "C, Kit: \"a confiscated phone you had left unattended\"",
+      "C, June: \"your caption overstated what a picture showed\""
+    ],
+    "reason": "Rowan's family custom explains the forbidden flame and secrecy. Ellis and Kit have practical reasons for their movements and reputational reasons to conceal them. June's previous editorial difficulty explains the stakes of correcting the allegation.",
+    "failure_type": "none",
+    "severity": "none"
+  },
+  {
+    "id": "B3.3",
+    "score": 0,
+    "max": 1,
+    "evidence": [
+      "B, Fixed chronology F5: \"16:10:30\" and \"Ellis enters the corridor\"",
+      "D, C5: \"16:10:24 — Ellis Ward enters the science corridor from the hall.\"",
+      "B, Physical arrangement: \"All times below use the school's synchronised clock.\"",
+      "B, Fixed chronology F8: \"16:12:20\" and \"Kit returns to the classroom door.\"",
+      "D, C6: \"Kit left the camera's field and returned at 16:12:20.\""
+    ],
+    "reason": "The fixed chronology and hall recording assign different exact times to Ellis's entry without identifying a clock difference or approximation. Kit's recorded return to the camera field also coincides with the stated arrival at the door despite the intervening twelve metres. These local timing discrepancies leave the main investigative sequence intact.",
+    "failure_type": "contradiction",
+    "severity": "minor"
+  },
+  {
+    "id": "B3.4",
+    "score": 0,
+    "max": 1,
+    "evidence": [
+      "B, Physical arrangement: \"a straight, thirty-metre corridor\" and \"records the final twelve metres\"",
+      "B, Physical arrangement: \"Walking from the hall entrance to Room 19 takes approximately thirty seconds.\"",
+      "D, C4: \"Left here at approximately 16:11:50\"",
+      "D, C6: \"returned at 16:12:20\"",
+      "C, Kit: \"At 16:12:20 you reached Room 19\""
+    ],
+    "reason": "Kit cannot simultaneously re-enter the camera's twelve-metre field and reach the classroom door at its far end. The office departure otherwise allows roughly the stated walking time to the door. Ellis's cabinet trip and June's courtyard sight line are feasible. The spatial inconsistency affects reconstruction of Kit's return without defeating the doorway exclusion.",
+    "failure_type": "contradiction",
+    "severity": "minor"
+  },
+  {
+    "id": "B3.5",
+    "score": 1,
+    "max": 1,
+    "evidence": [
+      "C, Rowan: \"Robin was your twin.\"",
+      "C, Ellis: \"Robin Bell was your closest friend.\"",
+      "C, Rowan: \"You've barely spoken since the funeral.\"",
+      "C, Ellis: \"Kit once borrowed your revision notes\"",
+      "C, Kit: \"You owe Ellis for helping you survive last term's examinations.\"",
+      "C, June: \"You promised Ellis that both finalists would receive fair coverage.\"",
+      "B, Role knowledge and boundaries: \"Owes Ellis a favour\" and \"Promised Ellis fair newspaper coverage.\""
+    ],
+    "reason": "The four booklets, DM relationship record and family submission agree on the twins, Ellis's friendship and estrangement, Kit's debt and June's promise. No linked account contradicts another relationship.",
+    "failure_type": "none",
+    "severity": "none"
+  },
+  {
+    "id": "B3.6",
+    "score": 1,
+    "max": 1,
+    "evidence": [
+      "C, Rowan: \"You cannot explain June's photograph with certainty.\"",
+      "C, Ellis: \"You never reached Room 19. You heard nothing from inside.\"",
+      "C, Kit: \"You could not distinguish a reply.\"",
+      "C, June: \"You saw nobody's face.\"",
+      "B, Setup and rules: \"only where their booklets expressly permit them\"",
+      "E, What stood behind the blind: \"June's original report reflected an honest mistake.\""
+    ],
+    "reason": "All four starting accounts distinguish observations from suspicions. Rowan knows the interior events, Ellis the excursion, Kit the supervision gap and voice, and June the silhouettes. The DM identifies the three permitted denials and June's sincere error. Later evidence has specified sources and releases.",
+    "failure_type": "none",
+    "severity": "none"
+  },
+  {
+    "id": "B3.7",
+    "score": 0,
+    "max": 1,
+    "evidence": [
+      "B, Evidence register C5: \"Hall camera, F5\"",
+      "B, Fixed chronology F5: \"16:10:30\"",
+      "D, C5: \"16:10:24 — Ellis Ward enters the science corridor from the hall.\"",
+      "C, June: \"a draft caption saying that a visitor coached the favourite\"",
+      "D, C1: \"June's original caption reads, “Possible visitor assisting finalist in Room 19.”\"",
+      "B, Rounds 2–3: \"make C3–C5 public\" and \"release C7 publicly, followed by C10 and C11\""
+    ],
+    "reason": "The C1–C11 recipients and releases match the schedule, but C5 conflicts with the exact event it is registered to document. June's categorical draft and C1's tentative original caption also have no stated distinction between versions. These discrepancies complicate precise use of the records while leaving the essential cards available.",
+    "failure_type": "contradiction",
+    "severity": "minor"
+  },
+  {
+    "id": "B4.1",
+    "score": 0,
+    "max": 1,
+    "evidence": [
+      "B, Rounds 1–3: \"Release C1 and C2 publicly\", \"Release C6 publicly\", \"make C3–C5 public\", \"Release C8 and C9 publicly\" and \"release C7 publicly, followed by C10 and C11\"",
+      "B, Setup and rules: \"Players may withhold information\"",
+      "C, Rowan: \"Nobody entered or communicated with you.\"",
+      "D, C6: \"No other person crossed the threshold\"",
+      "B, Final finding: \"Rowan alone without coaching\""
+    ],
+    "reason": "All cards become jointly available before commitment. Removing Ellis's disclosures leaves C5, C6 and C10, removing Kit's leaves C4, C6 and C11, and removing June's leaves C1, C3 and C9. Removing Rowan's disclosures leaves adequate candle and motive evidence in C7–C11, but removes the only direct account excluding communication without entry. No mandatory substitute establishes that required part of the finding.",
+    "failure_type": "access",
+    "severity": "major"
+  },
+  {
+    "id": "B4.2",
+    "score": 0,
+    "max": 1,
+    "evidence": [
+      "D, C2: \"No communication with another person is permitted.\"",
+      "D, C6: \"The recording includes the complete doorway\"",
+      "D, C7: \"Items recovered from the voluntarily surrendered blazer\"",
+      "C, Rowan: \"Nobody entered or communicated with you.\"",
+      "B, Final finding: \"A complete answer requires Rowan alone without coaching\"",
+      "E, What stood behind the blind: \"Rowan received no coaching.\""
+    ],
+    "reason": "C3 and C7–C11 support the optical mechanism and memorial motive, while C6 excludes physical visitors. The prohibition on communication does not establish compliance. Neither the doorway footage nor the limited belongings inventory excludes remote coaching. An optional statement by the interested candidate is the only direct denial, leaving the mandatory categorical finding underdetermined.",
+    "failure_type": "inference",
+    "severity": "major"
+  },
+  {
+    "id": "B4.3",
+    "score": 0,
+    "max": 1,
+    "evidence": [
+      "D, C6: \"There is no connecting door or second entrance.\"",
+      "D, C6: \"No other person crossed the threshold\"",
+      "D, C9: \"both profiles made the gesture together\"",
+      "D, C7: \"voluntarily surrendered blazer\"",
+      "B, Final finding, question 1: \"Did Rowan receive coaching?\""
+    ],
+    "reason": "C6 decisively excludes a visitor exploiting Kit's absence, and C9 explains the duplicated movements. The strongest surviving alternative is that Rowan performed the memorial ritual while also receiving remote assistance. The available records do not discriminate between that possibility and the required no-coaching answer. This affects a scored conclusion even though the shadow mystery is well resolved.",
+    "failure_type": "inference",
+    "severity": "major"
+  },
+  {
+    "id": "B4.4",
+    "score": 0,
+    "max": 1,
+    "evidence": [
+      "E, What stood behind the blind: \"The uninterrupted recording in C6 establishes that nobody else crossed the only doorway\"",
+      "E, What stood behind the blind: \"Rowan received no coaching.\"",
+      "B, Evidence register C6: \"No interior view.\"",
+      "B, Evidence register C7: \"Possession alone cannot establish use.\"",
+      "E, What stood behind the blind: \"The candle and matchbook in C7, the blue wax in C8 and Rowan's handwritten intention in C11 establish what happened.\""
+    ],
+    "reason": "The reveal integrates C1–C11 effectively for the shadows, movements, rule breaches and remembrance. It nevertheless treats absence of coaching as settled without addressing the limits of doorway coverage or independent communication evidence. The explanation therefore overstates what the investigation establishes on a required question.",
+    "failure_type": "inference",
+    "severity": "major"
+  },
+  {
+    "id": "B4.5",
+    "score": 1,
+    "max": 1,
+    "evidence": [
+      "D, C1: \"Possible visitor assisting finalist in Room 19.\"",
+      "D, C3: \"Both hands touch the corresponding ear.\"",
+      "D, C4: \"collected by Kit Mercer\"",
+      "D, C5: \"fastening a small object to the left blazer lapel\"",
+      "D, C6: \"Ellis never appeared in this recording.\"",
+      "D, C11: \"Say Robin slowly. Again if necessary.\"",
+      "D, C9: \"Observers saw two overlapping profiles of slightly different sizes.\""
+    ],
+    "reason": "The apparent visitor, misleading size difference, matching gestures, disappearing profile, Ellis's excursion, Kit's absence, quiet speech and Rowan's reflection speculation can all be challenged before voting. C4–C7 also challenge the permitted denials. No misleading lead requires acceptance of a false premise.",
+    "failure_type": "none",
+    "severity": "none"
+  },
+  {
+    "id": "B5.1",
+    "score": 1,
+    "max": 1,
+    "evidence": [
+      "C, Rowan: \"You cannot explain June's photograph with certainty.\"",
+      "C, Ellis: \"You still remember birthday cakes with two candles\"",
+      "C, Kit: \"a low voice say something resembling “Robin, again.”\"",
+      "C, June: \"Around 16:13 one profile disappeared.\"",
+      "B, Final finding: \"the checked empty room plus continuous doorway coverage in C6\""
+    ],
+    "reason": "Rowan supplies the ritual and interior account, Ellis the custom and corridor excursion, Kit the supervision history and speech, and June the visual sequence. Rowan has unusually extensive knowledge but lacks independent doorway evidence and direct knowledge of the photographed effect. No opening booklet supplies the entire required finding.",
+    "failure_type": "none",
+    "severity": "none"
+  },
+  {
+    "id": "B5.2",
+    "score": 1,
+    "max": 1,
+    "evidence": [
+      "B, Individual success, Rowan: \"Robin receives the dedication and the group finding is accurate.\"",
+      "B, Individual success, Ellis: \"Receives at least £600 and June withdraws the photograph with a correction.\"",
+      "B, Individual success, Kit: \"retains the prefect reference by declining the signed admission\"",
+      "B, Individual success, June: \"Prints the correction and Kit submits the signed admission.\"",
+      "B, Declarations and voting: \"These are binding and public\" in Round 4"
+    ],
+    "reason": "Rowan can permit the dedication and argue for an accurate finding. Ellis can pursue Replace or consent to Share and negotiate a correction. Kit can refuse admission and support reconstruction. June can correct the report and bargain for Kit's signature. Each objective is individually reachable, and Kit's conflict with June creates a meaningful trade-off.",
+    "failure_type": "none",
+    "severity": "none"
+  },
+  {
+    "id": "B5.3",
+    "score": 1,
+    "max": 1,
+    "evidence": [
+      "C, Rowan, Ask Ellis first: \"Do you remember what our family used to do on birthdays?\"",
+      "C, Ellis, Ask Kit first: \"How long were you away from that door?\"",
+      "C, Kit, Ask June first: \"Did you ever see those two people move independently?\"",
+      "C, June, Ask Rowan first: \"What were you doing with your hand beside your ear?\"",
+      "C, June, Your leverage: \"A correction could protect both finalists.\""
+    ],
+    "reason": "Rowan needs Ellis's corroboration and endorsement. Ellis needs Kit's account, Rowan's potential consent and June's correction. Kit needs June's observations to assess the supervision failure. June needs Rowan's explanation and Kit's admission. Personal loss, money, reputation and grief give these exchanges concrete stakes.",
+    "failure_type": "none",
+    "severity": "none"
+  },
+  {
+    "id": "B5.4",
+    "score": 1,
+    "max": 1,
+    "evidence": [
+      "D, C1: \"The left profile is slightly larger and darker.\"",
+      "C, June: \"an older pupil or adult might be leaning over Rowan's shoulder\"",
+      "C, Rowan: \"someone outside mistook a reflection for a person\"",
+      "B, Round 1: \"Ask who could have entered and what the photograph actually establishes.\"",
+      "D, C9: \"Each flame cast its own shadow\""
+    ],
+    "reason": "An actual visitor during the supervision gap and an optical duplication are credible competing explanations. The early photograph and private accounts support debate, while the later recording and demonstration permit challenges and revision before commitment.",
+    "failure_type": "none",
+    "severity": "none"
+  },
+  {
+    "id": "B5.5",
+    "score": 1,
+    "max": 1,
+    "evidence": [
+      "B, Round 2: \"Release C6 publicly.\"",
+      "D, C6: \"Ellis never appeared in this recording.\"",
+      "D, C9: \"Extinguishing the smaller flame removed one profile\"",
+      "B, Round 3: \"Allow everyone to revise earlier statements.\"",
+      "B, Round 4: \"Allow questions, bargaining and discussion of the three arrangements.\""
+    ],
+    "reason": "C6 changes the meaning of the supervision gap and Ellis's excursion. C9 then converts apparent evidence of coaching into evidence of duplicated shadows. The remaining investigation and hearing provide time to revise accusations and negotiate consequences.",
+    "failure_type": "none",
+    "severity": "none"
+  },
+  {
+    "id": "B6.1",
+    "score": 1,
+    "max": 1,
+    "evidence": [
+      "A, Opening: \"The deputy head puts a photograph between you.\"",
+      "B, Setup and rules: \"Keep sections B and E private.\"",
+      "C, Kit: \"Permitted lie\" and \"Your decision\"",
+      "D, C3: \"Round 1 · June Park\"",
+      "E, heading: \"Sealed solution — read after decisions\""
+    ],
+    "reason": "The overview, guide, four booklets, eleven cards and reveal use clear prose and distinguish fictional observations from distribution, disclosure and decision instructions. Repeated facts support separate readers without obstructing play.",
+    "failure_type": "none",
+    "severity": "none"
+  },
+  {
+    "id": "B6.2",
+    "score": 1,
+    "max": 1,
+    "evidence": [
+      "A, Background: \"The reader also receives a £1,200 bursary\"",
+      "A, Opening: \"Two black profiles lean towards the same sheet of paper.\"",
+      "C, Rowan: \"turn your remembrance into a disciplinary story\"",
+      "C, Kit: \"Your university application depends heavily on a reference\"",
+      "B, Ending readings, Share: \"Each receives £600.\"",
+      "B, Ending readings: \"Kit's admission costs the prefect reference but closes the supervision inquiry.\""
+    ],
+    "reason": "The memorial competition naturally connects the allegation, Rowan's grief, Ellis's financial need, Kit's reference and June's reporting credibility. Investigation and settlement determine consequences arising directly from those stakes.",
+    "failure_type": "none",
+    "severity": "none"
+  },
+  {
+    "id": "B6.3",
+    "score": 1,
+    "max": 1,
+    "evidence": [
+      "A, Opening: \"The room smells faintly of burnt cotton.\"",
+      "D, C1: \"Both have a raised shoulder and a hand near the head.\"",
+      "C, June: \"their noses have such similar outlines\"",
+      "D, C3: \"The blind is visibly dimmer.\"",
+      "D, C9: \"both profiles made the gesture together\"",
+      "D, C10: \"Two little blue candles, one apiece.\"",
+      "D, C11: \"Two flames for five minutes, if I can manage it.\""
+    ],
+    "reason": "The candle imagery, matching features, synchronized gestures and dimming blind prepare the optical explanation. The birthday memories and preparation notes prepare the memorial motive, giving the physical and emotional revelations connected payoffs.",
+    "failure_type": "none",
+    "severity": "none"
+  }
+]
