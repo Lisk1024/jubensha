@@ -1,0 +1,421 @@
+[
+  {
+    "id": "B1.1",
+    "score": 1,
+    "max": 1,
+    "evidence": [
+      "A, Read aloud: “In the classroom at the end of the corridor the linen is still drawn tight across the doorway.”",
+      "C, Hugh Bell: “You lit the left candle at 19:04.”",
+      "D, C8: “Both together give two forks a handspan apart, each with the chip.”"
+    ],
+    "reason": "The players investigate a projection at the terminal classroom door, a candle change and an optical double of a single ballot piece. All three occur in play.",
+    "failure_type": "none",
+    "severity": "none"
+  },
+  {
+    "id": "B1.2",
+    "score": 1,
+    "max": 1,
+    "evidence": [
+      "B, What happened: “Beyond it the corridor ends against solid rock.”",
+      "B, after F8: “prevents an independent side view that would expose the mistake immediately.”",
+      "D, C4: “Solid stone surrounds the door at the blind end.”"
+    ],
+    "reason": "The dead end confines the outside count to Mara's frontal view. The committee can combine the stone surround with the sealed passage and hood to challenge a passing-figure explanation.",
+    "failure_type": "none",
+    "severity": "none"
+  },
+  {
+    "id": "B1.3",
+    "score": 1,
+    "max": 1,
+    "evidence": [
+      "B, F4: “He lights the right at 19:11:58 and snuffs the left at 19:12:06.”",
+      "D, C5: “The first note of the 19:12 bell is audible on this frame.”",
+      "D, C8: “Left flame alone gives one fork on the right of the linen.”"
+    ],
+    "reason": "Changing candles leaves both burning at the decisive bell. The second flame creates the extra image that shifts Mara's majority to CLOSE.",
+    "failure_type": "none",
+    "severity": "none"
+  },
+  {
+    "id": "B1.4",
+    "score": 1,
+    "max": 1,
+    "evidence": [
+      "D, C5: “Each has a small triangular bite out of the lower left edge”",
+      "D, C7: “Set three alone has a triangular chip low on its forked piece.”",
+      "E, third paragraph: “Mara faithfully counted a double.”"
+    ],
+    "reason": "Double means two projected copies of one object. The repeated defect both misleads the outside counter and lets players recover the real display.",
+    "failure_type": "none",
+    "severity": "none"
+  },
+  {
+    "id": "B1.5",
+    "score": 1,
+    "max": 1,
+    "evidence": [
+      "B, after F8: “The blind end makes a single backlit observation point possible”",
+      "D, C6: “I'll get the spare steady first.”",
+      "D, C8: “Both together give two forks a handspan apart, each with the chip.”",
+      "D, C2, 19:12 row: “| 19:12 | 2 | 1 |”"
+    ],
+    "reason": "Removing the terminal location removes the stated reason there is no independent side view. Removing the candles removes the wick failure and overlapping illumination. Suppressing the double while keeping the changeover eliminates the extra count on turn three and the repeated chip that diagnoses it.",
+    "failure_type": "none",
+    "severity": "none"
+  },
+  {
+    "id": "B2.1",
+    "score": 1,
+    "max": 1,
+    "evidence": [
+      "A, Players: “Six adults and a separate DM.”",
+      "C, separate booklet headings: “Mara Venn”, “Fern Dale”, “Hugh Bell”, “Nell Ash”, “Bram Pike”, “Eda Moss”.",
+      "B, Running the hearing: “hand each person only their booklet.”"
+    ],
+    "reason": "The six public roles each have their own private material. The secretary is a player alongside the five students. The DM runs the hearing separately.",
+    "failure_type": "none",
+    "severity": "none"
+  },
+  {
+    "id": "B2.2",
+    "score": 1,
+    "max": 1,
+    "evidence": [
+      "A, overview: “At Fell End, adults learn to build and operate travelling shadow theatres.”",
+      "A, Read aloud: “The snow has reached the sill on the uphill side.”",
+      "B, F5: “19:12, booth.”",
+      "D, C5: “M. Venn's phone, 12 February.”"
+    ],
+    "reason": "The last village class holds an evening ballot using its own theatre equipment. The snowbound hearing stays inside the school, with contemporary recording technology and no incompatible period detail.",
+    "failure_type": "none",
+    "severity": "none"
+  },
+  {
+    "id": "B2.3",
+    "score": 1,
+    "max": 1,
+    "evidence": [
+      "A, overview: “the five remaining students voted on the county merger.”",
+      "A, Read aloud: “Mara puts down a sheet headed CLOSE. Eda lays KEEP beside it.”",
+      "A, overview: “Which return reflects the decision that night?”",
+      "A, Read aloud: “There is enough paraffin to heat this room until morning.”"
+    ],
+    "reason": "The English opening presents two opposite surviving closure returns and asks which represents the actual decision. The limited heat, pending radio call and matter-of-fact dialogue sustain the requested restraint across the hearing and endings.",
+    "failure_type": "none",
+    "severity": "none"
+  },
+  {
+    "id": "B2.4",
+    "score": 1,
+    "max": 1,
+    "evidence": [
+      "B, Running the hearing: “Give everyone A” and “At minute eight publish C8.”",
+      "B, Decisions and scoring: “Each question needs four matching votes out of six.” and “Discard self-nominations.”",
+      "B, Q1–Q2: “Require Eda's KEEP, three to two, one piece on turn three.” and “Require Hugh maintaining light during a change”",
+      "B, endings and work ruling: “Otherwise, including an inspection majority or silence.” and “The county will send its own clerk.”",
+      "B, six success tests: “Mara succeeds if the group solves the case and Eda does not win the week.” through “Eda succeeds if the group solves the case and she wins the week.”"
+    ],
+    "reason": "A and B specify distribution, staged questioning, locked findings and separate dispatch and work ballots. With both findings correct, four KEEP votes and four other members naming Hugh, Mara, Fern, Hugh and Nell succeed. With both findings correct, four CLOSE votes and four other members naming Eda, Bram and Eda succeed. Shortfalls including ties and silence leave findings unresolved, put dispatch on hold or send the county clerk as applicable. All six tests can be scored independently.",
+    "failure_type": "none",
+    "severity": "none"
+  },
+  {
+    "id": "B2.5",
+    "score": 1,
+    "max": 1,
+    "evidence": [
+      "D, C1: “The number of pieces seated at the minute bell is the vote.”",
+      "D, C6: “Drill says keep light on the step.”",
+      "E, second and third paragraphs: “across the third bell (C6).” and “Two flames reproduce every feature with one piece (C8).”",
+      "E, fourth paragraph: “A second piece would have been round, and its supply band was still intact (C7).”"
+    ],
+    "reason": "C1–C8 supply playable rule, returns, damage report, sight lines, photo, audio, construction record and experiment. E connects them to the power failure, Hugh's safety procedure, the doubled image, the later tear and the correct 3–2 result.",
+    "failure_type": "none",
+    "severity": "none"
+  },
+  {
+    "id": "B3.1",
+    "score": 1,
+    "max": 1,
+    "evidence": [
+      "B, What happened: “Nell displayed one upright. Hugh changed over the candle light during her turn, briefly projecting a double.”",
+      "C, Nell: “At 19:12 you set one forked upright” and C, Mara: “The third pair looked unusually alike.”",
+      "E, opening: “Eda's KEEP return reflects the vote, three to two.”",
+      "B, Decisions and scoring: “The county acts on the committee's signed instruction.”"
+    ],
+    "reason": "All six accounts fit the guide and E. Fern hears the warning, Hugh describes the overlap, Nell and Mara report object and image respectively, and Bram and Eda count the recovered pieces. KEEP, CLOSE and hold change the committee's action without changing Hugh's role or the original vote.",
+    "failure_type": "none",
+    "severity": "none"
+  },
+  {
+    "id": "B3.2",
+    "score": 1,
+    "max": 1,
+    "evidence": [
+      "C, Hugh: “Wax was rising over the wick.” and “once the new one held.”",
+      "D, C6: “Drill says keep light on the step. I'll get the spare steady first.”",
+      "C, Hugh: “To protect your chance of wages you may say you waited until after the bell to light the spare.”"
+    ],
+    "reason": "A failing wick and the duty to keep the step lit motivate lighting the spare first. The resulting overlap is accidental. Dependence on a week's work then explains a possible denial of the timing.",
+    "failure_type": "none",
+    "severity": "none"
+  },
+  {
+    "id": "B3.3",
+    "score": 1,
+    "max": 1,
+    "evidence": [
+      "B, F3: “Hugh reaches the recess by 19:11:15.”",
+      "D, C6: “19:11:58 — ‘Right one's caught.’” (spoken words: “Right one's caught.”), “19:12:00 — Bell.” and “Left out now. Step's clear.” at 19:12:06.",
+      "C, Hugh: “just before the third bell” and “several seconds afterwards”",
+      "C, Eda: “You set one at 19:14. Two minutes later you pulled too hard”",
+      "D, C3: “12 February, 19:18.” and B, F8: “19:20, classroom.”"
+    ],
+    "reason": "Across F1–F8, all six booklets, C1–C8 and E, the 18:45 checks and 19:04 outage precede the five 19:10–19:14 bells in the same order. The eight-second overlap spans Nell's bell. The 19:16 tear precedes Bram's entry and the 19:20 comparison. No conflicting duration appears.",
+    "failure_type": "none",
+    "severity": "none"
+  },
+  {
+    "id": "B3.4",
+    "score": 1,
+    "max": 1,
+    "evidence": [
+      "B, Fact register: “A crossing inside takes at most eight seconds.” and F3: “Hugh reaches the recess by 19:11:15.”",
+      "B, What happened: “Seated students see neither rack nor screen. The operator sees only the wicks.”",
+      "C, Fern: “You couldn't see the lamps.” and C, Hugh: “You saw neither linen nor rack from there.”",
+      "D, C4: “The passage below the linen opens under the rack.”",
+      "C, Bram: “Eda turned away for a few seconds.”"
+    ],
+    "reason": "The routes in F1–F8 and the six accounts allow Fern to return to the curtain and Hugh to move from booth to recess well before 19:11:54. Nell can see her own drop. Mara has the external view while the baffle and canvas limit the others. At the bench Bram can see the snag yet briefly lose sight of Eda's hands.",
+    "failure_type": "none",
+    "severity": "none"
+  },
+  {
+    "id": "B3.5",
+    "score": 1,
+    "max": 1,
+    "evidence": [
+      "B, Cast control: “Trained Eda.”, “Owes Fern.” and “Lent Nell tools.”",
+      "C, Mara: “You taught Eda her figures” and C, Eda: “Mara taught you to keep accounts.”",
+      "C, Fern: “Hugh shares your cottage and the coal bill.” and C, Hugh: “Fern covered your share of the coal.”",
+      "C, Nell: “Yesterday he offered you a touring job if the school closed.” and C, Bram: “offered her work yesterday if the branch shuts.”",
+      "C, Mara: “You promised the students there would be no photography.” and B, Cast control: “May deny taking a picture to protect ballot privacy.”"
+    ],
+    "reason": "A, B and the six booklets agree on identities, turn order, the teacher and pupil, the shared costs and the loan of tools with a conditional offer. The photograph is a concealed breach of Mara's promise. Eda's undisclosed application is compatible with an ambition for the job.",
+    "failure_type": "none",
+    "severity": "none"
+  },
+  {
+    "id": "B3.6",
+    "score": 0,
+    "max": 1,
+    "evidence": [
+      "C, Mara: “Now she wants your place at the desk.”",
+      "C, Eda: “You have applied for her desk job without telling her.”",
+      "B, Cast control, Mara and Eda: “Trained Eda.” and “Mara's former pupil.”",
+      "B, Running the hearing: “On challenge, ask for the source.”"
+    ],
+    "reason": "A, B's fact register and cast control, all six booklets, C1–C8 and E supply no prior conversation, observation or other source for Mara's categorical knowledge of Eda's ambition. Eda keeps the application private. Mara could suspect the ambition independently, but her booklet states it as fact. This leaves a local gap if the rivalry is challenged. The incident observations, six optional lies and mistaken suspicions are otherwise attributable, and the vote remains provable.",
+    "failure_type": "knowledge",
+    "severity": "minor"
+  },
+  {
+    "id": "B3.7",
+    "score": 1,
+    "max": 1,
+    "evidence": [
+      "B, Running the hearing, R1: “Give C1 and C2 to everyone and C3 to Bram.” and D, C3: “Round 1 — Bram Pike”",
+      "B, R2: “Publish C4 and give C5 to Mara.” and C, Mara: “You caught the instant in a moving photo”",
+      "B, R3: “Give C6 to Fern and publish C7. After five minutes publish C6. At minute eight publish C8.”",
+      "D, C6: “Round 3 — Fern Dale” and E: “His recorded warning puts the new flame at 19:11:58”"
+    ],
+    "reason": "For C1–C8 the running order, evidence register, handout labels, booklets and reveal agree. Bram's damage entry, Mara's image and Fern's access to the recording have the stated recipients and public fallbacks at the ends of R1 and R2 and minute five of R3. The other five cards are public on release. E uses each for its stated subject.",
+    "failure_type": "none",
+    "severity": "none"
+  },
+  {
+    "id": "B4.1",
+    "score": 1,
+    "max": 1,
+    "evidence": [
+      "B, Running the hearing: “Public cards remain visible.”",
+      "B, R1: “At time, publish C3 even if withheld.” and R2: “Publish C5 at time.”",
+      "B, R3: “After five minutes publish C6. At minute eight publish C8.” and “Advance at time once all cards are public.”",
+      "B, R5: “Collect answers as below, lock them, read E”"
+    ],
+    "reason": "R1 provides C1–C3, R2 adds C4–C5 and R3 adds C7, C6 and C8 before R4 debate and R5 commitment. Remove Mara's testimony and C2/C5 preserve the outside view. Remove Fern's and C6 preserves the warning. Remove Hugh's and C6/C5/C8 establish motive and overlap. Remove Nell's and C5/C7 establish her rack. Remove Bram's and C3/C7 preserve damage and construction. Remove Eda's and C1/C2/C7 preserve the rule, return and recovered piece. Even simultaneous silence leaves the complete route.",
+    "failure_type": "none",
+    "severity": "none"
+  },
+  {
+    "id": "B4.2",
+    "score": 1,
+    "max": 1,
+    "evidence": [
+      "D, C1: “Neither clerk has precedence.” and C2: “Venn signed CLOSE 3–2. Moss signed KEEP 3–2.”",
+      "D, C4: “A black hood cuts off light from elsewhere.” and C5: “The crossbar itself has two slightly separated lower edges.”",
+      "D, C6: “Fern identifies Hugh's voice.” and “Drill says keep light on the step.”",
+      "D, C7: “The second socket accepts only a round head on a square foot.” and C8: “The bottom edge of the crossbar appears twice.”"
+    ],
+    "reason": "Players can isolate turn three from the returns, apply the seated-piece rule, infer a single fork from the repeated chip and socket restrictions, and reproduce the doubled crossbar with two flames. The recording identifies Hugh, his safety reason and the interval around the bell. The first, second, fourth and fifth votes split evenly, so the single fork gives KEEP 3–2. Neither DM facts nor E are needed.",
+    "failure_type": "none",
+    "severity": "none"
+  },
+  {
+    "id": "B4.3",
+    "score": 1,
+    "max": 1,
+    "evidence": [
+      "D, C3: “The opening will pass a whole upright.”",
+      "D, C5: “Each ends in a deep fork.”",
+      "D, C7: “The round piece stamped III remains in its supply clip with the factory paper band unbroken around foot and clip.” and “No set fits another rack.”",
+      "D, C8: “A round piece added under either single flame gives one fork and one smooth dome.”"
+    ],
+    "reason": "The strongest rival is a genuine two-piece CLOSE display followed by accidental loss or Eda's removal through the tear. A legal second piece must be round, and its band is intact. A later loss cannot turn a dome into a second chipped fork in the bell photograph.",
+    "failure_type": "none",
+    "severity": "none"
+  },
+  {
+    "id": "B4.4",
+    "score": 1,
+    "max": 1,
+    "evidence": [
+      "E, opening: “Only Nell's 19:12 turn can change the result (C2).”",
+      "E, middle: “His recorded warning puts the new flame at 19:11:58 and the old one out at 19:12:06” and “Two flames reproduce every feature with one piece (C8).”",
+      "E, fourth paragraph: “A piece could have slipped through (C3). Even a deliberate removal cannot explain two forked tops.”",
+      "E, fifth paragraph: “Neither establishes what stood in the rack.”"
+    ],
+    "reason": "E uses C1–C2 for the rule and split, C4 for external interference, C5 for the image, C6 for the operator and timing, C8 for the optical test and C7 to bound what C3 could explain. The audio is corroborated by optical evidence. The photograph alone is never treated as a count of physical objects, and private interests are distinguished from proof.",
+    "failure_type": "none",
+    "severity": "none"
+  },
+  {
+    "id": "B4.5",
+    "score": 1,
+    "max": 1,
+    "evidence": [
+      "C, Nell: “you wondered whether she copied Hugh's line twice.” and D, C5: “Two dark uprights, a handspan apart.”",
+      "C, Bram: “You suspect she palmed the other.” and D, C7: “the factory paper band unbroken”",
+      "D, C3: “Fresh threads on the nail.” and C4: “All fastening threads still run unbroken through their paper seals.”",
+      "D, C6: “Right one's caught.” before “19:12:00 — Bell.”",
+      "B, Running the hearing: “Label unsupported testimony disputed and carry on.”"
+    ],
+    "reason": "Before commitment C5 challenges copying and denial of the photo, C3 challenges an old rip, C7 counters loss or theft, C4 excludes a passer-by and C6 with C8 challenges darkness or a late change. Fern's advance can be questioned through Hugh, and Nell and Bram can challenge one another's job denials. Even if those interests remain disputed, C1 and the physical checks let players set them aside.",
+    "failure_type": "none",
+    "severity": "none"
+  },
+  {
+    "id": "B5.1",
+    "score": 1,
+    "max": 1,
+    "evidence": [
+      "C, Mara: “The third pair looked unusually alike.” and Fern: “You heard a strike”",
+      "C, Hugh: “You pinched out the old flame several seconds afterwards” and Nell: “You watched it drop into the third pocket.”",
+      "C, Bram: “Eda turned away for a few seconds.” and Eda: “You turned to free it, keeping the mouth upright.”",
+      "B, Cast control, Hugh's missing information: “Rack and projected image”"
+    ],
+    "reason": "Each booklet contributes a different observation about the image, warning, flames, actual vote, gap in supervision or handling. Even Hugh lacks the display and image, while Nell lacks the mechanism. None of the six has the entire explanation and discriminator at opening.",
+    "failure_type": "none",
+    "severity": "none"
+  },
+  {
+    "id": "B5.2",
+    "score": 1,
+    "max": 1,
+    "evidence": [
+      "B, Decisions and scoring: “Each question needs four matching votes out of six.” and “Discard self-nominations.”",
+      "C, Mara: “Decide whether to nominate her despite your rivalry.” and Fern: “or give it to Hugh.”",
+      "C, Hugh: “Your timing is worth a nomination.” and Nell: “trade your work nomination for support in keeping the course here.”",
+      "C, Bram: “trade access for a hearing on the merits of town training.” and Eda: “Offer to explain exactly how the strip came free”"
+    ],
+    "reason": "Mara can release the image and withhold support from Eda. Fern can vote KEEP and recruit support for Hugh, who can trade timing for four other nominations. Nell can support KEEP and divert wages from Bram. Bram can press for CLOSE regardless of findings. Eda can defend the count and seek four of the five eligible nominations. Correct findings plus KEEP and Hugh satisfy the first four roles, while correct findings plus CLOSE and Eda satisfy the last two.",
+    "failure_type": "none",
+    "severity": "none"
+  },
+  {
+    "id": "B5.3",
+    "score": 1,
+    "max": 1,
+    "evidence": [
+      "C, Mara to Eda: “When did you first have the pockets in your hands without a witness?” and Eda to Mara: “Could you distinguish the tops of the third pair?”",
+      "C, Fern to Hugh: “How long did you leave the old wick burning?” and Hugh to Mara: “Did anything move when the bell sounded?”",
+      "C, Nell to Bram: “Was there room for a piece to come out through that tear?” and Bram to Nell: “What did you actually see fall?”"
+    ],
+    "reason": "Mara and Eda need each other's observations to defend competing returns while competing for standing at the desk. Fern needs Hugh's timing and wages to protect her finances. Hugh needs Mara's image to explain his conduct. Nell depends on Bram's tools and damage report, while Bram needs her testimony and favors a closure that might bring him an assistant.",
+    "failure_type": "none",
+    "severity": "none"
+  },
+  {
+    "id": "B5.4",
+    "score": 1,
+    "max": 1,
+    "evidence": [
+      "D, C3: “Eda had her back to me as she worked it loose. I saw no piece hit the floor.”",
+      "C, Mara: “You suspect a piece fell out.” and C, Fern: “Seconds before the third bell Hugh called out about a failing wick.”",
+      "B, R3: “Invite two rival accounts and ask each side to identify a detail its account predicts.”",
+      "B, R4: “Anyone named in the last speech gets thirty seconds to reply.”"
+    ],
+    "reason": "A missing second piece has a real opening and a gap in oversight. A mistaken outside count has a failing light and strangely similar outlines. Players can argue accidental loss, deliberate removal or optical duplication, test their predictions against the later cards and respond before locking answers.",
+    "failure_type": "none",
+    "severity": "none"
+  },
+  {
+    "id": "B5.5",
+    "score": 1,
+    "max": 1,
+    "evidence": [
+      "D, C3: “The opening will pass a whole upright.”",
+      "D, C5: “Each ends in a deep fork.” and C8: “Both together give two forks a handspan apart, each with the chip.”",
+      "B, R3: “Reconstruction, 15 minutes.” and “At minute eight publish C8.”",
+      "B, R4: “Allow six minutes of open bargaining, then one minute each for accusation or defence.”"
+    ],
+    "reason": "The tear initially supports a missing ballot piece. The construction check and lamp test turn the apparent visual confirmation of two pieces into evidence of one. Seven minutes of reconstruction plus the hearing remain for players to revise their account, defence or nominations.",
+    "failure_type": "none",
+    "severity": "none"
+  },
+  {
+    "id": "B6.1",
+    "score": 1,
+    "max": 1,
+    "evidence": [
+      "A, Read aloud: “Mara puts down a sheet headed CLOSE. Eda lays KEEP beside it.”",
+      "C, Nell: “Otherwise tell the truth or stay silent.”",
+      "D, C5: “Round 2 — Mara Venn”",
+      "B, R5: “Collect answers as below, lock them, read E”"
+    ],
+    "reason": "The public scene, six first-person prompts addressed to players, permission limits, numbered evidence and DM release instructions are easy to distinguish. The repeated account details give different witnesses usable perspectives, and the card labels and round references are consistent.",
+    "failure_type": "none",
+    "severity": "none"
+  },
+  {
+    "id": "B6.2",
+    "score": 1,
+    "max": 1,
+    "evidence": [
+      "A, Read aloud: “The county radio check comes in an hour. There is enough money left to pay one person for a week.”",
+      "C, Fern: “You need that money before Friday.” and Bram: “The town course would give your company access to a proper stage.”",
+      "B, KEEP ending: “In March one of you will have to teach the first lesson.”",
+      "B, CLOSE ending: “There is no evening bus home.” and hold ending: “the room stays cold through March.”"
+    ],
+    "reason": "The radio deadline and single paid week tie the disputed school ballot to personal needs. The investigation affects reputations and bargaining, and the committee's two practical decisions lead to concrete consequences for work, travel and teaching.",
+    "failure_type": "none",
+    "severity": "none"
+  },
+  {
+    "id": "B6.3",
+    "score": 1,
+    "max": 1,
+    "evidence": [
+      "A, overview: “adults learn to build and operate travelling shadow theatres.”",
+      "C, Mara: “The third pair looked unusually alike.” and Fern: “You heard a strike and feared the room would go dark.”",
+      "D, C5: “The crossbar itself has two slightly separated lower edges.”",
+      "D, C8: “The bottom edge of the crossbar appears twice.”",
+      "E: “Even a deliberate removal cannot explain two forked tops.”"
+    ],
+    "reason": "The theatre setting prepares the projection effect. The failing light, matched outlines and doubled crossbar anticipate the lamp experiment. The earlier torn pocket makes the construction check consequential when the photographed forks rule out a lost second piece.",
+    "failure_type": "none",
+    "severity": "none"
+  }
+]

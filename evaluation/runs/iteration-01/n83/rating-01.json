@@ -1,0 +1,420 @@
+[
+  {
+    "id": "B1.1",
+    "score": 1,
+    "max": 1,
+    "evidence": [
+      "A, opening paragraph: “the last classroom on the east corridor has its own street entrance.”",
+      "C, Vic: “At 6:13 you put your candle in the glass holder there and lit it.”",
+      "D, C7, The Double: “Single ticket, embossed B, draw 41, award code 8.”"
+    ],
+    "reason": "The trustees compete for the end classroom, investigate the candle under the case and recover the award from the Double. All three appear in play.",
+    "failure_type": "none",
+    "severity": "none"
+  },
+  {
+    "id": "B1.2",
+    "score": 1,
+    "max": 1,
+    "evidence": [
+      "A, opening paragraph: “It's the only room a club can use after the caretaker locks up.”",
+      "D, C2: “Continuous view from the stairhead to the blank end wall. No side passages.”",
+      "D, C2: “Street seal intact.”"
+    ],
+    "reason": "The terminal wall puts the whole approach under observation. With the outside entrance sealed, players can use the crossing record to exclude another person slipping into the classroom during the draw.",
+    "failure_type": "none",
+    "severity": "none"
+  },
+  {
+    "id": "B1.3",
+    "score": 1,
+    "max": 1,
+    "evidence": [
+      "D, C4: “At 6:13 a wick catches in a glass cup directly under the steel roof.”",
+      "D, C8: “R7 heat-sensitive face on bare steel above candle blackens from centre within five seconds.”",
+      "D, C6: “At five seconds a dark coin appears in the middle.”"
+    ],
+    "reason": "The flame preheats the exposed steel. That heat destroys the readable face in the observed pattern before the official photograph.",
+    "failure_type": "none",
+    "severity": "none"
+  },
+  {
+    "id": "B1.4",
+    "score": 1,
+    "max": 1,
+    "evidence": [
+      "B, What happened: “The school calls its second ticket the Double.”",
+      "D, C7: “A prints the club name. B prints its code from the same selection. 3 — Night Choir. 8 — Mend Club.”",
+      "B, Findings, question 1: “Require Mend Club and matching draw 41 on the Double decoded by the table.”"
+    ],
+    "reason": "The Double is a separately stored coded record of the same award. Decoding it enables a correct finding and thus certification.",
+    "failure_type": "none",
+    "severity": "none"
+  },
+  {
+    "id": "B1.5",
+    "score": 1,
+    "max": 1,
+    "evidence": [
+      "D, C2: “Continuous view from the stairhead to the blank end wall.”",
+      "D, C8: “R7 over ceramic or above electric light stays legible.”",
+      "D, C6: “Glare obscures the letters.” D, C7: “draw 41, award code 8.”"
+    ],
+    "reason": "Removing the dead end costs the crossing record its stated guarantee of covering every approach. Removing the candle and retaining the planned electric setup prevents the blackening even on bare steel. Removing the Double leaves the obscured preview and an uncertain glimpse, so the trustees cannot establish the winner for certification.",
+    "failure_type": "none",
+    "severity": "none"
+  },
+  {
+    "id": "B2.1",
+    "score": 1,
+    "max": 1,
+    "evidence": [
+      "Input: “\"players\":4”. A, introduction: “Four players and a separate DM.”",
+      "C, separate booklets: “Iona Bell only”, “Sam Reed only”, “Vic North only”, “Nell Price only”.",
+      "B, Running the hearing: “privately give each player only their own C-section booklet.”"
+    ],
+    "reason": "All four requested seats have individual materials. The confidential guide assigns facilitation to an additional DM.",
+    "failure_type": "none",
+    "severity": "none"
+  },
+  {
+    "id": "B2.2",
+    "score": 1,
+    "max": 1,
+    "evidence": [
+      "A, opening: “At Bellweather School the last classroom on the east corridor has its own street entrance.”",
+      "A, incident: “the four alumni trustees held the agreed lottery.”",
+      "D, C4: “classroom memorial stream, fixed close view of lower recess.” D, C6: “tripod camera, fold in curtain.”"
+    ],
+    "reason": "A school room allocation hearing, uniform repairs, choir rehearsals and digital recordings support the default contemporary school setting throughout the action.",
+    "failure_type": "none",
+    "severity": "none"
+  },
+  {
+    "id": "B2.3",
+    "score": 1,
+    "max": 1,
+    "evidence": [
+      "A, read aloud: “Somebody in the queue is singing the first line of the school song, over and over. Nobody will give them the second line.”",
+      "A, read aloud: “If I take this home with me, the exam desks come in tomorrow.”",
+      "A, task: “Find out what the ticket said, what happened to it and whose choices put it at risk. Then decide who gets the key.”"
+    ],
+    "reason": "The English opening builds suspense through the stalled song, missing result and imminent loss of the room. The input supplies no extra premise. The invented lottery gives players concrete questions and a decision.",
+    "failure_type": "none",
+    "severity": "none"
+  },
+  {
+    "id": "B2.4",
+    "score": 1,
+    "max": 1,
+    "evidence": [
+      "B, Running the hearing, setup and rounds 1–4: “Read A”, “Give C1 and C2 publicly”, “make all four cards public”, “Release C7–C10 publicly together”, “At time close bargaining.”",
+      "B, Findings, questions 1–3: “Mend Club and matching draw 41”, “replacement thermal coating and an uncoated margin”, “Sam hiding accidental breakage expecting electric light, Vic using the candle to keep a promise after lamp failure, and accidental loss.”",
+      "B, Findings and votes: “Three approvals adopt an answer.” “Silence or invalid gestures always abstain.” “Three open palms fund it.”",
+      "B, lease rules 1–3: “Three or more certify votes and a sound finding.” “Three or more divide votes, regardless of accuracy.” “Everything else, including failed certification, ties, surrender and no agreement.”",
+      "B, individual scores: “Iona needs a sound finding and either active lease. Sam needs funded repair. Vic needs a joint lease. Nell needs a whole lease.”"
+    ],
+    "reason": "After setup and the staged hearing, three approvals on each correct answer, three certify votes and three funding palms give the whole room to Mend and successes to Iona, Nell and Sam. With an unanswered finding, three divide votes and two funding palms give a joint lease and only Vic succeeds. A 2–2 lease split or universal silence loses the lease. Abstentions cannot meet an approval or funding threshold. The guide covers proposal order, answers, endings and every role's score.",
+    "failure_type": "none",
+    "severity": "none"
+  },
+  {
+    "id": "B2.5",
+    "score": 1,
+    "max": 1,
+    "evidence": [
+      "D, C3 and C7: “single selection, linked outputs A and B identical award” and “8 — Mend Club.”",
+      "D, C5 and C10: “Thank heaven it's electric tonight.” “I'll light one for her before the draw.”",
+      "D, C8: “Uncoated numbered foot stays white.”",
+      "E, paragraphs 2–4: “Sam dropped the liner and hid the pieces to save a job”, “By 6:14 the candle had heated the steel for a minute”, “Nell's wait for the donor cost the official photograph its chance”."
+    ],
+    "reason": "C1–C10 supply readable evidence, including the code key and material tests. E connects the award, paper change, concealment, memorial substitution, heat transfer and delayed photograph in order and explains the accidental loss.",
+    "failure_type": "none",
+    "severity": "none"
+  },
+  {
+    "id": "B3.1",
+    "score": 1,
+    "max": 1,
+    "evidence": [
+      "B, What happened: “Mend Club won.” “Neither arranged to spoil the draw.”",
+      "C, Iona and Sam: “you loaded a cheaper replacement roll” and “You sealed the lid at 6:06 with the steel bare.”",
+      "C, Vic and Nell: “you put your candle in the glass holder there and lit it” and “You waited a minute for the donor”.",
+      "E, close: “The lost image was an accident. The award on the Double is fixed.”",
+      "B, lease rules and repair coda: “Whole lease”, “Joint lease”, “Lease lost”, “If funded”."
+    ],
+    "reason": "All four private accounts, the guide and E support the same independent changes and accidental damage. The three lease endings and both repair outcomes change allocation and discipline while preserving the winner and responsibility.",
+    "failure_type": "none",
+    "severity": "none"
+  },
+  {
+    "id": "B3.2",
+    "score": 1,
+    "max": 1,
+    "evidence": [
+      "C, Iona: “because the approved delivery never came.”",
+      "C, Sam: “intending to arrange a private repair before inspection.” D, C5: “If they see this before I get it mended I'm finished.”",
+      "C, Vic: “She died in June and left a box of short beeswax candles marked FIRST NIGHT.” D, C4: “Lamp remains dark.”",
+      "C, Nell: “You wanted her in the official picture.” D, C6: “Hold it for our donor.”",
+      "E, paragraph 4: “Their separate departures from the plan met in the case.”"
+    ],
+    "reason": "The missing delivery motivates improvisation, employment fears motivate concealment, the failed lamp gives Vic an occasion to honor a memorial promise, and gratitude explains Nell's delay. The resulting accident fits those actions without requiring shared intent.",
+    "failure_type": "none",
+    "severity": "none"
+  },
+  {
+    "id": "B3.3",
+    "score": 1,
+    "max": 1,
+    "evidence": [
+      "B, F1–F2 and D, C3/C5: “5:50 load R7 substitute”, “rear lid camera, 6:02”, “At 6:06 the lid closes”. C, Sam: “At six you opened the classroom side”.",
+      "C, Vic: “At 6:10 you showed Nell one candle”, “At 6:12 you entered”, “At 6:13 you put your candle in the glass holder there”. D, C4: “At 6:12:48 Vic presses switch twice.”",
+      "C, Iona: “At 6:14 you pressed DRAW”. C, Nell: “You waited a minute”. C, Sam: “At 6:15 Nell lifted the curtain.”",
+      "B, F6–F7: “6:14:05–6:15”, “6:16, corridor.” D, C6/C4/C2: “At five seconds a dark coin appears”, “6:15:05”, “came out at 6:16.”",
+      "E, paragraph 3: “By 6:14 the candle had heated the steel for a minute.”"
+    ],
+    "reason": "F1–F7, the four booklets, C1–C10 and E align. Opening, breaking and sealing are separate events. The candle burns for a minute before the draw and through Nell's minute of delay. Initial central darkening, disappearance of the visible strokes, full exposure and snuffing occur in sequence. The audit opening at 6:45 precedes the 7:05 hearing.",
+    "failure_type": "none",
+    "severity": "none"
+  },
+  {
+    "id": "B3.4",
+    "score": 1,
+    "max": 1,
+    "evidence": [
+      "B, Record of events, layout: “An ordinary door beside the built-in case takes five seconds to pass through.” “a lamp recess underneath opening only into the classroom.”",
+      "D, C2: “Sam came out at 6:06 with a folio. Vic went in at 6:12 and came out at 6:16.” “Iona at controls, Sam at curtain, Nell by tripod throughout draw.”",
+      "C, Vic: “You saw the familiar steel overhead.” “You couldn't see the ticket.” D, C8: “The floor also forms the roof of the recess.”",
+      "B, F5: “through a gap before Sam straightens the curtain.” C, Nell: “You didn't watch the preview.” E: “The wall hid that choice from the corridor.”"
+    ],
+    "reason": "The layout and C2 accommodate all four stations, Sam's earlier work and Vic's movements. Vic has ample time to reach the switch by 6:12:48 and leave after snuffing the flame. The shared steel blocks a view from below. A brief camera view through the fold is compatible with the front witnesses seeing only a margin or glimpses.",
+    "failure_type": "none",
+    "severity": "none"
+  },
+  {
+    "id": "B3.5",
+    "score": 1,
+    "max": 1,
+    "evidence": [
+      "A, roster: “chair of trustees”, “custodian of school memorabilia”, “Night Choir director”, “Mend Club organiser”.",
+      "C, Iona: “You vouched for Sam”. C, Sam: “Iona put her reputation behind your appointment.” B, Knowledge, Sam: “Owes Iona.”",
+      "C, Vic: “Nell was her favourite alto”. C, Nell: “Vic's mother once stitched your torn concert dress”.",
+      "B, F3: “Vic shows Nell a family candle and promises to light it.” D, C10: “I'll light one for her before the draw.” C, Nell: “You imagined a small ceremony at the classroom window.”"
+    ],
+    "reason": "The roster, four private identities, guide, recording and solution agree about the sponsorship and choir ties. Vic promises to light the candle without specifying a site, so Nell's imagined window is compatible with the later recess placement.",
+    "failure_type": "none",
+    "severity": "none"
+  },
+  {
+    "id": "B3.6",
+    "score": 1,
+    "max": 1,
+    "evidence": [
+      "B, Knowledge and testimony, Iona/Sam: “May claim original stock to save office.” “May claim it remained to protect employment.”",
+      "B, Knowledge and testimony, Vic/Nell: “Suspects a blank print.” “May blame camera timer to protect donor relations. Thinks Vic lit it elsewhere.”",
+      "C, Iona and Sam: “Nell kept glancing down the corridor.” “The rehearsal instructions promised an electric lamp.”",
+      "C, Vic and Nell: “You couldn't see the ticket.” “You didn't watch the preview.”",
+      "D, C3–C6: “R7 substitute”, “a wick catches”, “empty steel bed”, “Hold it for our donor.” E: “cover stories for those four decisions.”"
+    ],
+    "reason": "For each role the initial knowledge follows from personal action, observation or the rehearsal plan. Iona's suspicion, Sam's reliance on electricity, Vic's dud theory and Nell's location assumption are flagged as uncertain. The guide identifies all four permitted lies, and the records supply corrections before voting. No one starts with the decoded result.",
+    "failure_type": "none",
+    "severity": "none"
+  },
+  {
+    "id": "B3.7",
+    "score": 1,
+    "max": 1,
+    "evidence": [
+      "B, Running the hearing, setup: “Keep D hidden until release.” Round 1: “Give C1 and C2 publicly.” D, C1/C2: “Round 1 · Everyone”.",
+      "B, round 2: “Give C3 to Iona, C4 to Vic, C5 to Sam and C6 to Nell.” D, C3–C6 respectively: “Round 2 · Iona”, “Round 2 · Vic”, “Round 2 · Sam”, “Round 2 · Nell”.",
+      "B, Evidence register, C3–C6: “Public end 2.” B, round 3: “Release C7–C10 publicly together.” D, C7–C10: “Round 3 · Everyone”.",
+      "C, Nell: “You didn't watch the preview.” D, C6: “Glare obscures the letters.” E: “The white foot in C1 matches draw 41 in C3 and on the Double in C7.”"
+    ],
+    "reason": "The schedule, register and all ten card labels agree on recipients and timing. The four booklets give firsthand information without premature possession of the later records. E uses those records for the same facts and respects the preview's limitations.",
+    "failure_type": "none",
+    "severity": "none"
+  },
+  {
+    "id": "B4.1",
+    "score": 1,
+    "max": 1,
+    "evidence": [
+      "B, rounds 1–2: “Give C1 and C2 publicly.” “At time, make all four cards public, even if refused or already shown.”",
+      "B, rounds 3–4: “Release C7–C10 publicly together.” “At time close bargaining. Take decisions below”.",
+      "B, Running the hearing: “Read any cited public text again.”",
+      "D, C3–C6: “R7 substitute”, “Lamp remains dark”, “Thank heaven it's electric tonight”, “Give her a minute.” D, C10: “I'll light one for her before the draw.”"
+    ],
+    "reason": "Players can combine the photo and access check in round 1, all four action records by the close of round 2, and the Double, trials, plan and promise in round 3 before bargaining and commitment. Remove Iona's disclosures and C3/C9 supply the stock change. Remove Sam's and C5/C9 supply breakage, concealment and expectation. Remove Vic's and C4/C10 supply lamp failure, flame and promise. Remove Nell's and C6/C10 supply delay, preview and conversation. Even simultaneous withholding leaves the full public route.",
+    "failure_type": "none",
+    "severity": "none"
+  },
+  {
+    "id": "B4.2",
+    "score": 1,
+    "max": 1,
+    "evidence": [
+      "A: “the agreed lottery.” D, C1/C3/C7: “white foot marked 41”, “single selection, linked outputs A and B identical award”, “draw 41, award code 8”, “8 — Mend Club.”",
+      "D, C2/C5: “Rear lid seal applied 6:06 still whole.” “If they see this before I get it mended I'm finished. Thank heaven it's electric tonight.”",
+      "D, C9/C10/C4: “Keep ceramic fitted. Approved ink roll due by noon.” “I'll light one for her before the draw.” “Lamp remains dark.”",
+      "D, C3/C6/C8: “R7 substitute”, “At five seconds a dark coin appears”, “No gap between steel and paper if ceramic removed.” “Uncoated numbered foot stays white.”"
+    ],
+    "reason": "Public evidence answers all three required findings. The matched outputs and key identify Mend. The sealed bare bed, recorded flame and R7 tests explain both the spot and intact number. Sam's recorded fear and expectation, Vic's earlier memorial commitment, the failed lamp and the planned safeguards support independent mistakes. Players need no private revelation to explain the required motives.",
+    "failure_type": "none",
+    "severity": "none"
+  },
+  {
+    "id": "B4.3",
+    "score": 1,
+    "max": 1,
+    "evidence": [
+      "D, C4: “At 6:13 a wick catches” and “Flame steady until Vic lowers the snuffer at 6:15:05.”",
+      "D, C3: “6:14:00 draw 41, single selection”. D, C2: “Vic went in at 6:12 and came out at 6:16.”",
+      "D, C10: “Whatever comes out of that machine, I'll light one for her before the draw.”",
+      "D, C9/C8: “Keep ceramic fitted. Approved ink roll due by noon.” “R7 over ceramic or above electric light stays legible. Original ink stock unaffected in all three trials.”"
+    ],
+    "reason": "The strongest rival is Vic using the flame to erase a known Mend victory. The recording fixes ignition a minute before selection and shows steady burning through the photograph. Vic stayed on the recess side. A response to a seen result is chronologically impossible. Even a preplanned attempt would depend on anticipating two unreported departures from the safeguards. The earlier promise supplies a reason independent of the outcome.",
+    "failure_type": "none",
+    "severity": "none"
+  },
+  {
+    "id": "B4.4",
+    "score": 1,
+    "max": 1,
+    "evidence": [
+      "E, paragraph 1: “One selection fed both heads. Code 8 settles the matter. That uncertain N came from a glimpse through a fold.” D, C1: “One says it began with N.”",
+      "E, paragraph 2: “The sealed lid kept the bed bare from 6:06 onward (C2, C3, C5, C9).”",
+      "E, paragraph 3: “Vic promised a memorial light at 6:10, found the battery lamp dead and lit the candle in its place at 6:13 (C4, C10).” “The number had no sensitive coating (C6, C8).”",
+      "E, paragraphs 4–5: “the spreading spot was already visible within five seconds.” “Any claims of original paper, intact ceramic, an unlit wick or a compulsory timer were cover stories”."
+    ],
+    "reason": "E accounts for C1–C10 and all four cover stories. It gives priority to the authenticated code over an uncertain initial, uses the preview for progression rather than identification, distinguishes the delay from the heat source and combines recorded conduct with the plan to infer intent. The internal n is only a possible source of confusion, not proof of the first letter.",
+    "failure_type": "none",
+    "severity": "none"
+  },
+  {
+    "id": "B4.5",
+    "score": 1,
+    "max": 1,
+    "evidence": [
+      "D, C1: “One says it began with N.” C3/C7: “linked outputs A and B identical award”, “8 — Mend Club.”",
+      "C, Vic: “You wonder if the printer issued a dud.” D, C6: “a pale square with dark strokes drops flat.”",
+      "C, Iona: “You suspect Nell knew the result and wanted time to interfere.” D, C2/C6: “Glass fixed.” “Hold it for our donor.” “At five seconds a dark coin appears”.",
+      "D, C3–C6: “R7 substitute”, “a wick catches”, “empty steel bed”, “Give her a minute.” D, C9/C10: “Use battery light tomorrow.” “before the draw.”",
+      "B, rounds 2–3: “make all four cards public”, “Never confirm them or skip releases.”"
+    ],
+    "reason": "Across the four booklets and C1–C10, the dubious initial, blank-print theory, suspicion of Nell, apparent sabotage and each permitted false claim can be challenged before voting. The timed recordings distinguish the expected lamp from the one used, document the removed ceramic and expose the delay. C7 corrects the crowd and C8 explains apparent censorship without physical interference.",
+    "failure_type": "none",
+    "severity": "none"
+  },
+  {
+    "id": "B5.1",
+    "score": 1,
+    "max": 1,
+    "evidence": [
+      "C, Iona: “you loaded a cheaper replacement roll” and “You never saw the name.”",
+      "C, Sam: “You wrapped the two pieces in your music folio” and “You don't know what was running underneath.”",
+      "C, Vic: “you put your candle in the glass holder there” and “You couldn't see the ticket.”",
+      "C, Nell: “You waited a minute for the donor” and “You didn't watch the preview.”",
+      "B, Findings: “Take simultaneous thumbs up or down”."
+    ],
+    "reason": "Iona can explain stock, Sam insulation, Vic heat and Nell the gap before the photograph. Each can shape findings and vote. None knows the winner or all the other changes at opening.",
+    "failure_type": "none",
+    "severity": "none"
+  },
+  {
+    "id": "B5.2",
+    "score": 1,
+    "max": 1,
+    "evidence": [
+      "C, Iona: “You'll have first chance to state the group's findings” and “at least one club gets the room.”",
+      "C, Sam: “Offer your lease vote in exchange for repair funding.”",
+      "C, Vic: “You succeed only if the clubs divide the lease.”",
+      "C, Nell: “You succeed only if Mend Club gets the whole lease through certification.”",
+      "B, Findings and votes: “Three approvals adopt an answer.” “Three open palms fund it.” “Three or more divide votes, regardless of accuracy.”"
+    ],
+    "reason": "Iona can frame correct answers and support either active lease. Sam can bargain for two other funding votes and supply the third. Vic can build a three-vote division coalition, while Nell can secure correct findings and a three-vote certification coalition. Each can cast a decisive vote, even though Vic and Nell cannot both win.",
+    "failure_type": "none",
+    "severity": "none"
+  },
+  {
+    "id": "B5.3",
+    "score": 1,
+    "max": 1,
+    "evidence": [
+      "C, Iona: “Ask Nell first, ‘Who were you waiting for?’” and “Offer your repair vote for a straight account.”",
+      "C, Sam: “Ask Vic, ‘Did the rehearsal lamp come on?’” and “Offer your lease vote in exchange for repair funding.”",
+      "C, Vic: “Ask Sam, ‘What did you see when the ticket fell?’” and “You can back repair funding in return for two evenings.”",
+      "C, Nell: “Ask Iona, ‘What did the printer show before we started?’” and “Offer your repair vote for help certifying a properly recovered result.”"
+    ],
+    "reason": "Iona needs Nell's explanation to judge interference and protect a sound finding. Sam needs Vic's lamp account and can trade support for repair. Vic needs Sam's view of the drop and a vote for division. Nell needs Iona's printer information and can court Sam with funding to secure certification. Reputation and competing lease goals give each reasons to time disclosures.",
+    "failure_type": "none",
+    "severity": "none"
+  },
+  {
+    "id": "B5.4",
+    "score": 1,
+    "max": 1,
+    "evidence": [
+      "D, C1/C2: “A solid black square”, “Sam at curtain, Nell by tripod”, “Only open route into upper case is enclosed printer feed.”",
+      "C, Vic: “You fear a charge of trying to spoil a rival's win.” C, Iona: “You suspect Nell knew the result”.",
+      "D, C4/C6: “directly under the steel roof”, “a pale square with dark strokes drops flat.”",
+      "B, rounds 2–3: “Ask what would have to be true for deliberate cancellation.” “give each accused person a minute to answer.”"
+    ],
+    "reason": "A bad print through the feed and deliberate destruction by a rival are credible early explanations. The strokes challenge a dud, while the recorded candle puts Vic under suspicion. The ignition time, promise and material tests permit a defense based on accidental damage. Nell's control of the photograph also invites scrutiny. Discussion and replies precede commitment.",
+    "failure_type": "none",
+    "severity": "none"
+  },
+  {
+    "id": "B5.5",
+    "score": 1,
+    "max": 1,
+    "evidence": [
+      "D, C1: “One says it began with N.” D, C7: “award code 8” and “8 — Mend Club.”",
+      "D, C4: “a wick catches in a glass cup directly under the steel roof.” D, C8: “R7 over ceramic or above electric light stays legible.”",
+      "B, rounds 3–4: “The second impression, 11 minutes.” “Invite a reconstruction from each club”, “Terms, 8 minutes.” “Allow open bargaining, a final accusation and replies.”"
+    ],
+    "reason": "The late Double overturns the apparent Night Choir lead and makes Mend certification viable. The trials recast the flame as one of several necessary conditions. Both revelations precede reconstruction, defense and a separate bargaining period.",
+    "failure_type": "none",
+    "severity": "none"
+  },
+  {
+    "id": "B6.1",
+    "score": 1,
+    "max": 1,
+    "evidence": [
+      "A: “Read aloud”. B, Running the hearing: “privately give each player only their own C-section booklet. Keep D hidden until release.”",
+      "C, Iona: “That's a suspicion.” C, Sam: “To protect your job you may say”.",
+      "D, C5: “Round 2 · Sam”. E: “Sealed solution — read after decisions”."
+    ],
+    "reason": "Across A–E the read-aloud text, DM directions, private memories, optional lies, evidence labels and reveal are distinguishable. The guide specifies the difference between C-section booklets and the numbered cards in D. Repeated facts serve the separate audiences without obscuring play.",
+    "failure_type": "none",
+    "severity": "none"
+  },
+  {
+    "id": "B6.2",
+    "score": 1,
+    "max": 1,
+    "evidence": [
+      "A: “Night Choir needs a winter rehearsal room. Mend Club has sixteen families waiting for school uniform repairs.”",
+      "C, Iona: “You want someone using that room when the sleet comes.” C, Sam: “The painted ceramic liner was the last piece your old art teacher fired here.”",
+      "C, Vic: “A surrendered room means the choir disperses.” C, Nell: “Your waiting list needs four.”",
+      "B, Findings and consequences: “Three or more certify votes and a sound finding.” “Each club crosses half its bookings out.” “Sam is suspended from conservation work pending review.”"
+    ],
+    "reason": "The vanished lottery result threatens both clubs and exposes decisions with personal costs. Investigating the damage determines whether certification is possible, and the two votes resolve the opening question of room use and Sam's future with the collection.",
+    "failure_type": "none",
+    "severity": "none"
+  },
+  {
+    "id": "B6.3",
+    "score": 1,
+    "max": 1,
+    "evidence": [
+      "A, read aloud: “in a strip of clean white paper, you can just make out the number 41.” D, C3: “linked outputs A and B identical award”. C7: “embossed B, draw 41, award code 8.”",
+      "D, C2: “Sam came out at 6:06 with a folio.” C5: “Both pieces go into a folio.”",
+      "D, C4/C6: “directly under the steel roof”, “a dark coin appears in the middle.” C8: “blackens from centre within five seconds. Uncoated numbered foot stays white.”",
+      "C, Vic: “a box of short beeswax candles marked FIRST NIGHT.” D, C10: “I'll light one for her before the draw.”"
+    ],
+    "reason": "The surviving number and linked outputs prepare the coded recovery. The folio anticipates the hidden breakage, while the flame and spreading spot anticipate the thermal explanation. Vic's inheritance prepares the memorial motive that helps explain the timing.",
+    "failure_type": "none",
+    "severity": "none"
+  }
+]

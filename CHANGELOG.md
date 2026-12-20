@@ -2,6 +2,8 @@
 
 ## 2026-12-20 · Iteration 01
 
+- P3b completed with three S0 games and 90 R1 rows. T3 selected for a knowledge gap and a read-aloud ambiguity. P3c started.
+
 - Recorded P3b–P3c approval, verified the original manifest and pinned R1-T transport before the first generation.
 
 ## 2026-12-19 · Runtime independence

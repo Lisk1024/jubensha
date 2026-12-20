@@ -1,0 +1,387 @@
+[
+  {
+    "id": "B1.1",
+    "score": 1,
+    "max": 1,
+    "evidence": [
+      "A, player table, Bram is the “trained puffin double”. C7 identifies “Pike in the classroom suit and Fry in the lobby suit”.",
+      "D, C5 orders “Watch the candle spot.” C9 shows “one steady burning wick”.",
+      "A, contest description places the Admiral “in the classroom at the end of Pudding Passage”. C4 puts the “round pane in that door” in the tube's line of sight."
+    ],
+    "reason": "The two performers, the monitored flame and the distant judging room all feature in the evidence players use to reconstruct the awards.",
+    "failure_type": "none",
+    "severity": "none"
+  },
+  {
+    "id": "B1.2",
+    "score": 1,
+    "max": 1,
+    "evidence": [
+      "D, C4 describes the approach to the end door as “Straight 54 metres, no side exits. Minimum walk thirty seconds.”",
+      "D, C7 places the first laughs “at :12 in the lobby and :18 inside”."
+    ],
+    "reason": "The classroom's distance from the lobby rules out one performer making both laughs six seconds apart. The straight passage still allows a distant optical cue.",
+    "failure_type": "none",
+    "severity": "none"
+  },
+  {
+    "id": "B1.3",
+    "score": 1,
+    "max": 1,
+    "evidence": [
+      "D, C5 says “Five full seconds black means they’ve signed off and snuffed it.”",
+      "D, C4 records “Gold until :04. Black until :35.” C7 says “Fry opens B at :09.”",
+      "D, C9 shows “one steady burning wick from bell through :40”."
+    ],
+    "reason": "Losing sight of the candle triggers the reserve judge's entrance. The uninterrupted flame lets players distinguish an obstructed view from extinguishing the signal.",
+    "failure_type": "none",
+    "severity": "none"
+  },
+  {
+    "id": "B1.4",
+    "score": 1,
+    "max": 1,
+    "evidence": [
+      "C, Bram calls himself Alba's pupil through “Alba taught you everything”. A lists him as “Relief performer and trained puffin double”.",
+      "D, C6 records “Bram Fry collected sealed B and relief strip.” C7 identifies two suits and says “Both handovers match the parents’ clips.”"
+    ],
+    "reason": "Double means a trained substitute who can give the same performance and issue a genuine second certificate while the original judge remains active.",
+    "failure_type": "none",
+    "severity": "none"
+  },
+  {
+    "id": "B1.5",
+    "score": 1,
+    "max": 1,
+    "evidence": [
+      "D, C4 “Minimum walk thirty seconds” and C7 “:12 in the lobby and :18 inside” supply the travel test.",
+      "D, C5 “Watch the candle spot” supplies the cue that C9's “blue fabric descending” interrupts.",
+      "D, C6 “One signed blank per wallet” and C7 “Fry opens B at :09” identify the second issuer's means."
+    ],
+    "reason": "Remove the remote end location and the six-second gap loses its independent travel objection. Remove the candle and the cloth cannot simulate loss of the specified light. Remove the double and nobody in the lobby can perform the second judging role and issue B while Alba remains inside.",
+    "failure_type": "none",
+    "severity": "none"
+  },
+  {
+    "id": "B2.1",
+    "score": 1,
+    "max": 1,
+    "evidence": [
+      "A specifies “five players and a separate DM”.",
+      "C provides individual texts for “June Bell”, “Otis Reed”, “Alba Pike”, “Bram Fry” and “Flo Moss”. B, Running the hearing says “Give everyone A and their own booklet only.”"
+    ],
+    "reason": "All five listed players have distinct private materials. The confidential guide and facilitation duties belong to an additional person.",
+    "failure_type": "none",
+    "severity": "none"
+  },
+  {
+    "id": "B2.2",
+    "score": 1,
+    "max": 1,
+    "evidence": [
+      "A opens “On Saturday 8 June” when “the former cruise ship” opens “to families for the first time as a floating school”.",
+      "A converts lifeboats to “reading corners” and offers a “taster lesson in Serving Soup in Heavy Weather”. D, C1 includes “June’s phone”."
+    ],
+    "reason": "The first open day, converted vessel and family lesson are explicit, and the phone recordings and shipboard school equipment fit the contemporary setting.",
+    "failure_type": "none",
+    "severity": "none"
+  },
+  {
+    "id": "B2.3",
+    "score": 1,
+    "max": 1,
+    "evidence": [
+      "A, Read aloud says “Would one of you please go away?” and gives each parent “a certificate and a moving picture”.",
+      "A supplies “one junior safety harness”. C3 says “One berth.” C1 reads “FIRST PRIZE, KIT BELL” and C2 “FIRST PRIZE, PIP REED”, each with film of a laugh and delivery.",
+      "A, Your inquiry asks “who earned the prize under the printed rules”."
+    ],
+    "reason": "The English opening gives two families convincing proof of winning the single taster place. The formal eviction request, soup helmets and laundry deadline sustain the requested absurd comedy while setting up an actionable dispute.",
+    "failure_type": "none",
+    "severity": "none"
+  },
+  {
+    "id": "B2.4",
+    "score": 1,
+    "max": 1,
+    "evidence": [
+      "A, Read aloud starts the hearing. B, Running the hearing says “Retain B and E”, gives C1–C3 in R1, publishes C1–C5 by the end of R2, releases C6–C10 in R3 and conducts defences in R4.",
+      "B, Decisions and scoring asks three questions. “Three approvals adopt it.” After the alternate proposal, “Failure, silence or a tie short of three leaves that question unanswered.”",
+      "B, Decisions and scoring specifies “No self-commendation”, “Two or more valid commendations” and “Everything else, including a Release majority, split or silence.”",
+      "B, last paragraph scores “June for Kit boarding, Otis for Pip boarding”, Alba for accuracy and a shift, Bram for a shift and Flo for a shift plus a boarding."
+    ],
+    "reason": "One route adopts E's answers by three votes each and seats Kit with June, Alba and Flo voting for Kit. June and Bram commend Alba, Otis and Alba commend Flo. June, Alba and Flo succeed. Another route leaves a question unanswered and seats Pip with Otis, Bram and Flo voting for Pip. June and Otis commend Bram and the others pick Nobody. Otis and Bram succeed. A 2–2 berth split with one abstention or total silence releases the table. Invalid choices abstain independently and every qualifying worker scores under the stated conditions.",
+    "failure_type": "none",
+    "severity": "none"
+  },
+  {
+    "id": "B2.5",
+    "score": 1,
+    "max": 1,
+    "evidence": [
+      "D, C1–C3 print both claims and “Transfer takes effect only when the outgoing Admiral signs”. C4–C7 supply the tube log, cue, register and continuity report.",
+      "D, C8–C10 give the changed order “pane, cloth, lantern”, the steady wick and June's offer “I’ll print your name right under it.”",
+      "E connects “Flo wanted June’s promised picture credit” to the obscured view, “Bram followed his strip after five seconds black” and “Only Alba held duty”."
+    ],
+    "reason": "Ten readable exhibits and the solution cover the alteration, motive, cloth movement, mistaken cue, two laughs and deliveries, and the legal distinction between the two originals.",
+    "failure_type": "none",
+    "severity": "none"
+  },
+  {
+    "id": "B3.1",
+    "score": 1,
+    "max": 1,
+    "evidence": [
+      "B, What happened says “Only Alba had legal authority. Pip got the earlier laugh. Kit earned the place.” E says “Nobody arranged a second winner.”",
+      "C, June takes A and Otis receives B. Alba says “You never signed off”, Bram “You assumed Alba had retired”, and Flo “You believe the cloth passed safely behind the candle.”",
+      "B, Decisions and scoring says “Apply the first matching ending regardless of accuracy.” The Pip ending begins “The waiver carries.”"
+    ],
+    "reason": "The five accounts fit Flo's accidental obstruction and Bram's mistaken intervention. The guide and reveal agree about responsibility and entitlement. Seating Kit, granting Pip a waiver or releasing the table changes the remedy alone.",
+    "failure_type": "none",
+    "severity": "none"
+  },
+  {
+    "id": "B3.2",
+    "score": 1,
+    "max": 1,
+    "evidence": [
+      "C, Flo's previous credit was “Staff, possibly automatic.” C, June promised “a named picture credit” for nautical blue.",
+      "D, C10 records “They’ll have to forgive me moving scenery during judging. The lamp’s in front anyway.”",
+      "C, Bram says “You assumed Alba had retired.” D, C5 directs “Break seal. Step out. Judge immediately.”"
+    ],
+    "reason": "A named credit explains Flo risking a scenery violation for the photograph. Her mistaken layout explains the unintended interference. The local instruction explains why Bram confidently used the reserve wallet even though Alba continued judging.",
+    "failure_type": "none",
+    "severity": "none"
+  },
+  {
+    "id": "B3.3",
+    "score": 1,
+    "max": 1,
+    "evidence": [
+      "B, F1–F4 and D, C6, C8, C10 place the alteration at 11:30, issue at 11:45, lighting at 11:55 and offer at 11:59:40. B specifies “All clocks below agree.”",
+      "B, F5–F9, C, Flo and Bram, and D, C4, C5, C7, C9, C10 agree on DOWN at :02, black at :04, “Fry opens B at :09”, return and call at :35, halt at :40.",
+      "C, Otis and Bram and D, C2 give :12 and :23. C, Alba and D, C1 give :18 and :31. C, June's awkward “At twelve eighteen seconds past noon” accompanies delivery “at :31”. E gives “Alba laughed for Kit at :18.”"
+    ],
+    "reason": "Across the record, all five booklets, timed exhibits and E, the five seconds of darkness before entry, six seconds between laughs and subsequent handovers agree. June's wording is awkward, but her own time-stamped clip fixes the intended second within the noon minute.",
+    "failure_type": "none",
+    "severity": "none"
+  },
+  {
+    "id": "B3.4",
+    "score": 1,
+    "max": 1,
+    "evidence": [
+      "B, Fixed record and F2–F3 give Alba from 11:45 to 11:55 to reach the classroom. D, C4 says “Minimum walk thirty seconds. Passage empty and closed to traffic 11:58–12:01.”",
+      "C, Alba has “no view down the passage”, Bram “could see no people through the tube” and Flo says “The console hides the shelf.” June stays with Kit and Otis watches the lobby exit.",
+      "D, C8 gives “pane, cloth, lantern”. C9 shows the hem below the pane at :04 while the rear lens shows a steady wick. C7 identifies both performers continuously."
+    ],
+    "reason": "All five stations, the earlier walk, the closed door, the narrow optical path and both camera angles are compatible. Neither performer needs to traverse the closed passage between laughs, and the cloth can obscure the spot while leaving the wick visible from behind.",
+    "failure_type": "none",
+    "severity": "none"
+  },
+  {
+    "id": "B3.5",
+    "score": 1,
+    "max": 1,
+    "evidence": [
+      "A, player table and C, June and Otis identify “Kit’s mother” and “Pip’s father”. D, C1 and C2 name Kit Bell and Pip Reed.",
+      "C, June promised a credit and C, Flo accepted it. B, F4 says “Flo agrees.” D, C10 records “Done.”",
+      "C, Alba says “You taught Bram” and C, Bram says “Alba taught you”. B, Role boundaries records “trained Bram” and Otis using “Bram’s old comedy course”. C, Otis says “Bram has never met you.”"
+    ],
+    "reason": "The family identities, publication arrangement and training links agree across all five roles and the DM record. A correspondence course explains familiarity with the material without requiring a personal connection between Otis and Bram.",
+    "failure_type": "none",
+    "severity": "none"
+  },
+  {
+    "id": "B3.6",
+    "score": 1,
+    "max": 1,
+    "evidence": [
+      "B, Role boundaries lists the five possible denials concerning June's offer, Otis's coaching, Alba's request, Bram seeing “light return” and Flo “touching controls”. E confirms each underlying event.",
+      "C, June says “You never saw the lobby.” Otis says “You couldn’t see the performer’s face.” Alba has her own signature history. Bram counted “five seconds” and Flo checked the setup “Yesterday”.",
+      "B, F1–F9 locate the participants and records. B, Running the hearing allows “only booklet-authorised lies” in substance through “Only booklet-authorised lies may be stated as false personal facts.” D, C5 and C8 explain Bram's and Flo's errors."
+    ],
+    "reason": "Each booklet distinguishes firsthand observations from suspicions or assumptions. The local cue and outdated layout account for the two central mistakes. The DM can identify all five permitted lies and the reasons behind them. Later evidence arrives through the hearing.",
+    "failure_type": "none",
+    "severity": "none"
+  },
+  {
+    "id": "B3.7",
+    "score": 1,
+    "max": 1,
+    "evidence": [
+      "B, F2 and F7–F9, C, all five roles, and D, C1, C2, C5–C7 track A from Alba to June, B from Bram to Otis and the strip to Bram. F9 says “Both parents retain their originals.”",
+      "B, Running the hearing and Evidence control match D's headings “Round 1 · June Bell”, “Round 1 · Otis Reed”, “Round 2 · Bram Fry” and table releases C3 in R1, C4 in R2 and C6–C10 in R3.",
+      "B, R2 says “Publish C1 and C2 in full” and “at time” in the instruction “At time, end private talks and publish C5.” E cites C1–C10 for the two handovers, cue, geometry, actions and rules."
+    ],
+    "reason": "The initial readers, mandatory republication, later public cards and solution references agree for the entire deck. The hearing's staged reading of the strip is compatible with Bram already having received and acted on it during the contest.",
+    "failure_type": "none",
+    "severity": "none"
+  },
+  {
+    "id": "B4.1",
+    "score": 1,
+    "max": 1,
+    "evidence": [
+      "B, R1 makes C3 public. R2 says “Publish C1 and C2 in full”, releases C4 publicly and ends with “publish C5”.",
+      "B, R3 says “Publish C6 and C7” then “release C8, C9 and C10 publicly in order, even if the group has agreed.” R4 precedes the decision lock.",
+      "B, Evidence control requires “supply any missed item before voting”."
+    ],
+    "reason": "A table that hears every mandatory release has all ten cards before voting. Remove June's voluntary disclosures and C1, C7 and C10 preserve A and the offer. Remove Otis's and C2 and C7 preserve B and its timing. Remove Alba's and C6 and C7 establish continuous duty and identity. Remove Bram's and C4, C5 and C7 restore the signal, instruction and response. Remove Flo's and C8–C10 restore the altered layout, action, belief and motive. No essential fact requires cooperation.",
+    "failure_type": "none",
+    "severity": "none"
+  },
+  {
+    "id": "B4.2",
+    "score": 1,
+    "max": 1,
+    "evidence": [
+      "D, C1, C2, C6 and C7 give genuine originals, matching counterfoils, identified wearers and first laughs “at :12 in the lobby and :18 inside”.",
+      "D, C8–C10 show the uncollected change, “one steady burning wick”, the promise to “print your name”, Flo's belief “The lamp’s in front anyway” and the matching controls.",
+      "D, C4 and C5 give the dark interval and “Five full seconds black”. C7 gives opening at :09. C3 requires a personal signature and C6 says “OFF column empty. No transfer signatures.”"
+    ],
+    "reason": "The public record answers all three questions before commitment. It supports the portrait motive, accidental masking, cue-driven response, both authentic awards and Kit's entitlement. The later confirmation of coaching and a breakfast request is unnecessary to these findings.",
+    "failure_type": "none",
+    "severity": "none"
+  },
+  {
+    "id": "B4.3",
+    "score": 1,
+    "max": 1,
+    "evidence": [
+      "D, C2 shows Pip's earlier laugh and signed B. C5 says black means “they’ve signed off and snuffed it”.",
+      "D, C3 makes a signature mandatory. C6 certifies “No transfer signatures.” C9 shows “one steady burning wick from bell through :40”.",
+      "D, C8–C10 show the intervening cloth and Flo's recorded “The lamp’s in front anyway.”"
+    ],
+    "reason": "The strongest rival is a genuine transfer before Pip's earlier laugh, making Pip the lawful winner. The complete register excludes the required act and the rear camera independently defeats the cue's apparent confirmation. The cloth supplies the observed darkness without retirement.",
+    "failure_type": "none",
+    "severity": "none"
+  },
+  {
+    "id": "B4.4",
+    "score": 1,
+    "max": 1,
+    "evidence": [
+      "E combines “surviving originals, counterfoils and continuous films” from C1, C2, C6 and C7 and tests the six-second gap against C4.",
+      "E says “The candle burned throughout” and links the returning spot to C4 and C9, the shelf movement to C8 and the portrait to C10.",
+      "E distinguishes “Bram followed his strip” under C5 from “Only Alba held duty under C3 and C6.”"
+    ],
+    "reason": "E accounts for all ten cards. The costume clips need continuity evidence for identity, the dark trace needs both camera views for cause, and the cue and signed stationery explain conduct without conferring authority. The recorded offer and mistaken layout belief support the accidental second award.",
+    "failure_type": "none",
+    "severity": "none"
+  },
+  {
+    "id": "B4.5",
+    "score": 1,
+    "max": 1,
+    "evidence": [
+      "C, June suspects a spare given “out of pity”. Otis speculates about “one very fast bird”. D, C4–C7 give the travel bar, two wearers, cue and timed opening.",
+      "C, Alba mentions a breakfast request and Otis fears “a charge of favouritism”. D, C3 requires the outgoing signature and the duty laugh. C6 shows “No transfer signatures.”",
+      "D, C4 and C7 document the gold return and Gill call. C8–C10 show the changed arrangement, steady flame, credit offer and Flo's presses. B, Running the hearing says “Public records stand”."
+    ],
+    "reason": "The table can challenge pity, a sprint, actual snuffing, valid relief and deliberate manipulation before voting. The offer, controls and return of light are independently testable. A denied breakfast request or private coaching may remain unverified, but even if admitted neither effects a transfer nor disqualifies a joke under C3.",
+    "failure_type": "none",
+    "severity": "none"
+  },
+  {
+    "id": "B5.1",
+    "score": 1,
+    "max": 1,
+    "evidence": [
+      "C, June heard “a long rolling clatter” and knows the offer. Otis saw the exit “at 12:00:09” and filmed the earlier laugh.",
+      "C, Alba says “You never signed off”. Bram “counted five seconds” and saw the return. Flo checked yesterday's layout and “pulled DOWN at :02 after noon and UP at :35”.",
+      "B, initial distribution gives “everyone A and their own booklet only”."
+    ],
+    "reason": "The parents can compare claims, Alba can address duty, Bram can explain timing and Flo can account for the scenery. None alone has the combined proof of the actual shelf change, both awards, authority and motive.",
+    "failure_type": "none",
+    "severity": "none"
+  },
+  {
+    "id": "B5.2",
+    "score": 1,
+    "max": 1,
+    "evidence": [
+      "C, June and Otis succeed if Kit and Pip respectively board. June can “offer Flo your commendation” and Otis can offer “early access to your recording”.",
+      "C, Alba needs “a correct group finding and two commendations”. Bram can “share your orders early”. Flo can “offer publication rights and a staff vote” and needs a shift plus a boarding.",
+      "B, Decisions and scoring requires three berth votes, “Two or more valid commendations” per worker and “No self-commendation.”"
+    ],
+    "reason": "Each parent can vote and bargain for two allies. Alba can seek Bram's orders, propose correct findings and earn votes from Bram and June. Bram can disclose the cue and seek backing from Alba and Otis. Flo can admit the controls and trade support with June and Alba while helping a child reach three votes. These are feasible individual routes even though the aims compete.",
+    "failure_type": "none",
+    "severity": "none"
+  },
+  {
+    "id": "B5.3",
+    "score": 1,
+    "max": 1,
+    "evidence": [
+      "C, June asks Flo “What was that noise behind me?” Flo asks June “Will you put my name under that photograph?”",
+      "C, Otis asks June “Can we hear your laugh right up against mine?” and decides whether to back Bram.",
+      "C, Alba asks Bram “What did they tell you to wait for?” Bram asks Alba “Did your beak finally get the better of you?”"
+    ],
+    "reason": "June needs Flo's account while risking publicity embarrassment. Flo needs June's credit and allies for work. Otis needs June's timing and a defence of Bram to argue for Pip. Alba needs Bram's instructions to establish the error, and Bram needs Alba's account of relief to justify his conduct and win support.",
+    "failure_type": "none",
+    "severity": "none"
+  },
+  {
+    "id": "B5.4",
+    "score": 1,
+    "max": 1,
+    "evidence": [
+      "D, C2 and C4–C5 support an earlier lobby win following the apparent sign-off. C3 says “Spare stationery carries no authority of its own.”",
+      "C, Alba says “You never signed off” and June reports the rolling noise. D, C6–C10 test false relief and intentional versus accidental interference.",
+      "B, R3 says “Invite two competing accounts.” R4 grants each player “an uninterrupted defence”."
+    ],
+    "reason": "Players can defend lawful relief using the cue and earlier clip, or continued duty using Alba's account and the signature rule. The offer and scenery violation also invite an accusation of engineering a result, answerable with the outdated layout and recorded belief. The rounds allow debate before and after the decisive records.",
+    "failure_type": "none",
+    "severity": "none"
+  },
+  {
+    "id": "B5.5",
+    "score": 1,
+    "max": 1,
+    "evidence": [
+      "D, R2 C5 interprets darkness as “signed off and snuffed it”. R3 C6 has an empty OFF column and C9 shows “one steady burning wick”.",
+      "B, R3 releases C8–C10 “Halfway through” and says “Give everyone a chance to revise a claim.” R4 allows “open bargaining over the berth and commendations”."
+    ],
+    "reason": "What initially looks like a valid handover becomes an obstructed signal and a misleading instruction. Players have the remainder of R3 and the tribunal to revise entitlement, blame and staff support.",
+    "failure_type": "none",
+    "severity": "none"
+  },
+  {
+    "id": "B6.1",
+    "score": 1,
+    "max": 1,
+    "evidence": [
+      "A labels the performance text “Read aloud”. B says “Never show booklets.” C, Flo distinguishes belief from permission with “you may say” before her denial.",
+      "D, C1 labels the reader “Round 1 · June Bell” and supplies “12:00:18” for C, June's awkward “At twelve eighteen seconds past noon”. E is marked “read after decisions”."
+    ],
+    "reason": "Public narration, private history, allowed falsehoods, releases and sealed answers are distinguishable. The awkward spoken time in June's account is readily resolved by her own clip. Repeated times and names serve comparison without obstructing play.",
+    "failure_type": "none",
+    "severity": "none"
+  },
+  {
+    "id": "B6.2",
+    "score": 1,
+    "max": 1,
+    "evidence": [
+      "A, Read aloud gives the choice to “buckle one child in or release the table to the laundry”. A also grants “three staff commendations”.",
+      "C, Flo wants her “name into print” and Bram fears “the review panel”. D, C5 and C10 connect their choices to the duplicated prize.",
+      "B, Decisions and scoring awards a “paid second open day” and ends with Kit, Pip or “The laundry claims the table.”"
+    ],
+    "reason": "The families' dispute drives the inquiry into the workers' conduct. The same facts inform the boarding decision and the paid shifts, carrying both family and staff stakes through the comic endings.",
+    "failure_type": "none",
+    "severity": "none"
+  },
+  {
+    "id": "B6.3",
+    "score": 1,
+    "max": 1,
+    "evidence": [
+      "A names a “trained puffin double” and C2 shows “A torn red seal”. C5 directs “Break seal” and C7 shows the reserve opening B.",
+      "C, June heard “a long rolling clatter”. Flo checked the candle “Yesterday”. C8 changes the order to “pane, cloth, lantern” and C9 shows the moving hem.",
+      "D, C3 requires a signed transfer before C6 reveals “OFF column empty.” E concludes “Pip won the first laugh. Kit won the competition.”"
+    ],
+    "reason": "The substitute and seal prepare the second genuine award, the sound and dated inspection prepare the optical mistake, and the early duty rule prepares the distinction between speed and legal entitlement.",
+    "failure_type": "none",
+    "severity": "none"
+  }
+]
