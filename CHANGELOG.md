@@ -1,5 +1,9 @@
 # Change log
 
+## 2026-12-20 UTC · Shared Astra settings
+
+- Adopted [R1-Astra](evaluation/astra.md) for future Cloud roles. Added a pinned profile, offline packet preparation and explicit model and effort checks. The Cloud probe succeeded. CLI connectivity failed. Preserved the original R1 manifest, both Skill versions and every prior score. No new experimental trials.
+
 ## 2026-12-20 UTC · Supplemental P3b records
 
 - Archived [three additional S0 games and ratings](evaluation/runs/dev02/report.md) from 71bd27d and the [initial provider errors](evaluation/runs/dev01/campaign.md). Preserved Iteration 01 and its S1 selection.

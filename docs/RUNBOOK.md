@@ -2,6 +2,8 @@
 
 Start at the repository root. A new coordinator can use this guide without chat history, the original PDF or a running service. See [course requirements](REQUIREMENTS.md) for acceptance criteria and [the handoff](HANDOFF.md) for the current boundary.
 
+For new experimental calls follow [R1-Astra](../evaluation/astra.md). It supersedes the original R1 launch settings. Use the Cloud backend with explicit `gpt-6.3-astra`, low reasoning effort, default tier and fresh context for every role. CLI results belong to a different campaign. A model change does not authorise new experiments.
+
 ## 1. Recover state without changing it
 
 Read [AGENTS.md](../AGENTS.md), [PLAN.md](PLAN.md), [HANDOFF.md](HANDOFF.md) and the latest [change log](../CHANGELOG.md). Run these read-only checks from the checkout with Git, Python 3 and GNU sha256sum. These tools support evaluation only.
@@ -13,6 +15,8 @@ git rev-parse --verify 'baseline-v1.0^{commit}'
 sha256sum evaluation/freeze.sha256
 sha256sum -c evaluation/freeze.sha256
 python3 evaluation/check.py
+sha256sum -c evaluation/astra.sha256
+python3 -B evaluation/dispatch.py
 ```
 
 - S0 is `baseline-v1.0` at `4c17cd9ce5463728bb3ea7d1a5b900979bdfb881`. The ordinary single prompt is P. S1 is the [modular revision](../evaluation/runs/iteration-01/S1/jubensha/SKILL.md) at 0cc3e8a. To check iteration 01 from this checkout, run `python3 -B evaluation/runs/iteration-01/verify.py`. See its [campaign](../evaluation/runs/iteration-01/campaign.md) for the file transport amendment. A later documentation commit on the current branch is normal.
@@ -36,10 +40,12 @@ For a new agent, “Continue the project” is enough to recover state. “Run P
 
 ## 3. Run P3b after approval
 
+For any new campaign verify that the Cloud model list offers the exact [profile](../evaluation/astra.json). Save the profile, backend, Astra manifest digest, model availability and unknowns alongside the existing F0 settings. The offline check alone cannot verify service availability.
+
 1. Claim P3b. Read the [protocol](../evaluation/protocol.md), [cases](WORKFLOW.md), [prompts](../evaluation/roles.md), [rubric](../evaluation/rubric.md) and [record formats](../evaluation/records.md). Verify that fresh contexts are available. If unavailable, record the limitation and pause independent runs. Never substitute a same-session walkthrough.
 2. Create a unique campaign under `evaluation/runs/` only after approval. Complete F0 in `campaign.md` with date, approval scope, Git revision, manifest digest, recoverable instructions, model and available settings, unknown settings, word target and trial order. Copy the CSV header from the record template. Assign opaque trial IDs. Keep the arm mapping with the coordinator.
 3. For each T1–T3 copy only the JSON block contents to the trial's `input.md`. Preserve the exact bytes across comparisons. Run `python3 evaluation/check.py --input PATH` with the actual file path and check semantics against the [contract](../design/contract.md). Exclude the P2 example, V1, V2 and H1.
-4. Use one fresh child per response, with `fork_turns="none"` in Codex. Send the common instruction, selected role text and only the attachments in the table below, inline. Omit condition labels and filenames. Use identical model settings and the generator word target from the wrapper. Keep a recoverable record of the exact instruction bytes. Never pass the whole role file. A fresh conversation still shares filesystem and tool state. Record any exposure.
+4. Prepare one packet per response containing the common instruction, selected role text and only the attachments in the table below. Follow [the dispatch procedure](../evaluation/astra.md) for every role. Pass the emitted JSON unchanged to a fresh Cloud child and archive the launch settings. Use file access solely for R1-T packet transport. Omit condition labels and filenames. Use identical model settings and the generator word target from the wrapper. Keep a recoverable record of the exact instruction bytes. Never pass the whole role file. A fresh conversation still shares filesystem and tool state. Record any exposure.
 5. Save each raw reply immediately, including partial replies, before opening another stage. Verify the five functional game parts and log the status. Shuffle grading order. Save the untouched rating and check it with `python3 evaluation/check.py PATH_TO_RATING_JSON`. Check quoted evidence against the game manually. Apply the no-game and retry rules in the protocol.
 6. Complete the trial reviews, hashes, log and report. Retain failures and uncertainties. If only P3b was authorised, stop before implementing a fix, running validation, generating a final submission or designing H1. Report remaining Q6 work.
 
@@ -59,10 +65,11 @@ Generators and evaluators alone are scheduled for P3b. For V2 and H1 use the pre
 
 ## 5. Resume or advance
 
+- **Configuration change.** Check the saved campaign settings before resuming. Preserve the existing protocol for archived runs. Stop if any required setting is unavailable or mismatched. Start a separate approved campaign for any change. Never pool Cloud and CLI scores.
 - **Interrupted trial.** Reconcile the attempt ID, saved files, hashes and agent status. If the generator already returned a response, preserve it and resume at the next missing check. If still running, collect its response first. If the outcome is unknown, record that and investigate. Only a confirmed infrastructure failure with no response qualifies for the protocol's one retry. Keep all attempts.
 - **P3c.** Follow the failure selection and paired comparisons in the protocol. Keep validation separate from development. Document an actual failure and the same-input rerun. Preserve the selected candidate for P4.
-- **P4–P5.** Generate and retain the genuine final package. Write the report using [Q1–Q7](REQUIREMENTS.md). Keep evaluation evidence outside the submitted Skill.
-- **P6.** Pin F1, check Q7 with an independent operator, then commission a fresh H1. Follow the blind, dual-rating and originality procedures. If H1 informs edits, demote it to validation and freeze again before requesting H2.
+- **P4–P5.** Use R1-Astra for the project generation call. Keep this experimental setting outside the standalone Skill. Generate and retain the genuine final package. Write the report using [Q1–Q7](REQUIREMENTS.md). Keep evaluation evidence outside the submitted Skill.
+- **P6.** Pin F1 including the Astra manifest and exact dispatch settings, check Q7 with an independent operator, then commission a fresh H1. Follow the blind, dual-rating and originality procedures. If H1 informs edits, demote it to validation and freeze again before requesting H2.
 
 ### Packaging S1 for P3c
 

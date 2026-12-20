@@ -37,7 +37,8 @@ Read [AGENTS.md](AGENTS.md), the [current handoff](docs/HANDOFF.md) and the [run
 | [Research](docs/RESEARCH.md) | Design precedents and sources |
 | [Contract v1.1](design/contract.md) | Concept, theme functions and input rules |
 | [Workflow and cases](docs/WORKFLOW.md) | Generation steps, development and validation requests, held-out policy |
-| [Evaluation protocol](evaluation/protocol.md) | Conditions, approvals, freezes, role boundaries and resource estimates |
+| [R1-Astra](evaluation/astra.md) | Current experimental settings for all roles · [Cloud profile](evaluation/astra.json) · [dispatch helper](evaluation/dispatch.py) · [pins](evaluation/astra.sha256) |
+| [Frozen R1 protocol](evaluation/protocol.md) | Conditions, approvals, freezes, role boundaries and resource estimates |
 | [R1 rubric](evaluation/rubric.md) | Evidence rules and 30 scoring checks |
 | [Agent prompts](evaluation/roles.md) | Role-specific instructions and the plain prompt |
 | [Records](evaluation/records.md) | Run log, failure analysis and [offline checks](evaluation/check.py) |

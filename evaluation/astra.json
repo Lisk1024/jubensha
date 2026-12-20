@@ -1,0 +1,16 @@
+{
+  "revision": "R1-Astra",
+  "backend": "codex-cloud",
+  "transport": "R1-T",
+  "spawn": {
+    "model": "gpt-6.3-astra",
+    "reasoning_effort": "low",
+    "fork_turns": "none"
+  },
+  "service_tier": "default",
+  "allow_fallback": false,
+  "game_word_target": [2500, 3500],
+  "samples_per_case_and_condition": 1,
+  "contract": "1.1",
+  "rubric": "R1"
+}
