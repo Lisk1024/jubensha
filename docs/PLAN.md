@@ -1,6 +1,6 @@
 # Project plan
 
-[Round 2](../evaluation/runs/paired-02/report.md) is complete. The [generalisation handoff](GENERALISATION.md) preserves both candidates and the original baseline.
+S1 remains selected. The [generalisation brief](GENERALISATION.md) describes possible future work. Keep the two development campaigns separate.
 
 This table tracks status. Hand off one task at a time after checking its acceptance criteria. Different contributors can take consecutive roles.
 
@@ -15,9 +15,15 @@ This table tracks status. Hand off one task at a time after checking its accepta
 | P3b | Complete | Codex · 2026-12-20 | Verify [F0](../evaluation/protocol.md) and record the authorised scope. Run S0 on T1–T3 in fresh sessions and obtain three evidence-based ratings. See also the [separate P3b sample](../evaluation/runs/dev02/report.md). |
 | P3c | Complete | Codex · 2026-12-20 | Build modular S1 from development evidence and rerun a material failure for Q6. Compare the plain prompt, S0 and S1 on V1–V2, including V2 blind trials. Selected [S1](../evaluation/runs/iteration-01/S1/jubensha/SKILL.md) at `0cc3e8a` under the frozen rule. |
 | Experiment settings | Complete | Codex · 2026-12-20 | [R1-Astra](../evaluation/astra.md) pins Cloud dispatch to gpt-6.3-astra at low effort. Cloud connectivity and offline checks passed. R1 and archived results are unchanged. |
-| Round 2 | Complete | Codex · 2026-12-21 | Six paired development games and six ratings archived. No change to selection. |
+| Integration | Complete | Codex · 2026-12-21 | Verified both campaigns, historical selection and frozen files. Updated the handoff. |
+| P3d runbook | Complete | Codex · 2026-12-21 | Aligned the handoff and verified both candidate packages and assemblies offline. |
+| S2 development | Complete | Codex · 2026-12-21 | [Iteration 02](../evaluation/runs/iteration-02/report.md) archived seven files, an assembly, a diff and manual checks. |
+| Windows development | Complete | Codex · 2026-12-21 | [Six games, six ratings and diagnosis](../evaluation/runs/paired-02/report.md) archived. |
+| Cloud development | Complete | Codex · 2026-12-21 | [Six games and six valid grades](../evaluation/runs/iteration-02-paired/scores.md) from 13 dispatches including the [replacement review](../evaluation/runs/iteration-02-paired/n28/review.md). |
+| Cloud diagnosis | Open | Coordinator | Apply [P3d §6](RUNBOOK.md#6-p3d-candidate-review) to the archived Cloud games. Compare failure patterns with Windows and report each campaign separately. |
 | Generalisation | Proposed | Unassigned | On approval, define coverage and freeze a new comparison under the [handoff](GENERALISATION.md). Keep development and fresh validation separate. |
-| P4 | Open | Generation | Pending separate approval. Stage the seven selected S1 files and preserve the archived S0. Save the candidate version's input.md and unedited output.md in submission/final/. Store provenance and the §§6 and 12 hosting, deduction and scoring review separately. |
+| P3d selection | Open | Independent roles | Compare unchanged arms on two fresh validation inputs, blind solve both V4 games and record selection. S1 remains selected pending this decision. |
+| P4 | Open | Generation | Pending separate approval. Stage the selected package and preserve S0. If P3d is deferred, default to S1. Save the candidate version's input.md and unedited output.md in submission/final/. Store provenance and the §§6 and 12 hosting, deduction and scoring review separately. |
 | P5 | Open | Report | Write submission/report.md. Answer Q1–Q7 with evidence. Make Q7 sufficient for a new operator and state the runtime independence requirement from §2. |
 | P6 | Open | Independent review | Lock F1 and verify Q7 independently before commissioning H1 (formerly T4). Run the frozen Skill, obtain dual ratings and blind comparison, check originality against P4 and record findings in the campaign report. Verify final submission contents. |
 

@@ -1,12 +1,17 @@
 # Current handoff
 
-## 2026-12-21 • Round 2 archived
+## 2026-12-21 · Two development campaigns
 
-Read the [generalisation brief](GENERALISATION.md) before planning another revision. The user approved publication of the paired evaluation and this handoff. A future generalisation phase is under consideration. No new experiments, candidate change, P4–P6 or H1 design have been requested.
+S1 remains selected. Both campaigns used T1–T3, the same seven-file candidates and the Astra profile. Each yielded S1 87/90 and S2 88/90. Keep results separate. The two runs cover three distinct inputs and provide development evidence only.
 
-[Six games and six ratings](../evaluation/runs/paired-02/report.md) on T1–T3 gave S1 87/90 and S2 88/90. S2 lost two points on the six-player case. B4 tied across all pairs. The Windows transport is recorded separately in the [campaign](../evaluation/runs/paired-02/campaign.md). The last role f8d graded h4v. Reproduce with `python -B evaluation/runs/paired-02/verify.py` from the repository root using LF files. Expect twelve distinct role IDs and deltas +1, +2, −2.
+| Campaign | Evidence | Reproduction from the repository root |
+|---|---|---|
+| [Windows](../evaluation/runs/paired-02/report.md) | R1-Astra-W, dash labels for both packages. Diagnosis complete. | `python3 -B evaluation/runs/paired-02/verify.py` checks 12 roles. |
+| [Cloud](../evaluation/runs/iteration-02-paired/scores.md) | R1-T, Markdown headings for S2. The [replacement](../evaluation/runs/iteration-02-paired/n28/review.md) supersedes one invalid grade. | `python3 -B evaluation/runs/iteration-02-paired/verify_development.py` checks 13 dispatches. |
 
-First action for a new coordinator: check the current request, Git state, frozen files and both verification scripts. If generalisation is requested, start by defining what varies and how success will be measured. If only status is requested, stop after preflight.
+Run [preflight and package checks](RUNBOOK.md#6-p3d-candidate-review) and both verifiers with LF files. For a status request, stop after verification. For approved work, proceed through the agreed scope without per-task confirmations. The [Cloud registration](../evaluation/runs/iteration-02-paired/campaign.md) records historical scheduling only.
+
+The next open analysis is Cloud diagnosis using the existing games and grades. Compare failure patterns with Windows, including staff travel, information available under silence, intent, opening knowledge and output length. Read the [generalisation brief](GENERALISATION.md) before planning further experiments. V1 and V2 informed S2. Selection requires fresh V3/V4 evidence and V4 blind review under [P3d](RUNBOOK.md#6-p3d-candidate-review). No new experimental calls are authorised by this merge.
 
 ## Earlier selection and submission path
 

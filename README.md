@@ -1,14 +1,17 @@
 # Jubensha
 
-**[Round 2 development results](evaluation/runs/paired-02/report.md)** • S1 scored 87/90 and S2 scored 88/90 on T1–T3. S1 remains selected. Keep both packages for [generalisation work](docs/GENERALISATION.md).
-
 An English-language NLP project for generating a playable mystery for four to six players and a separate DM. Everyone investigates the same past. Their decisions change the ending.
 
 **Theme Set 11** — The Classroom at the End of the Corridor / Candle / Double
 
 Multi-agent orchestration is used exclusively for development and evaluation. The submitted Skill must run independently without any platform-specific agent functionality.
 
-**[Iteration 01](evaluation/runs/iteration-01/report.md) selected S1 for the next phase.** Across two validation requests S1 and the plain prompt both averaged 29.5/30. S0 averaged 28. The submission path still contains the frozen S0 for reproducibility.
+**[Iteration 02](evaluation/runs/iteration-02/report.md)** compared S1 and S2 on the same three development inputs in two campaigns. Each recorded 87/90 for S1 and 88/90 for S2. S1 remains selected pending fresh validation.
+
+- [Windows report](evaluation/runs/paired-02/report.md) includes failure analysis and informs the [generalisation brief](docs/GENERALISATION.md).
+- [Cloud scores](evaluation/runs/iteration-02-paired/scores.md) include a replacement grade. Cloud diagnosis remains open. Report the two campaigns separately because transport and S2 file labels differed.
+
+[Iteration 01](evaluation/runs/iteration-01/report.md) selected S1. Across two validation requests S1 and the plain prompt both averaged 29.5/30. S0 averaged 28. The submission path still contains the frozen S0 for reproducibility.
 
 ## Generate a game
 
@@ -33,6 +36,7 @@ Read [AGENTS.md](AGENTS.md), the [current handoff](docs/HANDOFF.md) and the [run
 | [Requirements](docs/REQUIREMENTS.md) | Course deliverables, grading and report checklist |
 | [Runbook](docs/RUNBOOK.md) | Preflight, role dispatch, interrupted attempts and publication |
 | [Supplemental S0 tests](evaluation/runs/dev02/report.md) | Separate P3b sample on T1–T3, excluded from candidate selection |
+| [Iteration 02 design review](evaluation/runs/iteration-02/report.md) | S2 [changes](evaluation/runs/iteration-02/changes.diff), [assembled instructions](evaluation/runs/iteration-02/assembled.md) and [file hashes](evaluation/runs/iteration-02/S2.sha256) |
 | [Iteration 01 report](evaluation/runs/iteration-01/report.md) | Development, repair, validation, blind solving and selection |
 | [Campaign](evaluation/runs/iteration-01/campaign.md) | Frozen variants, [register](evaluation/runs/iteration-01/runs.csv) and [offline verification](evaluation/runs/iteration-01/verify.py) |
 | [Plan](docs/PLAN.md) | Status, ownership, acceptance and submission checks |
