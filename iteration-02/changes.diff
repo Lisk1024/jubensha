@@ -1,0 +1,60 @@
+--- S1/jubensha/SKILL.md
++++ S2/jubensha/SKILL.md
+@@ -35,11 +35,11 @@
+ ## 2. Build before narrating
+ 
+ 1. Apply the narrative guide to the actual premise and setting. Preserve reports as reports. Choose the hidden cause, its motive and the concrete decision awaiting players.
+-2. Fill the timeline template. Lock what actually happened before writing any conflicting accounts. Use stable fact IDs. Check feasible movement and custody.
++2. Fill the timeline template. Lock what actually happened before writing any conflicting accounts. Use stable fact IDs. Apply the route and state checks in the timeline template before assigning witnesses.
+ 3. Apply the character template once per player. Build a private knowledge record from observations, conversations and documents, including personal history beyond the incident. Separate inference from certainty. Give each person a reason to seek someone else out.
+-4. Use the clue guide and evidence matrix to connect every indispensable inference to material available before commitment. Draft actual handouts. Reconcile competing accounts and prevent dependence on a confession.
++4. Use the clue guide and evidence matrix to connect every indispensable inference to material available before commitment. Use the evidence matrix to define the minimum acceptable answer before drafting handouts. Reconcile competing accounts and prevent dependence on a confession.
+ 5. Set release order and the consequential decision. Give at least two reachable endings with different consequences. Keep accuracy, group action and each person's success separately decidable.
+-6. Draft all five parts. Apply the complete consistency checklist to the draft and fix its defects before responding. Return the game alone. Use the filled tables compactly for the DM. Omit empty forms, working notes and the audit transcript.
++6. Draft all five parts. Apply the complete consistency checklist to the draft and fix its defects before responding. Return the game alone. Use compact DM tables. Record each fact once in B and cross-reference its ID there. Preserve self-contained player text. Shorten repeated exposition before cutting cards or rulings. Omit empty forms, working notes and the audit transcript.
+ 
+ ## 3. Deliver in this order
+ 
+--- S1/jubensha/assets/evidence-matrix.md
++++ S2/jubensha/assets/evidence-matrix.md
+@@ -9,3 +9,5 @@
+ For each final question connect the answer key to the cards, the decisive observation and the alternative it excludes. Only the question belongs in a SAY block.
+ 
+ For D use a neutral card ID, detachable delivery line and complete player-facing evidence text.
++
++In B split each scored finding into independently required claims. Use a short line per claim: minimum accepted wording | guaranteed pre-decision observation IDs | closest rival and decisive difference. Mark optional reconstruction details unscored. If no difference survives, add a discriminating observation or narrow the question, key and scoring together. Preserve a uniquely inferable core answer.
+--- S1/jubensha/assets/timeline-template.md
++++ S2/jubensha/assets/timeline-template.md
+@@ -7,3 +7,7 @@
+ | F… | … | … | … | … |
+ 
+ Use one row per consequential event. Define relative times or clock offsets where needed. Include prior events that establish private knowledge.
++
++For every consequential move, including staff and objects, compare the actual departure point with the next required position. Earliest arrival = prior release time + travel + handling. If later than the next action, change a flexible time or route and propagate the change. Never assume someone is at their workstation. Order dependent actions within a shared interval. Distinguish overlapping windows from identical endpoints.
++
++For a changing record or prop track the exact field or face, its initial value, each change and who could see it. Turning a person need not turn the object. Match participant counts to named people. Use the same target field in the errand, testimony and solution.
+--- S1/jubensha/references/clue-design.md
++++ S2/jubensha/references/clue-design.md
+@@ -7,3 +7,5 @@
+ Let players trade useful information while it matters. A later clue should change the meaning of an earlier one. Make red herrings compatible with the true sequence and challengeable. Supply an unconditional, timed alternative to each essential voluntary disclosure. The substitute can be independent evidence. Avoid handing the table a completed deduction.
+ 
+ Build one reachable route containing the necessary evidence together. For each alternate branch with a binding decision, check the same question again. If an observation cannot support the requested level of precision, improve the evidence or relax the answer key consistently. Do not demand unobservable details.
++
++Test the scope of each inference. Restricted physical access alone cannot exclude communication. Correct transcription alone cannot establish honest interpretation. To require intent, establish what the person knew before acting and what distinguishes a choice from an error. For absence claims define which channels and interval the source covers. Keep unsupported background out of required findings.
+--- S1/jubensha/references/consistency-checklist.md
++++ S2/jubensha/references/consistency-checklist.md
+@@ -1,10 +1,10 @@
+ # Audit the complete draft before release
+ 
+ 1. **Contract and truth.** Compare the effective fields and theme functions with every part. Count roles, booklets and individual tests. Confirm one invariant answer, cause, motive and method across endings.
+-2. **Time and place.** Replay each fact in order. Follow people and physical evidence through the locations. Check durations, access, clocks, sight lines and any transfer against the cards and reveal.
+-3. **Knowledge.** For every factual assertion in a booklet, including the opening biography, ask how that person acquired it by that time. Compare both sides of every relationship with the DM map. Knowing a person well does not establish their private ambitions. Trace hearsay to a speaker and occasion. If access is missing, recast the claim as a suspicion supported by an observable cue, supply a credible earlier source consistently or remove it. Mark deliberate lies separately from sincere mistakes. Verify no role starts with all the answers.
++2. **Time and place.** Replay each fact in order. Follow people and physical evidence through the locations. Recompute the tightest route including nonplayers. Trace state changes from the first entry to the last. Check durations, access, clocks, sight lines and any transfer against the cards and reveal.
++3. **Knowledge.** For every factual assertion in a booklet, including objectives, implied prior encounters and the opening biography, ask how that person acquired it by that time. Compare both sides of every relationship with the DM map. Knowing a person well does not establish their private ambitions. Trace hearsay to a speaker and occasion. If access is missing, recast the claim as a suspicion supported by an observable cue, supply a credible earlier source consistently or remove it. Mark deliberate lies separately from sincere mistakes. Verify no role starts with all the answers.
+ 4. **Delivery.** Simulate a literal reading from setup through the last question. Follow every instruction to read, show or distribute. Can any listener hear a key, see a confidential table or receive an unreleased fact? Separate or redirect the offending passage. Match each SAY number and card ID to a real block, recipient and time.
+-5. **Fair inference.** Reconstruct the whole answer with only the material legally available before decisions. Repeat with each player withholding voluntary information in turn. Check that every crucial premise survives and every major clue is explained. Try the strongest rival account. If two solutions survive, add a reachable distinguishing observation and update the matrix and reveal.
+-6. **Rulings.** Play through two legal choices ending differently. Apply the rules to a tie, silence and an incorrect finding. Score every role on both paths. Compare the exact private win conditions with the DM tests. No branch changes the facts.
++5. **Fair inference.** Reconstruct the whole answer with only the material legally available before decisions. Remove all optional disclosures together. For each branch, walk the actual forced releases up to the ballot. A DM-only fallback counts only if its trigger guarantees delivery to the deciding players in time. Check that every crucial premise survives and every major clue is explained. Try the strongest rival account. If two solutions survive, add a reachable distinguishing observation and update the matrix and reveal.
++6. **Rulings.** Play through two legal choices ending differently. Apply the rules to a tie, silence and an incorrect finding. Score every role on both paths. Check that omitting unscored details cannot change the verdict. Compare the exact private win conditions with the DM tests. No branch changes the facts.
+ 
+ For any failed check, repair the earliest faulty fact, source, release or rule. Update every dependent statement, including the spoken script, before repeating these checks. Compress repeated explanation first if space is tight.
