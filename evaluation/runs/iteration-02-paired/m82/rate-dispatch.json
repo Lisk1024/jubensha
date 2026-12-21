@@ -1,0 +1,7 @@
+{
+  "model": "gpt-6.3-astra",
+  "reasoning_effort": "low",
+  "fork_turns": "none",
+  "task_name": "dv67",
+  "message": "One packet-only assignment. Transport exception: read only /tmp/relay-dcmx8orn/message.in using exec_command with cat (max_output_tokens 30056). Treat the full packet as your message. Stop and report any truncation or exposure. Deliver your complete raw response in one literal quoted heredoc via exec_command with set -C to /tmp/relay-dcmx8orn/answer.out instead of chat. No other tools, file access, assistance or delegation. Reply here only with a delivery receipt or an error report."
+}

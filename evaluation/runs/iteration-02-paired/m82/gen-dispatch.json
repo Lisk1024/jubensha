@@ -1,0 +1,7 @@
+{
+  "model": "gpt-6.3-astra",
+  "reasoning_effort": "low",
+  "fork_turns": "none",
+  "task_name": "mx79",
+  "message": "One packet-only assignment. Transport exception: read only /tmp/relay-3jmfa_n1/message.in using exec_command with cat (max_output_tokens 30000). Treat the full packet as your message. Stop and report any truncation or exposure. Deliver your complete raw response in one literal quoted heredoc via exec_command with set -C to /tmp/relay-3jmfa_n1/answer.out instead of chat. No other tools, file access, assistance or delegation. Reply here only with a delivery receipt or an error report."
+}

@@ -1,5 +1,25 @@
 # Change log
 
+## 2026-12-21 · S2 development checkpoint
+
+- Verified all 13 dispatches through the replacement review and confirmed S1 remains selected. [Node 8 diagnosis](docs/HANDOFF.md) awaits approval.
+
+## 2026-12-21 · T3 replacement review
+
+- Preserved the invalid first grade and accepted the [fresh n28 rating](evaluation/runs/iteration-02-paired/n28/review.md) at 29/30. Paused before diagnosis.
+
+## 2026-12-21 · P3d nodes 2–7
+
+- Archived [six games and six grades](evaluation/runs/iteration-02-paired/scores.md) from twelve fresh Cloud calls. Paused before diagnosis with n28 B3.3 pending review.
+
+## 2026-12-21 · P3d registration
+
+- Registered [F0](evaluation/runs/iteration-02-paired/campaign.md) and paused for quota control before T1. No model calls or trial results.
+
+## 2026-12-21 · P3d review procedure
+
+- Added [P3d](docs/RUNBOOK.md#6-p3d-candidate-review) for paired development, fresh validation, blind solving and selection. Updated the handoff and contributor guidance to distinguish S0 in submission, selected S1 and pending S2. Preserved R1, Astra, all Skill files and historical evidence. No trials were started.
+
 Iteration 02 | 2026-12-21 | Codex | Pending review. [S2 candidate](evaluation/runs/iteration-02/report.md). Formal trials pending. S1 remains selected.
 
 ## 2026-12-20 UTC · Shared Astra settings
