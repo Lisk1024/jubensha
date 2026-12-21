@@ -1,10 +1,14 @@
 # Current handoff
 
-Iteration 02 | 2026-12-21 | Codex | Pending review. [S2 candidate](../evaluation/runs/iteration-02/report.md). Formal trials pending. S1 remains selected.
+## 2026-12-21 • Round 2 archived
 
-**Iteration 01 complete through P3c.** Read the [report](../evaluation/runs/iteration-01/report.md), [campaign](../evaluation/runs/iteration-01/campaign.md) and [plan](PLAN.md). The original iteration and supplemental sample are published. The current request covers experiment settings only. P4–P6, F1 and held-out design remain pending.
+Read the [generalisation brief](GENERALISATION.md) before planning another revision. The user approved publication of the paired evaluation and this handoff. A future generalisation phase is under consideration. No new experiments, candidate change, P4–P6 or H1 design have been requested.
 
-- **New runs** — [R1-Astra](../evaluation/astra.md) pins Cloud children to `gpt-6.3-astra`, low effort and the default tier. On 2026-12-20 the model list offered this combination and a fresh child returned `ASTRA_READY`. The separate CLI connectivity probe failed with a proxy HTTP 403 and timed out. Neither probe supplied game data. No game was regenerated or regraded. The Cloud request confirms availability only at the time of the check.
+[Six games and six ratings](../evaluation/runs/paired-02/report.md) on T1–T3 gave S1 87/90 and S2 88/90. S2 lost two points on the six-player case. B4 tied across all pairs. The Windows transport is recorded separately in the [campaign](../evaluation/runs/paired-02/campaign.md). The last role f8d graded h4v. Reproduce with `python -B evaluation/runs/paired-02/verify.py` from the repository root using LF files. Expect twelve distinct role IDs and deltas +1, +2, −2.
+
+First action for a new coordinator: check the current request, Git state, frozen files and both verification scripts. If generalisation is requested, start by defining what varies and how success will be measured. If only status is requested, stop after preflight.
+
+## Earlier selection and submission path
 
 - **Candidate** — [S1](../evaluation/runs/iteration-01/S1/jubensha/SKILL.md) at `0cc3e8a`. The two validation means were 29.5 for S1 and 28 for S0. P also scored 29.5. All ten games, ten grades and three pairs of blind findings and comparisons are archived. The last comparison is [m91](../evaluation/runs/iteration-01/m91/comparison.md).
 - **Verification** — run the [runbook](RUNBOOK.md) preflight and `python3 -B evaluation/runs/iteration-01/verify.py`. Expect ten games, 26 roles and S1 selected. Frozen approval notices are historical. No external relay files are needed.

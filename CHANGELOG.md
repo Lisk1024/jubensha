@@ -1,6 +1,9 @@
 # Change log
 
-Iteration 02 | 2026-12-21 | Codex | Pending review. [S2 candidate](evaluation/runs/iteration-02/report.md). Formal trials pending. S1 remains selected.
+## 2026-12-21 · Paired development review and generalisation handoff
+
+- Published the [S1/S2 comparison](evaluation/runs/paired-02/report.md), six original games, six ratings, exact instruction bundles and offline checks. The [S2 design record](evaluation/runs/iteration-02/report.md) predates these runs.
+- Preserved S1 selection and the historical S0 and S2 snapshots. Added [guidance for the next coordinator](docs/GENERALISATION.md). New experiments and submission work remain pending.
 
 ## 2026-12-20 UTC · Shared Astra settings
 

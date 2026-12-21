@@ -1,0 +1,11 @@
+{
+  "prepared": "2026-12-21T14:56:32.029470+00:00",
+  "packet_sha256": "fffe6024ed31df0ee90a91e48e08468866a17b5f854049a2db0098c8636b51f7",
+  "request": {
+    "model": "gpt-6.3-astra",
+    "reasoning_effort": "low",
+    "fork_turns": "none",
+    "task_name": "j6r",
+    "message": "One packet-only assignment. Transport exception: read only work/relay2/j6r.in using exec_command with Get-Content -Raw -Encoding utf8 (max_output_tokens 30000). Treat the full packet as your message. Stop and report any truncation or exposure. Deliver your complete raw response in one apply_patch Add File work/relay2/j6r.out instead of chat. No other tools, file access, assistance or delegation. Reply here only with a delivery receipt or an error report."
+  }
+}

@@ -9,6 +9,10 @@ Write repository material in English. Use the user's language for conversation. 
 3. For a short request to continue, identify the next unfinished task, its dependencies and current approval scope. Advance the next authorised step. A general continuation, documentation request or Git push alone does not authorise the paused experiments. A clear request to run a named phase counts as approval for that phase. Do not ask again for approved scope.
 4. For a status check or onboarding rehearsal, stay read-only. Report the revision, next task, checks, approval status, first action and stop condition. Do not claim a task, generate, grade, create held-out material or change Git state.
 
+## Before generalisation
+
+Coordinators should read the [generalisation handoff](docs/GENERALISATION.md) before changing a Skill or planning fresh comparisons. Preserve S0, S1, S2 and their evidence. S1 remains selected. Keep experimental roles packet-only.
+
 ## Work and handoff
 
 - For implementation, claim one eligible task in the plan with owner, date and In progress status. Coordinate before touching another owner's work. Use fresh, separate agents for approved experimental roles as described in the runbook. Only the coordinator updates shared records.

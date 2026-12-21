@@ -1,0 +1,11 @@
+{
+  "prepared": "2026-12-21T14:47:58.983840+00:00",
+  "packet_sha256": "9755d21ea22a4541b9fc2db4c7bb82cfa14ffff5b86e09cf67422fd5a46d8c4e",
+  "request": {
+    "model": "gpt-6.3-astra",
+    "reasoning_effort": "low",
+    "fork_turns": "none",
+    "task_name": "w2a",
+    "message": "One packet-only assignment. Transport exception: read only work/relay2/w2a.in using exec_command with Get-Content -Raw -Encoding utf8 (max_output_tokens 30000). Treat the full packet as your message. Stop and report any truncation or exposure. Deliver your complete raw response in one apply_patch Add File work/relay2/w2a.out instead of chat. No other tools, file access, assistance or delegation. Reply here only with a delivery receipt or an error report."
+  }
+}

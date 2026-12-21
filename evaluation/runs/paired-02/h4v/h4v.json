@@ -1,0 +1,11 @@
+{
+  "prepared": "2026-12-21T14:47:58.783148+00:00",
+  "packet_sha256": "442d1ad9793da814633367c18d8001a684490871f9cc81cd2fc2c1ff9588c59c",
+  "request": {
+    "model": "gpt-6.3-astra",
+    "reasoning_effort": "low",
+    "fork_turns": "none",
+    "task_name": "h4v",
+    "message": "One packet-only assignment. Transport exception: read only work/relay2/h4v.in using exec_command with Get-Content -Raw -Encoding utf8 (max_output_tokens 30000). Treat the full packet as your message. Stop and report any truncation or exposure. Deliver your complete raw response in one apply_patch Add File work/relay2/h4v.out instead of chat. No other tools, file access, assistance or delegation. Reply here only with a delivery receipt or an error report."
+  }
+}

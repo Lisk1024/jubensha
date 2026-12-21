@@ -1,0 +1,11 @@
+{
+  "prepared": "2026-12-21T14:47:59.183845+00:00",
+  "packet_sha256": "3e672ccd3ccbd70f761bf46b7f1f7776082e060d00e135a9e0f7434b78cc8a79",
+  "request": {
+    "model": "gpt-6.3-astra",
+    "reasoning_effort": "low",
+    "fork_turns": "none",
+    "task_name": "c8j",
+    "message": "One packet-only assignment. Transport exception: read only work/relay2/c8j.in using exec_command with Get-Content -Raw -Encoding utf8 (max_output_tokens 30000). Treat the full packet as your message. Stop and report any truncation or exposure. Deliver your complete raw response in one apply_patch Add File work/relay2/c8j.out instead of chat. No other tools, file access, assistance or delegation. Reply here only with a delivery receipt or an error report."
+  }
+}

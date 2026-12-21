@@ -1,0 +1,11 @@
+{
+  "prepared": "2026-12-21T14:47:58.684300+00:00",
+  "packet_sha256": "e9410b74e7a0b1ca09d7b6e9ff174eb8fed88a3250c342ca258498dc03053d55",
+  "request": {
+    "model": "gpt-6.3-astra",
+    "reasoning_effort": "low",
+    "fork_turns": "none",
+    "task_name": "p7k",
+    "message": "One packet-only assignment. Transport exception: read only work/relay2/p7k.in using exec_command with Get-Content -Raw -Encoding utf8 (max_output_tokens 30000). Treat the full packet as your message. Stop and report any truncation or exposure. Deliver your complete raw response in one apply_patch Add File work/relay2/p7k.out instead of chat. No other tools, file access, assistance or delegation. Reply here only with a delivery receipt or an error report."
+  }
+}

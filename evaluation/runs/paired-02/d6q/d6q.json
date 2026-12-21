@@ -1,0 +1,11 @@
+{
+  "prepared": "2026-12-21T14:47:59.089792+00:00",
+  "packet_sha256": "f873514351cef5ea18f3e89c702d5bdd3a08eb372e1da1448c15f442c35474ff",
+  "request": {
+    "model": "gpt-6.3-astra",
+    "reasoning_effort": "low",
+    "fork_turns": "none",
+    "task_name": "d6q",
+    "message": "One packet-only assignment. Transport exception: read only work/relay2/d6q.in using exec_command with Get-Content -Raw -Encoding utf8 (max_output_tokens 30000). Treat the full packet as your message. Stop and report any truncation or exposure. Deliver your complete raw response in one apply_patch Add File work/relay2/d6q.out instead of chat. No other tools, file access, assistance or delegation. Reply here only with a delivery receipt or an error report."
+  }
+}

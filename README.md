@@ -1,6 +1,6 @@
 # Jubensha
 
-Iteration 02 | 2026-12-21 | Codex | Pending review. [S2 candidate](evaluation/runs/iteration-02/report.md). Formal trials pending. S1 remains selected.
+**[Round 2 development results](evaluation/runs/paired-02/report.md)** • S1 scored 87/90 and S2 scored 88/90 on T1–T3. S1 remains selected. Keep both packages for [generalisation work](docs/GENERALISATION.md).
 
 An English-language NLP project for generating a playable mystery for four to six players and a separate DM. Everyone investigates the same past. Their decisions change the ending.
 
