@@ -1,5 +1,7 @@
 # Current handoff
 
+Iteration 02 | 2026-12-21 | Codex | Pending review. [S2 candidate](../evaluation/runs/iteration-02/report.md). Formal trials pending. S1 remains selected.
+
 **Iteration 01 complete through P3c.** Read the [report](../evaluation/runs/iteration-01/report.md), [campaign](../evaluation/runs/iteration-01/campaign.md) and [plan](PLAN.md). The original iteration and supplemental sample are published. The current request covers experiment settings only. P4–P6, F1 and held-out design remain pending.
 
 - **New runs** — [R1-Astra](../evaluation/astra.md) pins Cloud children to `gpt-6.3-astra`, low effort and the default tier. On 2026-12-20 the model list offered this combination and a fresh child returned `ASTRA_READY`. The separate CLI connectivity probe failed with a proxy HTTP 403 and timed out. Neither probe supplied game data. No game was regenerated or regraded. The Cloud request confirms availability only at the time of the check.

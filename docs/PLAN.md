@@ -1,5 +1,7 @@
 # Project plan
 
+Iteration 02 | 2026-12-21 | Codex | Pending review. [S2 candidate](../evaluation/runs/iteration-02/report.md). Formal trials pending. S1 remains selected.
+
 This table tracks status. Hand off one task at a time after checking its acceptance criteria. Different contributors can take consecutive roles.
 
 | ID | Status | Owner or role | Deliverable and acceptance |

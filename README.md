@@ -1,5 +1,7 @@
 # Jubensha
 
+Iteration 02 | 2026-12-21 | Codex | Pending review. [S2 candidate](evaluation/runs/iteration-02/report.md). Formal trials pending. S1 remains selected.
+
 An English-language NLP project for generating a playable mystery for four to six players and a separate DM. Everyone investigates the same past. Their decisions change the ending.
 
 **Theme Set 11** — The Classroom at the End of the Corridor / Candle / Double

@@ -1,5 +1,7 @@
 # Change log
 
+Iteration 02 | 2026-12-21 | Codex | Pending review. [S2 candidate](evaluation/runs/iteration-02/report.md). Formal trials pending. S1 remains selected.
+
 ## 2026-12-20 UTC · Shared Astra settings
 
 - Adopted [R1-Astra](evaluation/astra.md) for future Cloud roles. Added a pinned profile, offline packet preparation and explicit model and effort checks. The Cloud probe succeeded. CLI connectivity failed. Preserved the original R1 manifest, both Skill versions and every prior score. No new experimental trials.
