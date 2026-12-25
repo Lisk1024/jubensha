@@ -1,6 +1,6 @@
 # Current handoff
 
-## 2026-12-21 · Two development campaigns
+## 2026-12-25 · Both development diagnoses complete
 
 S1 remains selected. Both campaigns used T1–T3, the same seven-file candidates and the Astra profile. Each yielded S1 87/90 and S2 88/90. Keep results separate. The two runs cover three distinct inputs and provide development evidence only.
 
@@ -11,7 +11,7 @@ S1 remains selected. Both campaigns used T1–T3, the same seven-file candidates
 
 Run [preflight and package checks](RUNBOOK.md#6-p3d-candidate-review) and both verifiers with LF files. For a status request, stop after verification. For approved work, proceed through the agreed scope without per-task confirmations. The [Cloud registration](../evaluation/runs/iteration-02-paired/campaign.md) records historical scheduling only.
 
-The next open analysis is Cloud diagnosis using the existing games and grades. Compare failure patterns with Windows, including staff travel, information available under silence, intent, opening knowledge and output length. Read the [generalisation brief](GENERALISATION.md) before planning further experiments. V1 and V2 informed S2. Selection requires fresh V3/V4 evidence and V4 blind review under [P3d](RUNBOOK.md#6-p3d-candidate-review). No new experimental calls are authorised by this merge.
+The [Cloud diagnosis](../evaluation/runs/iteration-02-paired/report.md) uses the archived games through n28 and its replacement grade. Both T1 actors start with the required answers. All six games exceeded the soft length target. No packages or grades changed. Stop here pending approval. For P3d selection, first check the Astra profile and availability, then register the fresh comparison before dispatch. Read the [generalisation brief](GENERALISATION.md) before planning further experiments. V1 and V2 informed S2. Selection requires fresh V3/V4 evidence and V4 blind review under [P3d](RUNBOOK.md#6-p3d-candidate-review). No new experimental calls are authorised by this merge.
 
 ## Earlier selection and submission path
 

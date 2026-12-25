@@ -1,5 +1,9 @@
 # Change log
 
+## 2026-12-25 · Cloud development diagnosis
+
+- Added the [Cloud report](evaluation/runs/iteration-02-paired/report.md) with paired changes, evidence available without player disclosures and a separate Windows comparison. Updated the plan and handoff. S1 remains selected. No new experiments or submission changes.
+
 ## 2026-12-21 · Integrated Windows and Cloud development records
 
 - Preserved both campaigns and the frozen P3d procedure. The [handoff](docs/HANDOFF.md) tracks Cloud diagnosis separately from completed Windows analysis. Historical quota stops apply only to the original run. S1 remains selected.

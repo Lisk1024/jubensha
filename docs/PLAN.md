@@ -20,7 +20,7 @@ This table tracks status. Hand off one task at a time after checking its accepta
 | S2 development | Complete | Codex · 2026-12-21 | [Iteration 02](../evaluation/runs/iteration-02/report.md) archived seven files, an assembly, a diff and manual checks. |
 | Windows development | Complete | Codex · 2026-12-21 | [Six games, six ratings and diagnosis](../evaluation/runs/paired-02/report.md) archived. |
 | Cloud development | Complete | Codex · 2026-12-21 | [Six games and six valid grades](../evaluation/runs/iteration-02-paired/scores.md) from 13 dispatches including the [replacement review](../evaluation/runs/iteration-02-paired/n28/review.md). |
-| Cloud diagnosis | Open | Coordinator | Apply [P3d §6](RUNBOOK.md#6-p3d-candidate-review) to the archived Cloud games. Compare failure patterns with Windows and report each campaign separately. |
+| Cloud diagnosis | Complete | Codex · 2026-12-25 | [Six reconstructions, Q6 failure log and separate Windows comparison](../evaluation/runs/iteration-02-paired/report.md) under [P3d §6](RUNBOOK.md#6-p3d-candidate-review). |
 | Generalisation | Proposed | Unassigned | On approval, define coverage and freeze a new comparison under the [handoff](GENERALISATION.md). Keep development and fresh validation separate. |
 | P3d selection | Open | Independent roles | Compare unchanged arms on two fresh validation inputs, blind solve both V4 games and record selection. S1 remains selected pending this decision. |
 | P4 | Open | Generation | Pending separate approval. Stage the selected package and preserve S0. If P3d is deferred, default to S1. Save the candidate version's input.md and unedited output.md in submission/final/. Store provenance and the §§6 and 12 hosting, deduction and scoring review separately. |

@@ -9,7 +9,7 @@ Multi-agent orchestration is used exclusively for development and evaluation. Th
 **[Iteration 02](evaluation/runs/iteration-02/report.md)** compared S1 and S2 on the same three development inputs in two campaigns. Each recorded 87/90 for S1 and 88/90 for S2. S1 remains selected pending fresh validation.
 
 - [Windows report](evaluation/runs/paired-02/report.md) includes failure analysis and informs the [generalisation brief](docs/GENERALISATION.md).
-- [Cloud scores](evaluation/runs/iteration-02-paired/scores.md) include a replacement grade. Cloud diagnosis remains open. Report the two campaigns separately because transport and S2 file labels differed.
+- [Cloud scores](evaluation/runs/iteration-02-paired/scores.md) include a replacement grade. The [Cloud diagnosis](evaluation/runs/iteration-02-paired/report.md) traces five deductions across the six games. Report the two campaigns separately because transport and S2 file labels differed.
 
 [Iteration 01](evaluation/runs/iteration-01/report.md) selected S1. Across two validation requests S1 and the plain prompt both averaged 29.5/30. S0 averaged 28. The submission path still contains the frozen S0 for reproducibility.
 
