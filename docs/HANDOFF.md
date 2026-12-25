@@ -1,6 +1,12 @@
 # Current handoff
 
-## 2026-12-25 · Both development diagnoses complete
+## 2026-12-25 · P3d selection complete
+
+**Retain S1 at 0cc3e8a.** [Fresh results](../evaluation/runs/validation-02/report.md) cover V3 and V4 only. Zero critical games in either arm. S1 earned 60/60 and S2 59/60. Both V4 blind comparisons are complete. See [registration and exceptions](../evaluation/runs/validation-02/campaign.md) for a pre-read failure and partial grade. Both resolved. Run `python3 -B evaluation/runs/validation-02/verify.py` for 15 delivered responses. The selection supersedes earlier pending notices.
+
+Stop before P4. No P4 or H1 permission. Once P4 is approved, follow the submission path below. Watch length, repeated performance motifs and opening knowledge. Treat V3 and V4 as seen. Keep S0 recoverable and both packages unchanged.
+
+## Development evidence
 
 S1 remains selected. Both campaigns used T1–T3, the same seven-file candidates and the Astra profile. Each yielded S1 87/90 and S2 88/90. Keep results separate. The two runs cover three distinct inputs and provide development evidence only.
 
@@ -11,7 +17,7 @@ S1 remains selected. Both campaigns used T1–T3, the same seven-file candidates
 
 Run [preflight and package checks](RUNBOOK.md#6-p3d-candidate-review) and both verifiers with LF files. For a status request, stop after verification. For approved work, proceed through the agreed scope without per-task confirmations. The [Cloud registration](../evaluation/runs/iteration-02-paired/campaign.md) records historical scheduling only.
 
-The [Cloud diagnosis](../evaluation/runs/iteration-02-paired/report.md) uses the archived games through n28 and its replacement grade. Both T1 actors start with the required answers. All six games exceeded the soft length target. No packages or grades changed. Stop here pending approval. For P3d selection, first check the Astra profile and availability, then register the fresh comparison before dispatch. Read the [generalisation brief](GENERALISATION.md) before planning further experiments. V1 and V2 informed S2. Selection requires fresh V3/V4 evidence and V4 blind review under [P3d](RUNBOOK.md#6-p3d-candidate-review). No new experimental calls are authorised by this merge.
+The [Cloud diagnosis](../evaluation/runs/iteration-02-paired/report.md) found both T1 actors start with the required answers. Read the [generalisation brief](GENERALISATION.md) before further experiments.
 
 ## Earlier selection and submission path
 

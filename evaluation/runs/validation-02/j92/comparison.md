@@ -1,0 +1,13 @@
+**Eligibility.** P1 matches public A, P2 is Nell’s assigned booklet, P3–P9 are the seven automatic public cards in release order, and P10 is SAY 7. All were available to Nell by lock. No evidence of packet leakage or reliance on another player’s disclosures.
+
+| Dimension | Packet citation | Solver claim | Sealed solution citation | Verdict |
+|---|---|---|---|---|
+| Truth | P2, P3, P5 | Nell spoke live throughout, including the reply to May. Iris silently performed the figure. | E, four-minute performance and interruption (C1–C3) | Supported match |
+| Cause | P1, P6–P9 | Dora knowingly promised each woman sole recognition and instructed both to rise. | E, prior correction and Jo’s readback (C4, C5, C7), recipients’ replies (C6) | Supported match |
+| Motive | P8–P9 | Dora wanted both conditional £300 subscriptions to keep the dinner wine. | E, rejected joint credit and payments traced to merchant (C5–C7) | Supported match |
+| Mechanism | P3–P5 | Iris stood between candle and linen with lamps off. The audience faced the panel while the opaque strip concealed Nell at the adjacent grille. | E, corridor sightlines and Lee’s observations (C1–C3) | Supported match |
+| Timeline | P1–P3, P5–P9 | Rehearsal, 4:58 lighting, 5:04 extinction, 5:06 exit and pledges by 5:25. Correction on 2 December, letters on 3 December, payments on 5–6 December, wine on 8 December and both standing on 18 December. Solver dates signatures four minutes apart. | E, lighting through extinction (C1–C3), correction and 14:20 posting (C4, C5, C7), payments (C6). B, F4–F7 and F10–F14 corroborate surrounding events. | Partial. The sequence matches. P7 timestamps the letters, while P9 places both signatures after joint readback. Neither establishes a four-minute signing interval. |
+
+**Evidence and alternatives.** The signature interval is unsupported precision, with no confirmed lucky guess. The finding omits the explicit 5:00 start (P3), 14:20 postal receipt (P7) and Nell’s firsthand confirmation of her own bargain (P2). These reinforce an already supported account. Ruth’s honest hat identification can explain the printed error, but Lee’s continuous view excludes a solo performance. Jo’s explicit challenge rules out accidental duplication. The solver reasonably distinguishes Dora’s expectation of losing both subscriptions from what the women would actually have done.
+
+**Overall.** Nell could establish every P10 component independently from the public cards. Other players’ agreement determines the table result, and custody requires a separate vote. The timing overstatement affects no required component. No score change.

@@ -6,7 +6,9 @@ An English-language NLP project for generating a playable mystery for four to si
 
 Multi-agent orchestration is used exclusively for development and evaluation. The submitted Skill must run independently without any platform-specific agent functionality.
 
-**[Iteration 02](evaluation/runs/iteration-02/report.md)** compared S1 and S2 on the same three development inputs in two campaigns. Each recorded 87/90 for S1 and 88/90 for S2. S1 remains selected pending fresh validation.
+**[P3d validation](evaluation/runs/validation-02/report.md)** retained S1. On V3 and V4 S1 earned 60/60 and S2 59/60. Both first-seat blind findings recovered the required answers. See the [campaign](evaluation/runs/validation-02/campaign.md) for the two grading exceptions.
+
+**[Iteration 02](evaluation/runs/iteration-02/report.md)** compared S1 and S2 on the same three development inputs in two campaigns. Each recorded 87/90 for S1 and 88/90 for S2. Development results are separate from selection.
 
 - [Windows report](evaluation/runs/paired-02/report.md) includes failure analysis and informs the [generalisation brief](docs/GENERALISATION.md).
 - [Cloud scores](evaluation/runs/iteration-02-paired/scores.md) include a replacement grade. The [Cloud diagnosis](evaluation/runs/iteration-02-paired/report.md) traces five deductions across the six games. Report the two campaigns separately because transport and S2 file labels differed.

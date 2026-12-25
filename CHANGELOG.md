@@ -1,5 +1,9 @@
 # Change log
 
+## 2026-12-25 · P3d validation and selection
+
+- [Fresh V3/V4 trials](evaluation/runs/validation-02/report.md) retained S1. Archived designs, four games, ratings, failed attempts and both blind comparisons. No Skill or submission changes.
+
 ## 2026-12-25 · Cloud development diagnosis
 
 - Added the [Cloud report](evaluation/runs/iteration-02-paired/report.md) with paired changes, evidence available without player disclosures and a separate Windows comparison. Updated the plan and handoff. S1 remains selected. No new experiments or submission changes.
