@@ -1,5 +1,17 @@
 # Current handoff
 
+## 2026-12-27 · Pilot02
+
+[27B repeat](../evaluation/runs/portability-v3-27b-02/report.md) scored 17/30. Five-page delivery succeeded on the first attempt. No further sampling authorised.
+
+## 2026-12-27 · Automatic packet delivery
+
+[New dispatch procedure](DELIVERY.md) preserves the original R1-T helper. Use the new profile for the next approved campaign. Pilot02 verified live delivery. P4 and H1 remain paused.
+
+## 2026-12-27 · S1 V3 repeat 05
+
+[Qwen4 V3 batch 05](../evaluation/runs/portability-v3-35b-05/report.md) completed with one validated anonymous rating, 17/30. Batch 04 remains unconfirmed. Keep S1 and preserve the raw local batch. No further run authorised. If revision is approved, first reconcile the exit, key return and rescue against the player cards. P4 and H1 remain paused.
+
 ## 2026-12-27 · Supplementary review complete
 
 [V3 review](../evaluation/runs/portability-v3/report.md) scored 19/30 with five critical deductions. Three fresh roles completed. No further experiment authorised. Preserve the pilot and S1. Before a future approved revision, review the custody chain and alternatives. P4 and H1 remain paused.
@@ -29,7 +41,7 @@ The [Cloud diagnosis](../evaluation/runs/iteration-02-paired/report.md) found bo
 - **Verification** — run the [runbook](RUNBOOK.md) preflight and `python3 -B evaluation/runs/iteration-01/verify.py`. Expect ten games, 26 roles and S1 selected. Frozen approval notices are historical. No external relay files are needed.
 - **Additional evidence** — [Separate S0 development tests](../evaluation/runs/dev02/report.md) found gaps in evidence for remote coaching and deliberate misreporting. Keep these scores separate from Iteration 01. S1 selection and the P4 handoff stand.
 - **Open risks** — check staff movement, event order, private sources, read-aloud boundaries and output length. One S1 blind finding lacked two details beyond the required answer. Scores come from one model family. Portability and unseen performance remain unverified.
-- **Next authorised step once P4 is requested** — check `python3 -B evaluation/dispatch.py` and Cloud model availability, then verify the [seven-file package and assembled text](../evaluation/runs/iteration-01/S1.sha256), preserve a recoverable R1 checkout for S0, then stage only the selected Skill directory for submission. Use a separate valid final request and retain the untouched response under `submission/final/`. Keep provenance and review outside the Skill. Neither the bundle copy nor evaluation code belongs in the Skill.
+- **Next authorised step once P4 is requested** — check `python3 -B evaluation/dispatch_auto.py` and Cloud model availability, then verify the [seven-file package and assembled text](../evaluation/runs/iteration-01/S1.sha256), preserve a recoverable R1 checkout for S0, then stage only the selected Skill directory for submission. Use a separate valid final request and retain the untouched response under `submission/final/`. Keep provenance and review outside the Skill. Neither the bundle copy nor evaluation code belongs in the Skill.
 - **Stop condition** — further changes informed by validation require fresh validation before a new selection. Keep H1 undesigned pending P4, P5, F1 and the independent operator check.
 
 Multi-agent orchestration is used exclusively for development and evaluation. The submitted Skill must run independently without any platform-specific agent functionality.

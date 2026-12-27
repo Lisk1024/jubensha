@@ -1,0 +1,24 @@
+Approved 2026-12-27 UTC. One S1 V3 pilot02 with qwen3.6-27b, 8192 max_tokens, provider defaults. Pricing, retention, actual caps and parameter count unverified. One fresh anonymous evaluator. Model available. Client version unknown.
+3f4ce6f952143590f6805e1a8abe59592f7b1c03
+c7feb58ace4bc5659def69eacfe37e865098bad95a78033c8458da25a0f4aabb  evaluation/astra.sha256
+01d03c6513bf8eccfd96e622a224ab6b1297bb59fc147eaf1406df5370c22667  evaluation/auto.sha256
+{
+  "revision": "R1-Astra-auto",
+  "backend": "codex-cloud",
+  "transport": "auto-v1",
+  "spawn": {
+    "model": "gpt-6.3-astra",
+    "reasoning_effort": "low",
+    "fork_turns": "none"
+  },
+  "service_tier": "default",
+  "allow_fallback": false,
+  "game_word_target": [
+    2500,
+    3500
+  ],
+  "samples_per_case_and_condition": 1,
+  "contract": "1.1",
+  "rubric": "R1",
+  "page_bytes": 8000
+}

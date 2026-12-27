@@ -1,5 +1,17 @@
 # Change log
 
+## 2026-12-27 · Pilot02
+
+[27B repeat](evaluation/runs/portability-v3-27b-02/report.md) scored 17/30. Five-page delivery succeeded on the first attempt. No further sampling authorised.
+
+## 2026-12-27 · Automatic packet delivery
+
+[New dispatch procedure](docs/DELIVERY.md) preserves the original R1-T helper. Six offline checks passed. The 57,794-byte V3 evaluator packet round-tripped in eight pages. No model calls or submission changes.
+
+## 2026-12-27 · S1 V3 repeat 05
+
+Archived the [35B V3 repeat](evaluation/runs/portability-v3-35b-05/report.md), its generation record and one validated rating. No submission changes.
+
 ## 2026-12-27 · V3 three-role review
 
 - [Anonymous assessment and first-seat comparison](evaluation/runs/portability-v3/report.md) completed on the existing game. Verified 30 items and three packet-response pairs. No generation or selection change.
