@@ -1,5 +1,9 @@
 # Current handoff
 
+## 2026-12-27 · Supplementary review complete
+
+[V3 review](../evaluation/runs/portability-v3/report.md) scored 19/30 with five critical deductions. Three fresh roles completed. No further experiment authorised. Preserve the pilot and S1. Before a future approved revision, review the custody chain and alternatives. P4 and H1 remain paused.
+
 ## 2026-12-25 · P3d selection complete
 
 **Retain S1 at 0cc3e8a.** [Fresh results](../evaluation/runs/validation-02/report.md) cover V3 and V4 only. Zero critical games in either arm. S1 earned 60/60 and S2 59/60. Both V4 blind comparisons are complete. See [registration and exceptions](../evaluation/runs/validation-02/campaign.md) for a pre-read failure and partial grade. Both resolved. Run `python3 -B evaluation/runs/validation-02/verify.py` for 15 delivered responses. The selection supersedes earlier pending notices.

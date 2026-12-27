@@ -23,6 +23,9 @@ This table tracks status. Hand off one task at a time after checking its accepta
 | Cloud diagnosis | Complete | Codex · 2026-12-25 | [Six reconstructions, Q6 failure log and separate Windows comparison](../evaluation/runs/iteration-02-paired/report.md) under [P3d §6](RUNBOOK.md#6-p3d-candidate-review). |
 | Generalisation | Proposed | Unassigned | On approval, define coverage and freeze a new comparison under the [handoff](GENERALISATION.md). Keep development and fresh validation separate. |
 | P3d selection | Complete | Codex · 2026-12-25 | [V3/V4 and both V4 blind reviews](../evaluation/runs/validation-02/report.md) complete. S1 retained by mean score after zero critical games for either package. |
+| P3e portability setup | Complete | Codex · 2026-12-27 | [Replay](../evaluation/portability/README.md) restored. Eight tests passed. |
+| P3e V3 pilot | Complete | Codex · 2026-12-27 | One V3 response verified. 3,570 words. |
+| P3e V3 review | Complete | Codex · 2026-12-27 | [19/30, five critical deductions](../evaluation/runs/portability-v3/report.md). First-seat comparison complete. |
 | P4 | Open | Generation | Pending separate approval. Stage the selected package and preserve S0. Save the candidate version's input.md and unedited output.md in submission/final/. Store provenance and the §§6 and 12 hosting, deduction and scoring review separately. |
 | P5 | Open | Report | Write submission/report.md. Answer Q1–Q7 with evidence. Make Q7 sufficient for a new operator and state the runtime independence requirement from §2. |
 | P6 | Open | Independent review | Lock F1 and verify Q7 independently before commissioning H1 (formerly T4). Run the frozen Skill, obtain dual ratings and blind comparison, check originality against P4 and record findings in the campaign report. Verify final submission contents. |

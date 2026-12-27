@@ -6,6 +6,8 @@ An English-language NLP project for generating a playable mystery for four to si
 
 Multi-agent orchestration is used exclusively for development and evaluation. The submitted Skill must run independently without any platform-specific agent functionality.
 
+[Cross-model replay](evaluation/portability/README.md) is ready offline. The [V3 review](evaluation/runs/portability-v3/report.md) scored 19/30.
+
 **[P3d validation](evaluation/runs/validation-02/report.md)** retained S1. On V3 and V4 S1 earned 60/60 and S2 59/60. Both first-seat blind findings recovered the required answers. See the [campaign](evaluation/runs/validation-02/campaign.md) for the two grading exceptions.
 
 **[Iteration 02](evaluation/runs/iteration-02/report.md)** compared S1 and S2 on the same three development inputs in two campaigns. Each recorded 87/90 for S1 and 88/90 for S2. Development results are separate from selection.

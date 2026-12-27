@@ -1,0 +1,27 @@
+User scope: existing V3 only, three fresh roles. Supplementary first-seat passive test. No generation. Astra low available. Client version, backend revision and reviewer token counts unknown. No exposure observed at registration.
+Sun Dec 27 18:36:01 UTC 2026
+197f0056b5d150467e743888b02dee67fcc46fe0
+c7feb58ace4bc5659def69eacfe37e865098bad95a78033c8458da25a0f4aabb  evaluation/astra.sha256
+cf5bd14dfdf0db9e513c98a0ed35278114ab1db774595a5b8ef25b88c7666a37  evaluation/freeze.sha256
+4d43b41fb76e5df765de92250f16e72916d3844f6541a2879dfbf03d1896e6e4  evaluation/runs/iteration-01/S1.sha256
+3cbbe1a48f4be74ce4c2b04c0bdf4c32dde0bc8550f33a2e923c4601868a6d7b  evaluation/runs/iteration-01/bundle.md
+2eb4047f4cdf264e4baf69820b88febea38c109c1e5f7bd6b6204d1103b0a1ec  evaluation/portability/local/runs/pilot01/V3/output.md
+{
+  "revision": "R1-Astra",
+  "backend": "codex-cloud",
+  "transport": "R1-T",
+  "spawn": {
+    "model": "gpt-6.3-astra",
+    "reasoning_effort": "low",
+    "fork_turns": "none"
+  },
+  "service_tier": "default",
+  "allow_fallback": false,
+  "game_word_target": [
+    2500,
+    3500
+  ],
+  "samples_per_case_and_condition": 1,
+  "contract": "1.1",
+  "rubric": "R1"
+}

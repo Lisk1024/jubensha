@@ -1,0 +1,2 @@
+trial,case,split,condition,revision,instructions_sha256,input_sha256,output_sha256,model,effort,budget,utc,status,retry_of,notes
+pilot01,V3,portability,S1,0cc3e8a,3cbbe1a48f4be74ce4c2b04c0bdf4c32dde0bc8550f33a2e923c4601868a6d7b,d17496d35c73403e0d52a8c0597bc6d421a5d3fa367fb892bf2ad92c1aa71173,2eb4047f4cdf264e4baf69820b88febea38c109c1e5f7bd6b6204d1103b0a1ec,qwen3.6-27b,unknown,8192 tokens,2026-12-27T18:31:45.306379+00:00,complete,,R1-Astra review only (gpt-6.3-astra low)

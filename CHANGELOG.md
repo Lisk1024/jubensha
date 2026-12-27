@@ -1,5 +1,17 @@
 # Change log
 
+## 2026-12-27 · V3 three-role review
+
+- [Anonymous assessment and first-seat comparison](evaluation/runs/portability-v3/report.md) completed on the existing game. Verified 30 items and three packet-response pairs. No generation or selection change.
+
+## 2026-12-27 · V3 pilot returned
+
+- After host approval, one [Qwen pilot](evaluation/portability/README.md) returned a five-player game. Verified all four artifact hashes. No V4 call or grading.
+
+## 2026-12-27 · Supplementary S1 replay
+
+- Restored the [replay tools](evaluation/portability/README.md) and added HTTP CONNECT support. Eight offline tests passed and all 15 historical dispatches verified. The proxy denied the TLS tunnel before generation. S1 and submission files remain unchanged.
+
 ## 2026-12-25 · P3d validation and selection
 
 - [Fresh V3/V4 trials](evaluation/runs/validation-02/report.md) retained S1. Archived designs, four games, ratings, failed attempts and both blind comparisons. No Skill or submission changes.
