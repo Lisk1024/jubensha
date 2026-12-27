@@ -1,5 +1,7 @@
 # Jubensha
 
+[Smaller-model iteration plan](docs/PORTABILITY_PLAN.md) covers evidence, unique solutions and consistency.
+
 An English-language NLP project for generating a playable mystery for four to six players and a separate DM. Everyone investigates the same past. Their decisions change the ending.
 
 **Theme Set 11** — The Classroom at the End of the Corridor / Candle / Double

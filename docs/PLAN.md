@@ -29,6 +29,8 @@ This table tracks status. Hand off one task at a time after checking its accepta
 | P3e V3 repeat 05 | Complete | Codex · 2026-12-27 | [Qwen4-35B-A3B repeat](../evaluation/runs/portability-v3-35b-05/report.md) scored 17/30. Four critical deductions. |
 | Packet delivery | Complete | Codex · 2026-12-27 | [Automatic paging](DELIVERY.md) passed six offline tests and the 57,794-byte replay. Prior pins preserved. |
 | Pilot02 | Complete | Codex · 2026-12-27 | [27B repeat](../evaluation/runs/portability-v3-27b-02/report.md) scored 17/30. |
+| Portability plan | Complete | Codex · 2026-12-27 | [Smaller-model plan](PORTABILITY_PLAN.md) defines checks and pilot targets. |
+| Candidate desk review | Proposed | Unassigned | After approval, map the three archived failures and verify the proposed checks before sampling. |
 | P4 | Open | Generation | Pending separate approval. Stage the selected package and preserve S0. Save the candidate version's input.md and unedited output.md in submission/final/. Store provenance and the §§6 and 12 hosting, deduction and scoring review separately. |
 | P5 | Open | Report | Write submission/report.md. Answer Q1–Q7 with evidence. Make Q7 sufficient for a new operator and state the runtime independence requirement from §2. |
 | P6 | Open | Independent review | Lock F1 and verify Q7 independently before commissioning H1 (formerly T4). Run the frozen Skill, obtain dual ratings and blind comparison, check originality against P4 and record findings in the campaign report. Verify final submission contents. |

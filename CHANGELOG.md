@@ -1,5 +1,9 @@
 # Change log
 
+## 2026-12-27 · Smaller-model iteration plan
+
+[Plan](docs/PORTABILITY_PLAN.md) recorded. Keep S1. After approval, map the three archived failures to the proposed checks before editing a separate candidate. No new experiments authorised.
+
 ## 2026-12-27 · Pilot02
 
 [27B repeat](evaluation/runs/portability-v3-27b-02/report.md) scored 17/30. Five-page delivery succeeded on the first attempt. No further sampling authorised.
