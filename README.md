@@ -1,5 +1,9 @@
 # Jubensha
 
+[Pilot03](evaluation/runs/pilot03/report.md) · Keep S1. All four S3 games scored zero for fairness. Eight ratings and four blind reviews archived. One truncated baseline and two 35B packet limitations. Before further approved work, check rival access and private card possession. No new sampling authorised.
+
+[S3 candidate](evaluation/runs/iteration-03/report.md) · S1 remains selected. S3 missed the portability targets.
+
 [Smaller-model iteration plan](docs/PORTABILITY_PLAN.md) covers evidence, unique solutions and consistency.
 
 An English-language NLP project for generating a playable mystery for four to six players and a separate DM. Everyone investigates the same past. Their decisions change the ending.

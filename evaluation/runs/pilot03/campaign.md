@@ -1,0 +1,4 @@
+# Pilot03 · 2026-12-28 UTC
+
+User approved the S1/S3 portability pilot. Follow docs/PORTABILITY_PLAN.md gates and historical R1 scoring. No selection, P4 or H1. One response per cell. Parallel model streams, each V3 S1 then S3, V4 S3 then S1. Beijing endpoint, qwen3.6-27b default thinking 8192 and qwen4-35b-a3b thinking false 24576. Provider sampling defaults. Costs, retention, cap semantics, exact parameter counts and client revision unknown. Preserve incomplete trials and stop affected stream on failure. No automatic retries.
+After generation grade anonymously in order 35/3/V4, 27/1/V3, 35/1/V4, 27/3/V3, 27/1/V4, 35/3/V3, 27/3/V4, 35/1/V3. Four V4 passive first-seat solves and separate comparisons. R1-Astra-auto available, fresh low effort default tier. Use opaque IDs. Keep raw transport local.

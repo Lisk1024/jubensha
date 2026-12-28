@@ -1,0 +1,34 @@
+849ac579c87c98f4de4623ece617565685c7758e
+cf5bd14dfdf0db9e513c98a0ed35278114ab1db774595a5b8ef25b88c7666a37  evaluation/freeze.sha256
+c7feb58ace4bc5659def69eacfe37e865098bad95a78033c8458da25a0f4aabb  evaluation/astra.sha256
+01d03c6513bf8eccfd96e622a224ab6b1297bb59fc147eaf1406df5370c22667  evaluation/auto.sha256
+3cbbe1a48f4be74ce4c2b04c0bdf4c32dde0bc8550f33a2e923c4601868a6d7b  evaluation/runs/iteration-01/bundle.md
+668228d452912d29ab9d4074a40562102ae44459f505848dff0d5f9d461f122c  evaluation/runs/iteration-03/bundle.md
+d17496d35c73403e0d52a8c0597bc6d421a5d3fa367fb892bf2ad92c1aa71173  evaluation/runs/validation-02/V3/input.md
+80498c4255ba973caaeeb947a8fb43d5e12c0de28cfd5d4b194e1996e7df46f3  evaluation/runs/validation-02/V4/input.md
+8d95c0a95d536ec11097442b52d4f2b49c462fe6a9e4ac5b9a51c5a20721e720  evaluation/runs/pilot03/run.py
+5bf04e30cea17a6434151353f3bd2b7e24b6ecee9628f9c947c09efcccb5911e  evaluation/portability/replay.py
+{
+  "revision": "R1-Astra-auto",
+  "backend": "codex-cloud",
+  "transport": "auto-v1",
+  "spawn": {
+    "model": "gpt-6.3-astra",
+    "reasoning_effort": "low",
+    "fork_turns": "none"
+  },
+  "service_tier": "default",
+  "allow_fallback": false,
+  "game_word_target": [
+    2500,
+    3500
+  ],
+  "samples_per_case_and_condition": 1,
+  "contract": "1.1",
+  "rubric": "R1",
+  "page_bytes": 8000
+}
+1 V3 55f35f9bf63903458b81e95eecf4d3be1cad4409592107b635ede4d0b49c0ace be235e4ca99c6512e7a24d97907ddacff963fc57431136b849e55dec5d3e0cde
+1 V4 64ecdc5aeeee0e5ea1b50e5b04feae74ed216605090d21b6cd929128dcb6ef11 897de40feaaf09b98faeab499d2767ff875779131bd1c025ae3293794be63a2c
+3 V3 0b0b132ee06db734b3996a8a890cce673fa2cacf0d41a515ec239a58efc17bb9 be235e4ca99c6512e7a24d97907ddacff963fc57431136b849e55dec5d3e0cde
+3 V4 b2e6d3b6d843e0a4af0bb7f03f6b95b42575a8371637aecd911487ce887a9afd 897de40feaaf09b98faeab499d2767ff875779131bd1c025ae3293794be63a2c

@@ -1,5 +1,13 @@
 # Change log
 
+## 2026-12-28 · S1/S3 portability pilot
+
+[Pilot03](evaluation/runs/pilot03/report.md) · Keep S1. All four S3 games scored zero for fairness. Eight ratings and four blind reviews archived. One truncated baseline and two 35B packet limitations. Before further approved work, check rival access and private card possession. No new sampling authorised.
+
+## 2026-12-28 · S3 design review
+
+[S3 candidate](evaluation/runs/iteration-03/report.md) · Archived seven candidate files, the assembly, hashes and manual checks for custody, silent players and alternative explanations. No submission changes.
+
 ## 2026-12-27 · Smaller-model iteration plan
 
 [Plan](docs/PORTABILITY_PLAN.md) recorded. Keep S1. After approval, map the three archived failures to the proposed checks before editing a separate candidate. No new experiments authorised.
