@@ -1,0 +1,8 @@
+{
+  "model": "qwen4-35b-a3b",
+  "finish_reason": "stop",
+  "words": 7927,
+  "output_sha256": "348afb37bc3c6135e2cb5d2332dc4295b42d8f477af1de0f7c0fb7a64fe372a2",
+  "request_sha256": "45c3a2234a908d3e07eaefdb5c00831fca9bb129cce52ab27937d5dfd0b84760",
+  "evaluator_sha256": "fdf6f50ee5d61f69ce9ca2ea2de095118c1121cd3ec59c35dff9e24c92a9523c"
+}

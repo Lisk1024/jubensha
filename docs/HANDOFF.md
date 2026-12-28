@@ -1,5 +1,9 @@
 # Current handoff
 
+2026-12-28 | [Pilot06](../evaluation/runs/pilot06/report.md) exploratory review complete. Retain S1. [S7 proposal](../docs/S7_PLAN.md) pending approval. No P4 or H1 change.
+
+Next: reproduce the four S6 counterexamples before any new design. Earlier handoff follows.
+
 ## 2026-12-28 · Pilot05 complete
 
 **Keep S1.** [S5 design](../evaluation/runs/iteration-05/report.md) and [Pilot05 review](../evaluation/runs/pilot05/report.md) are archived. Eight games, 240 accepted rows, four qualified first-seat tests and four comparisons. [Campaign exceptions](../evaluation/runs/pilot05/campaign.md) include a replacement review and syntax transcription. Verify with `python3 -B evaluation/runs/iteration-05/verify.py` and `python3 -B evaluation/runs/pilot05/verify.py`. S5 tied three pairs and gained four points on 35B V4. All games have critical issues.

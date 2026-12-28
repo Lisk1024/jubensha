@@ -1,5 +1,7 @@
 # Change log
 
+2026-12-28 | [Pilot06](evaluation/runs/pilot06/report.md) exploratory review complete. Retain S1. [S7 proposal](docs/S7_PLAN.md) pending approval. No P4 or H1 change.
+
 ## 2026-12-28 · Archive S5 and Pilot05 results
 
 - [S1 versus S5](evaluation/runs/pilot05/report.md) averaged 19 versus 19 on 27B and 17 versus 19 on 35B. Both failed reliability gates. Retain S1.

@@ -1,0 +1,42 @@
+--- S5/jubensha/SKILL.md
++++ S6/jubensha/SKILL.md
+@@ -40 +40 @@
+-4. Draft the exact player cards first. Use the clue guide and evidence matrix to solve every question from guaranteed text alone on each binding route. Delete all voluntary disclosures together. If a rival still fits, repair the event or the delivered clue before writing the key.
++4. Write a short chain of public cards before the key. Every binding choice comes after the same compulsory evidence round. Players may trade earlier. For each finding combine at least two observations, one identifying the event and another distinguishing the actor or cause. Use the clue guide to challenge the inference.
+@@ -64 +64 @@
+-Supply every numbered handout in full. Use a detachable round and recipient label. Write credible in-world text with dates, authors or provenance as needed. Describe visuals in words. Keep reliability judgements, fallback logic and deductions in B.
++Supply every numbered handout in full. Label each required card PUBLIC, with its automatic round and ID matching B. Private extras may influence bargaining but never complete a required proof. Write credible in-world text with dates, authors or provenance as needed. Describe visuals in words. Keep reliability judgements, fallback logic and deductions in B.
+--- S5/jubensha/references/clue-design.md
++++ S6/jubensha/references/clue-design.md
+@@ -1 +1 @@
+-# Clue design
++# Test the nearest rival
+@@ -3 +3 @@
+-Begin with the claim a fair judge would accept. For each part of the answer ask what an honest sceptic would still dispute. Give that player an observable way to distinguish the best rival account. Explain any specialised rule within the fiction before it is needed.
++Construct two accounts that differ in a single consequential fact. Keep both compatible with the early clues. Write the later observation that would be different if the rival were true. Specify who could observe it, from where, when and with what limits. Players should combine this with an earlier source to infer the answer. A card must not announce the verdict.
+@@ -5 +5 @@
+-Use sources that would actually exist here. A witness can report what they saw from a stated position. A record may establish an action without proving motive. Distinguish a plan from its execution. For motive, include a reason to prefer the intended explanation to an equally plausible alternative. Avoid relying on omnipresent surveillance or an unverified claim of completeness.
++For a sole contribution, try a rival who helped prepare or transfer something and then left. Trace the relevant interval from first preparation through use. Establish who could enter, communicate or affect the mechanism throughout that interval using credible independent observations. A trace at the final action covers only that action. If the setting cannot support exclusivity, redesign the event before writing the cast.
+@@ -7 +7 @@
+-Let players trade useful information while it matters. A later clue should change the meaning of an earlier one. Make red herrings compatible with the true sequence and challengeable. Supply an unconditional, timed alternative to each essential voluntary disclosure. The substitute can be independent evidence. Avoid handing the table a completed deduction.
++For a causal finding separate access, initiating action, immediate effect and later response. Give an independent source for the decisive transition and a separate way to connect the actor to it. Test mistaken identity, accident and later intervention. Prove intent separately when required. Preserve the requested question depth.
+@@ -9 +9 @@
+-Build one reachable route containing the necessary evidence together. For each alternate branch with a binding decision, check the same question again. Separate access, possession, presence, action and intent. Trace the object to the moment of use. Test a lone actor with a witness, a handoff, remote help, earlier preparation and an accident wherever plausible. Remove the decisive observation. The rival should return unless another independent clue also rules it out. Preserve the depth of the public question by redesigning weak events and their evidence.
++Hand out the decisive texts to everyone on a fixed schedule even after silence, refusal or an early accusation. Test a route with no requests, trades or confessions. Remove the decisive words: the rival should survive unless another cited public source independently rules it out. Restore them and check that only the intended account survives. Repair missing evidence in D, then update B and E.
+--- S5/jubensha/references/consistency-checklist.md
++++ S6/jubensha/references/consistency-checklist.md
+@@ -7,0 +8 @@
++Compare the last required public handout time with the first binding choice. Reject any proof relying on a conditional or private card. For each reported event, check observation precedes recording and release. Recompute travel from the last actual position and check that no object changes hands without a transfer.
+--- S5/jubensha/assets/character-template.md
++++ S6/jubensha/assets/character-template.md
+@@ -17,0 +18,2 @@
++
++For each seat name in B one unanswered part of the central question and the later public observation that resolves it. Let the actor remember their own actions accurately while another person's independent action or a hidden consequence remains open. If the opening already settles every finding, redistribute the underlying actions. Check goals and prompts for implied answers.
+--- S5/jubensha/assets/evidence-matrix.md
++++ S6/jubensha/assets/evidence-matrix.md
+@@ -7 +7 @@
+-Fill one row per card. For an automatic public release, specify the release itself. For a voluntary release, specify the alternate route if essential.
++Fill one row per card. For an automatic public release, specify the release itself. List private extras separately. In the running order list all compulsory IDs before the first binding choice.
+@@ -11 +11 @@
+-Q number and minimum claim | card and exact distinguishing words | who receives them and when | established rule and rival contradicted
++Q number and minimum claim | two public IDs and rounds | exact distinguishing words | rival prediction contradicted

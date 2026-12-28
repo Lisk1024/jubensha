@@ -1,0 +1,8 @@
+{
+  "model": "qwen3.6-27b",
+  "finish_reason": "stop",
+  "words": 3085,
+  "output_sha256": "05097f47742ed89659bfc6504cc4a43809985713a431641bd81b513803f68644",
+  "request_sha256": "66629307095b19d08041186fb70003e09565ea1dd7fbeca81fde12712029b265",
+  "evaluator_sha256": "278f293e4e502f8e3e974d6725ba8d5ee7921318d53f6d9a627b5b393fc1d61d"
+}

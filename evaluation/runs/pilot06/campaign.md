@@ -1,0 +1,9 @@
+# Pilot06 | Completion update 2026-12-28
+
+Eight successful generations on the user's Windows machine using the repaired runner. An earlier 27B V3 authentication failure (HTTP 401) yielded no game. A later manual restart used a separate directory. No automatic retries. Only the eight completed generation cells enter the matched means. No private provider settings or raw transport responses are included. The original registration below predates the successful runs. See [results](report.md) and [limitations](review-method.md). The archive manifest is retrospective, not a pre-run registration.
+
+## Original preparation note
+
+Eight paired regression requests on previously seen V3/V4, S1 and S6. One sample per cell. Order and exact hashes in requests.json. Qwen 27B default thinking 8192 output cap, then 35B thinking off 24576. Maximum combined output allowance 131072 tokens plus input costs. No automatic retries. Preserve all attempts, including truncation. Stop affected stream on error or mismatch. Never share response.json or settings.json. Check both Codex usage windows before launch and stop if either is at or below 20%. No access to those counters in preparation environment. DNS preflight failed before authentication. No live attempts.
+
+Use the same R1 rubric and isolated role protocol as Pilot05, with size and arm hidden. Grade 3564,2713,3514,2763,2714,3563,2764,3513. Lock V4 first-seat material and forced releases before four independent solves and four comparisons. Record unsupported claims, alternative answers, transition gaps, leaks, agency, depth, termination and length. Separate models. Require B3 >=6 and B4 >=4 per game, higher means on both within model, unique answer per route, zero critical items, unsupported findings, leaks and broken transitions. Missing evidence remains pending. Passing permits only fresh P3d review. No H1 or P4.
