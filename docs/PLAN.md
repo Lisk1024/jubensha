@@ -41,6 +41,7 @@ This table tracks status. Hand off one task at a time after checking its accepta
 | S6 | Exploratory review complete | Codex 2026-12-28 | [Eight games](../evaluation/runs/pilot06/report.md), no independent seat solves. Retain S1. |
 | S7 design | Complete | Codex · 2026-12-28 | [Four controls and S7](../evaluation/runs/iteration-07/report.md) verified offline. S1 remains selected. |
 | S7 paired pilot | Complete | Codex · 2026-12-28 | [Pilot07](../evaluation/runs/pilot07/report.md) failed Stage A. Keep S1. Eight grades, four blind pairs. |
+| S1 repeatability | Complete | Codex · 2026-12-28 | [Repeat01](../evaluation/runs/repeat01/report.md) · 27B, 6/6 games, 5 critical. No paired claims. |
 | S7-R diagnostics | Proposed | Unassigned | [Stage B](S7_PLAN.md) after separate approval. Register three draws and the active ablation arms before sampling. |
 | P4 | Open | Generation | Pending separate approval. Stage the selected package and preserve S0. Save the candidate version's input.md and unedited output.md in submission/final/. Store provenance and the §§6 and 12 hosting, deduction and scoring review separately. |
 | P5 | Open | Report | Write submission/report.md. Answer Q1–Q7 with evidence. Make Q7 sufficient for a new operator and state the runtime independence requirement from §2. |

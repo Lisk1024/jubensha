@@ -2,7 +2,7 @@
 
 [S7 candidate](evaluation/runs/iteration-07/report.md) · [Repeatability and ablation plan](docs/S7_PLAN.md) · [Pilot06 evidence](evaluation/runs/pilot06/report.md)
 
-[Pilot07](evaluation/runs/pilot07/report.md) complete. Keep S1. S7 failed the consistency and unique-solution thresholds. Repeat sampling and ablations remain proposed.
+[Pilot07](evaluation/runs/pilot07/report.md) complete. Keep S1. S7 failed the consistency and unique-solution thresholds. [S1 baseline repeats on 27B](evaluation/runs/repeat01/report.md) are complete. Multi-arm repeats and ablations remain proposed.
 
 **[S1](evaluation/runs/iteration-01/S1/jubensha/SKILL.md) remains the official candidate.** [Pilot04 results](evaluation/runs/pilot04/report.md) · [Pilot05 results](evaluation/runs/pilot05/report.md) · [S5 plan](docs/S5_PLAN.md) · [S5 candidate and offline checks](evaluation/runs/iteration-05/report.md)
 

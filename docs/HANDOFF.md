@@ -1,5 +1,9 @@
 # Current handoff
 
+## 2026-12-28 · S1 baseline repeat complete
+
+[Repeat01](../evaluation/runs/repeat01/report.md) covered S1 only on 27B. Six games and 180 scored rows, three independent blind comparisons. Two HTTP 503s recovered once each with user permission. No outstanding retries. Verify with `python3 -B evaluation/runs/repeat01/verify.py`. Keep S1 and stop here. Any multi-arm campaign requires separate scope, fresh concurrent controls, quota check and registration. H1 unseen and P4 paused.
+
 ## 2026-12-28 · Pilot07 complete
 
 Keep S1. [S7](../evaluation/runs/iteration-07/report.md) failed [Stage A](../evaluation/runs/pilot07/report.md). Eight normal returns, 240 scored rows and four qualified blind comparisons. [Exceptions](../evaluation/runs/pilot07/events.md) cover quota visibility, two rating format issues and disputed C4 delivery. Verify with `python3 -B evaluation/runs/pilot07/verify.py`. Do not resend any cells.

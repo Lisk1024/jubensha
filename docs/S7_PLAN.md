@@ -30,7 +30,9 @@ Require every S7 game to reach B3 >= 6/7 and B4 >= 4/5, zero critical deductions
 
 Run each model in the order V3 S1, V3 S7, V4 S7, V4 S1. Keep the 27B default reasoning setting and 8,192 cap and the 35B disabled thinking setting and 24,576 cap from [Pilot06](../evaluation/runs/pilot06/campaign.md), subject to availability. This is a one-sample regression pilot. A stronger result on the familiar cases does not promote S7. Use [P3d](RUNBOOK.md#6-p3d-candidate-review) on fresh cases for selection.
 
-## B. Repeatability and ablation · proposed diagnostic protocol S7-R
+## B. Repeatability and ablation · diagnostic protocol S7-R
+
+[Repeat01](../evaluation/runs/repeat01/report.md) completed a separately authorised S1-only subset on 27B. The multi-arm options below remain proposed and require fresh controls.
 
 The [frozen R1 protocol](../evaluation/protocol.md) limits ordinary comparisons to one sample per cell. Register S7-R separately before repeated sampling. Keep R1 scoring and role isolation. Change only the treatment set, replication and run order specified here. Preserve A and all previous campaigns separately. No live model call is part of this design task.
 

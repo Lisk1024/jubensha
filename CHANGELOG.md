@@ -1,5 +1,9 @@
 # Change log
 
+## 2026-12-28 · Completed [Repeat01](evaluation/runs/repeat01/report.md)
+
+Three fresh S1 draws per seen case on 27B. Archived six ratings, three blind pairs and two recovered HTTP 503 attempts. Five games had critical issues. Keep S1. No other arm tested.
+
 ## 2026-12-28 · Completed [Pilot07](evaluation/runs/pilot07/report.md)
 
 After the user allowed this round without quota visibility, all eight frozen requests returned normally. Archived independent ratings and four first-seat solves with comparisons. S7 lost three pairs and won one. All games retained a rival explanation. Keep S1. No later stage started.
