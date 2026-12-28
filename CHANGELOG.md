@@ -1,5 +1,19 @@
 # Change log
 
+## 2026-12-28 · Publish S4 and Pilot04, retain S1
+
+- Archived the [S4 package](evaluation/runs/iteration-04/report.md), [eight Qwen games and 240 item ratings](evaluation/runs/pilot04/report.md), blind packets, findings, comparisons and failed-attempt records. User approved publication after local review.
+- Added the [S5 handoff](docs/S5_PLAN.md). S4 lost all four pairs. S1 stays selected. No S5 trials or P4 changes.
+
+## 2026-12-28 · Pilot04 local results
+
+[Paired Qwen results](evaluation/runs/pilot04/report.md). S4 failed the development gate. Preserve S1 and all archived evidence. Publication pending.
+
+
+## 2026-12-28 · S4 offline iteration
+
+- Reproduced four S3 counterexamples with passing contrasts and audited two first-seat packet issues. Built [S4 from S1](evaluation/runs/iteration-04/report.md). Verified seven files, contract, assembled packets and delivery profile. Kept historical runs and S1 selection unchanged. Pilot pending.
+
 ## 2026-12-28 · S4 planning
 
 [Research notes](docs/S4_RESEARCH.md) and [S4 iteration plan](docs/S4_PLAN.md) connect seven papers and three codebases to the four S3 failures. Keep S1. After design approval, run the desk checks before drafting a separate candidate. Testing and selection remain pending.

@@ -1,0 +1,82 @@
+[
+  {
+    "trial": "2713",
+    "model": "qwen3.6-27b",
+    "case": "V3",
+    "arm": "S1",
+    "max_tokens": 8192,
+    "thinking": "default",
+    "prompt_sha256": "55f35f9bf63903458b81e95eecf4d3be1cad4409592107b635ede4d0b49c0ace",
+    "request_sha256": "66629307095b19d08041186fb70003e09565ea1dd7fbeca81fde12712029b265"
+  },
+  {
+    "trial": "2743",
+    "model": "qwen3.6-27b",
+    "case": "V3",
+    "arm": "S4",
+    "max_tokens": 8192,
+    "thinking": "default",
+    "prompt_sha256": "7fbec088da000aa9cb9546afb7a69a2baa0385bdd1abc76ae36d780f66c89874",
+    "request_sha256": "d5470a84c6a683842bc0f3a54bbfb754f81ec281b79783ae560aab1956476e18"
+  },
+  {
+    "trial": "2744",
+    "model": "qwen3.6-27b",
+    "case": "V4",
+    "arm": "S4",
+    "max_tokens": 8192,
+    "thinking": "default",
+    "prompt_sha256": "10f328e57847a4215834e25dbe75b047906d49e6639bc4044a2c9a58481e212f",
+    "request_sha256": "8746d3d0991ada845b34e9c49d477e56e6ae63e8244bf3ab735f52d65b7c31d5"
+  },
+  {
+    "trial": "2714",
+    "model": "qwen3.6-27b",
+    "case": "V4",
+    "arm": "S1",
+    "max_tokens": 8192,
+    "thinking": "default",
+    "prompt_sha256": "64ecdc5aeeee0e5ea1b50e5b04feae74ed216605090d21b6cd929128dcb6ef11",
+    "request_sha256": "8c53589b9b649e8e153159ead54c65190dcb141457f9b8f55e70d40519208835"
+  },
+  {
+    "trial": "3513",
+    "model": "qwen4-35b-a3b",
+    "case": "V3",
+    "arm": "S1",
+    "max_tokens": 24576,
+    "thinking": "disabled",
+    "prompt_sha256": "55f35f9bf63903458b81e95eecf4d3be1cad4409592107b635ede4d0b49c0ace",
+    "request_sha256": "bb322ce1a01f723a0bf15d8bcc5d1645f51a80320ba051d3e475eaaf91b75349"
+  },
+  {
+    "trial": "3543",
+    "model": "qwen4-35b-a3b",
+    "case": "V3",
+    "arm": "S4",
+    "max_tokens": 24576,
+    "thinking": "disabled",
+    "prompt_sha256": "7fbec088da000aa9cb9546afb7a69a2baa0385bdd1abc76ae36d780f66c89874",
+    "request_sha256": "7d90c3f2241cc25b3f62e87c37aa8f17655895a174306a88024a49853c03bc85"
+  },
+  {
+    "trial": "3544",
+    "model": "qwen4-35b-a3b",
+    "case": "V4",
+    "arm": "S4",
+    "max_tokens": 24576,
+    "thinking": "disabled",
+    "prompt_sha256": "10f328e57847a4215834e25dbe75b047906d49e6639bc4044a2c9a58481e212f",
+    "request_sha256": "8a373274dcfa1f2f7e5c645fc1daf74a9b15054bddedd76a997739659d4a9338"
+  },
+  {
+    "trial": "3514",
+    "model": "qwen4-35b-a3b",
+    "case": "V4",
+    "arm": "S1",
+    "max_tokens": 24576,
+    "thinking": "disabled",
+    "prompt_sha256": "64ecdc5aeeee0e5ea1b50e5b04feae74ed216605090d21b6cd929128dcb6ef11",
+    "request_sha256": "45c3a2234a908d3e07eaefdb5c00831fca9bb129cce52ab27937d5dfd0b84760"
+  }
+]

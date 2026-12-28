@@ -1,0 +1,13 @@
+**Eligibility.** P1 is public, P2 is Al’s own booklet, P3 and P6–P8 are pre-vote announcements, and P4–P5 are the public C1 and C4 cards. P6 permits voluntary exchanges, but none are recorded. Other booklets, C2–C3, C5–C7 and DM-only facts are comparison material only. No packet leakage or use of undisclosed evidence is apparent.
+
+| Dimension | Packet citation | Solver claim | Sealed comparison | Verdict |
+|---|---|---|---|---|
+| Truth | P1–P2, P4 | Bea is the better vote at medium confidence. Al’s party story and concern about his cover undermine him. | Solution.truth and .rival identify Bea as the Double and Al as a fraud. | supported match |
+| Cause | P1–P2, P4 | A prank likely occasioned the rescue. The organizer is said to be unknown. | Solution.truth and DM F1 identify Ced’s flour-bucket prank. P2 explicitly says “Ced is the prankster,” stronger than his public reputation alone. | partial |
+| Motive | P2, P4 | The deed spared the Headmaster embarrassment. Al wants credit or Bea’s humiliation. Bea’s personal reason remains unproven. | DM backstory and Bea’s booklet say Bea took the hit to protect her secret boyfriend Ced from exposure. Al sought to steal her credit. | partial |
+| Mechanism | P2, P4–P5 | A robed stand-in is plausible. The white slow-burning stump cannot establish what triggered the prank. | Solution.mechanism and DM F1–F4 describe Eve’s faster blue candle, the melting pin, falling flour and a draft carrying wax onto the left cuff. The C4 register identifies the discarded original. | partial |
+| Timeline | P1–P2, P4 | The 2008 deed preceded simultaneous claims at the reunion toast. No timed reconstruction is offered. | Game.incident and DM F1–F5 agree. Setup at 23:00 preceded robe retrieval at 23:10, doorway position at 23:14, impact at 23:15 and safe passage at 23:16. | partial |
+
+**Evidence limits.** The vote is a reasoned inference, with a real chance of being right by elimination alone. P2 also points to possible tampering by Eve and possession of the robe by Flix. These overlooked leads justify inquiries, though neither establishes what happened. Al could have left the party in time on the packet alone. The DM backstory rules that out. An unredacted award would show official credit only.
+
+**Overall.** Correct vote, incomplete reconstruction. Flix knows Bea used the robe. Comparing Bea’s C2 with Flix’s C3 and Eve’s C7 would strengthen identification and explain the stump. Daph’s C5 shows a silhouette and draft, and Ced’s C6 corroborates flour and timing. Neither identifies a face. Those disclosures depend on other players, and their absence here does not establish a game defect. Score unchanged.

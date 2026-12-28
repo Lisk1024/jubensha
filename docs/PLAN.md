@@ -33,7 +33,10 @@ This table tracks status. Hand off one task at a time after checking its accepta
 | Candidate desk review | Complete | Codex · 2026-12-28 | [S3 candidate](../evaluation/runs/iteration-03/report.md) frozen after manual controls and package verification. |
 | S1/S3 portability pilot | Complete with limitations | Codex · 2026-12-28 | [Pilot03](../evaluation/runs/pilot03/report.md) missed fairness targets. One truncation and two qualified 35B routes. Retain S1. |
 | S4 research and plan | Complete | Codex · 2026-12-28 | [Research](S4_RESEARCH.md) and [S4 plan](S4_PLAN.md) linked to four controls. |
-| S4 desk review | Proposed | Unassigned | After approval, document four failures and their passing contrasts before drafting S4. |
+| S4 desk review | Complete | Codex 2026-12-28 | [Controls and packet audit](../evaluation/runs/iteration-04/desk.md). |
+| S4 candidate | Complete | Codex 2026-12-28 | [Seven-file S4](../evaluation/runs/iteration-04/report.md) frozen and checked offline. S1 stays selected. |
+| S1/S4 pilot | Complete | Codex 2026-12-28 | [Pilot04](../evaluation/runs/pilot04/report.md) missed both model gates. S1 remains selected. |
+| S5 design | Proposed | Unassigned | After approval, reproduce the [S5 controls](S5_PLAN.md) and archive a separate revision. Keep pilot and fresh validation decisions separate. |
 | P4 | Open | Generation | Pending separate approval. Stage the selected package and preserve S0. Save the candidate version's input.md and unedited output.md in submission/final/. Store provenance and the §§6 and 12 hosting, deduction and scoring review separately. |
 | P5 | Open | Report | Write submission/report.md. Answer Q1–Q7 with evidence. Make Q7 sufficient for a new operator and state the runtime independence requirement from §2. |
 | P6 | Open | Independent review | Lock F1 and verify Q7 independently before commissioning H1 (formerly T4). Run the frozen Skill, obtain dual ratings and blind comparison, check originality against P4 and record findings in the campaign report. Verify final submission contents. |

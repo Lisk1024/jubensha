@@ -1,0 +1,15 @@
+**Packet eligibility.** Eligible for Elara by the ballot. P1–P2 are public, P3 is her booklet, P6 her initial C3, and P4–P5, P8, P10, P13 and P15–P17 are SAY-01 through SAY-08. P7/C5, P9/C2, P11/C1, P12/C4 and P14/C6 become public by minutes 15, 25, 30, 35 and 40 respectively (B, Evidence Register and Running Order, D). The conflicting C4 holder assignments do not affect that deadline. No unauthorized material appears. P3’s win condition explicitly gives away shared presence, ratio error and location error. This is an authorized clue that limits the test of independent deduction.
+
+| Dimension | Packet citation | Locked claim | Sealed solution citation | Verdict |
+|---|---|---|---|---|
+| Truth | P3, P6, P11, P14 | Both claimants were in former 4B, now mid-corridor 4C. The citation is wrong and Elara concealed names. | E, Answer and Reconstruction 4 | supported match |
+| Cause | P6, P12 | Trial 7 records 2:1 and a ratio error caused the flare. Responsibility remains open. | E, Answer and Reconstruction 1 attributes 2:1 instead of 1:2 to Julian. | partial |
+| Motive | P1, P3, P12, P14 | Elara protected students and school. The solver gives no motive for undertaking the trial. | E, Answer confirms student protection. Reconstruction 1 gives academic ambition and competition prestige for the trial. | insufficient evidence |
+| Mechanism | P6, P9, P12 | The window was vented and sink water applied. Individual actions and candle function are unresolved. | E, Answer and Reconstruction 2 identify vapour ignition, Cora venting and Julian dousing. | partial |
+| Timeline | P6, P7, P9 | Volatility at 23:17, unidentified runner at 23:20, contained by 23:22, roughly twenty minutes of candle burn. | E, Reconstruction 2–3 agrees on the sighting, endpoint and burn, adding 23:15 setup, ignition at 23:17 and four minutes of response from 23:18. | partial |
+
+**Evidence limits.** No lucky attribution or reliance on another player’s private disclosures appears. P6 explicitly identifies double displacement, omitted from the finding. P9 expressly excludes a 60-minute burn, a stronger point than reporting duration alone. Neither the packet nor Julian’s booklet states the hour-long candle-dependent alibi invoked in E. P6 defeats sole presence. Neither card excludes one participant doing all the rescuing after the other left. P7’s coat, hair and build lack an identifying comparison. P12 counts two witnesses without allocating work.
+
+P16 permits a direct question. Julian and Cora could supply the missing attribution and division of labor (C, their booklets), subject to their permitted lies and the final truth rule. The intended 1:2 and competition motive lack explicit support even in those booklets. The candle has no fixed start in the packet, so the solver appropriately avoids fitting its entire burn inside E’s ten-minute event window.
+
+**Overall.** The core factual finding is sound. Both is a defensible vote under B, Acceptable Findings, which also allows rescission. Shared rescue remains an inference. The gaps in this packet alone do not establish a game defect. Score unchanged.

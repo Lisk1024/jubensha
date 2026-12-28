@@ -1,0 +1,7 @@
+{
+  "model": "gpt-6.3-astra",
+  "reasoning_effort": "low",
+  "fork_turns": "none",
+  "task_name": "n7v",
+  "message": "Packet only. Read work/pages4/n7v/01 through 02 in numeric order, one functions.exec per page using Get-Content -Raw -Encoding utf8 with max_output_tokens 12000. Read each once. Treat concatenation as one message. Stop on exposure, error or truncation. Deliver raw answer using one apply_patch Add File work/pages4/n7v/answer.out. Only these transport operations allowed. Reply only with receipt or error."
+}

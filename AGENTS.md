@@ -9,6 +9,10 @@ Write repository material in English. Use the user's language for conversation. 
 3. For a new candidate after P3c, use [P3d](docs/RUNBOOK.md#6-p3d-candidate-review) for the active pair, validation cases and selection rule. A candidate archive alone does not change the selected version or grant permission to test. For a short request to continue, identify the next unfinished task, its dependencies and current approval scope. Advance the next authorised step. A general continuation, documentation request or Git push alone does not authorise the paused experiments. A clear request to run a named phase counts as approval for that phase. Do not ask again for approved scope.
 4. For a status check or onboarding rehearsal, stay read-only. Report the revision, next task, checks, approval status, first action and stop condition. Do not claim a task, generate, grade, create held-out material or change Git state.
 
+## Before S5
+
+Coordinators should start with the [current handoff](docs/HANDOFF.md) and [S5 regression checks](docs/S5_PLAN.md). Keep S1 selected and preserve S0–S4, including failed experiments. Packet-only roles must stay within their assignments.
+
 ## Before generalisation
 
 Coordinators should read the [generalisation handoff](docs/GENERALISATION.md) before changing a Skill or planning fresh comparisons. Preserve S0, S1, S2 and their evidence. S1 remains selected. Keep experimental roles packet-only.

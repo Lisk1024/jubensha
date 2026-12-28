@@ -1,5 +1,9 @@
 # Jubensha
 
+**[S1](evaluation/runs/iteration-01/S1/jubensha/SKILL.md) remains the official candidate.** [Pilot04 results](evaluation/runs/pilot04/report.md) · [S5 handoff](docs/S5_PLAN.md)
+
+[S4 candidate and offline checks](evaluation/runs/iteration-04/report.md) · [Desk controls](evaluation/runs/iteration-04/desk.md). Paired testing complete.
+
 [Research notes](docs/S4_RESEARCH.md) and [S4 iteration plan](docs/S4_PLAN.md)
 
 [Pilot03](evaluation/runs/pilot03/report.md) · Keep S1. All four S3 games scored zero for fairness. Eight ratings and four blind reviews archived. One truncated baseline and two 35B packet limitations.
