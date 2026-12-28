@@ -1,5 +1,17 @@
 # Change log
 
+## 2026-12-28 · Archive S5 and Pilot05 results
+
+- [S1 versus S5](evaluation/runs/pilot05/report.md) averaged 19 versus 19 on 27B and 17 versus 19 on 35B. Both failed reliability gates. Retain S1.
+
+## 2026-12-28 · Pilot05 registration
+
+- Froze [eight Qwen requests](evaluation/runs/pilot05/campaign.md) and tested the runner offline. Waiting for private provider access. No live results.
+
+## 2026-12-28 · S5 design and offline checks
+
+- Archived [S5](evaluation/runs/iteration-05/report.md) from S1 with a failure worksheet, exact diff, packet checks and reference tally. S1 remains selected. No model trials.
+
 ## 2026-12-28 · Publish S4 and Pilot04, retain S1
 
 - Archived the [S4 package](evaluation/runs/iteration-04/report.md), [eight Qwen games and 240 item ratings](evaluation/runs/pilot04/report.md), blind packets, findings, comparisons and failed-attempt records. User approved publication after local review.

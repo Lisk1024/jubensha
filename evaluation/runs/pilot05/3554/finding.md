@@ -1,0 +1,9 @@
+## Room 14 finding
+
+**I would vote for Margaret Vell (high confidence).** She recalls dragging a collapsed student through smoke and burning both forearms (P6). Cote’s report identifies Vell as the rescuer and records burns to her and smoke inhalation in a male student (P5). That risk to herself meets the citation for immediate, selfless action (P4). The notice and certificate confirm her award (P4, P8), though both involve Cote and offer no independent eyewitness account.
+
+**The fire probably began with a candle near papers (medium confidence). Whoever lit it remains unknown.** Cote found charred material resembling exam papers on the north sill and melted wax below (P5). A.D. had documented access, not proven presence. The key log records a 16:00 checkout for private study, but its return date conflicts with the footnote (P7). Nothing identifies A.D. as the person Cote saw fleeing west around 20:42 (P5).
+
+**Likely sequence (medium confidence).** During the reported 20:35–20:50 incident, Vell heard raised voices, smelled smoke, took the corridor extinguisher, entered Room 14, pulled the student out and alerted staff (P5–P6). The fire was contained before the brigade arrived (P5). The runner’s departure cannot be placed precisely against the rescue. Vell later heard the student was Kenji T., though her booklet also describes a same-night journal naming him (P6). His identity needs confirmation.
+
+**Strongest rival (low confidence).** Someone may have deliberately burned exam papers during a dispute. Voices, apparent exam papers and a fleeing figure make that worth testing (P5–P6), but no evidence establishes the argument’s subject, deliberate ignition or a motive. An eyewitness to ignition and confirmation of what burned would help distinguish that account from an accident. Two guests claim the rescue (P2–P3), but the rival’s account is absent. The rescued student’s testimony could independently settle who pulled him out.

@@ -1,0 +1,34 @@
+--- S1/jubensha/SKILL.md
++++ S5/jubensha/SKILL.md
+@@ -40 +40 @@
+-4. Use the clue guide and evidence matrix to connect every indispensable inference to material available before commitment. Draft actual handouts. Reconcile competing accounts and prevent dependence on a confession.
++4. Draft the exact player cards first. Use the clue guide and evidence matrix to solve every question from guaranteed text alone on each binding route. Delete all voluntary disclosures together. If a rival still fits, repair the event or the delivered clue before writing the key.
+@@ -54 +54 @@
+-- **Public script.** Give separate blocks labelled SAY with unique numbers. Include setup, player rules, staged prompts, accusations, defence, final questions, ballot procedure, thresholds and tie or silence rules. Give no preferred answer, private success test or hidden explanation in these blocks.
++- **Public script.** Give separate blocks labelled SAY with unique numbers. Include setup, player rules, staged prompts, accusations, defence, final questions, ballot procedure, thresholds and tie or silence rules. Use matching Q numbers on spoken questions, answer fields and key. Collect findings separately from the outcome vote. Give no preferred answer, private success test or hidden explanation in these blocks.
+--- S1/jubensha/assets/evidence-matrix.md
++++ S5/jubensha/assets/evidence-matrix.md
+@@ -9 +9,5 @@
+-For each final question connect the answer key to the cards, the decisive observation and the alternative it excludes. Only the question belongs in a SAY block.
++In the private key give one compact line per required claim.
++
++Q number and minimum claim | card and exact distinguishing words | who receives them and when | established rule and rival contradicted
++
++Check the quoted words against the actual player copy. A label, deadline or DM interpretation supplies no missing observation. Put the question alone in the public script.
+--- S1/jubensha/references/clue-design.md
++++ S5/jubensha/references/clue-design.md
+@@ -9 +9 @@
+-Build one reachable route containing the necessary evidence together. For each alternate branch with a binding decision, check the same question again. If an observation cannot support the requested level of precision, improve the evidence or relax the answer key consistently. Do not demand unobservable details.
++Build one reachable route containing the necessary evidence together. For each alternate branch with a binding decision, check the same question again. Separate access, possession, presence, action and intent. Trace the object to the moment of use. Test a lone actor with a witness, a handoff, remote help, earlier preparation and an accident wherever plausible. Remove the decisive observation. The rival should return unless another independent clue also rules it out. Preserve the depth of the public question by redesigning weak events and their evidence.
+--- S1/jubensha/references/consistency-checklist.md
++++ S5/jubensha/references/consistency-checklist.md
+@@ -4,2 +4,2 @@
+-2. **Time and place.** Replay each fact in order. Follow people and physical evidence through the locations. Check durations, access, clocks, sight lines and any transfer against the cards and reveal.
+-3. **Knowledge.** For every factual assertion in a booklet, including the opening biography, ask how that person acquired it by that time. Compare both sides of every relationship with the DM map. Knowing a person well does not establish their private ambitions. Trace hearsay to a speaker and occasion. If access is missing, recast the claim as a suspicion supported by an observable cue, supply a credible earlier source consistently or remove it. Mark deliberate lies separately from sincere mistakes. Verify no role starts with all the answers.
++2. **Time and place.** Replay each fact in order. Follow people and physical evidence through the locations. Allow travel and handling from each last sighting, including staff. Check sight lines. Date the event, original and every copy separately. Track custody and what survives each edit.
++3. **Knowledge.** For every factual assertion in a booklet, including the opening biography, ask how that person acquired it by that time. Compare both sides of every relationship with the DM map. Knowing a person well does not establish their private ambitions. Trace hearsay to a speaker and occasion. If access is missing, recast the claim as a suspicion supported by an observable cue, supply a credible earlier source consistently or remove it. Mark deliberate lies separately from sincere mistakes. Read each booklet with its starting cards, goals and suggested questions. Keep unknowns in B. Remove hints that presuppose hidden actors or deeds. Leave each seat a necessary fact to discover later.
+@@ -7,2 +7,2 @@
+-5. **Fair inference.** Reconstruct the whole answer with only the material legally available before decisions. Repeat with each player withholding voluntary information in turn. Check that every crucial premise survives and every major clue is explained. Try the strongest rival account. If two solutions survive, add a reachable distinguishing observation and update the matrix and reveal.
+-6. **Rulings.** Play through two legal choices ending differently. Apply the rules to a tie, silence and an incorrect finding. Score every role on both paths. Compare the exact private win conditions with the DM tests. No branch changes the facts.
++5. **Fair inference.** Reconstruct the whole answer with only the material legally available before decisions. Withhold every optional trade, admission and request together. Count only actual released text. Give essential private evidence a compulsory public substitute before the first binding answer. Check that every crucial premise survives and every major clue is explained. Try the strongest rival account. If two solutions survive, add a reachable distinguishing observation and update the matrix and reveal.
++6. **Rulings.** Play through two legal choices ending differently. Score each numbered finding independently for correct, wrong, split or missing answers. Count only complete answers per seat. Require more than half of all seats for agreement. Record no agreement as unresolved. Resolve every outcome without a majority, including unequal pluralities, ties, silence and abstentions, by one named fallback. Score every role on both paths. Compare the exact private win conditions with the DM tests. No branch changes the facts.

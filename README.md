@@ -1,6 +1,6 @@
 # Jubensha
 
-**[S1](evaluation/runs/iteration-01/S1/jubensha/SKILL.md) remains the official candidate.** [Pilot04 results](evaluation/runs/pilot04/report.md) · [S5 handoff](docs/S5_PLAN.md)
+**[S1](evaluation/runs/iteration-01/S1/jubensha/SKILL.md) remains the official candidate.** [Pilot04 results](evaluation/runs/pilot04/report.md) · [Pilot05 results](evaluation/runs/pilot05/report.md) · [S5 plan](docs/S5_PLAN.md) · [S5 candidate and offline checks](evaluation/runs/iteration-05/report.md)
 
 [S4 candidate and offline checks](evaluation/runs/iteration-04/report.md) · [Desk controls](evaluation/runs/iteration-04/desk.md). Paired testing complete.
 

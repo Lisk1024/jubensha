@@ -1,6 +1,12 @@
 # Current handoff
 
-## 2026-12-28 · S4 and Pilot04 publication
+## 2026-12-28 · Pilot05 complete
+
+**Keep S1.** [S5 design](../evaluation/runs/iteration-05/report.md) and [Pilot05 review](../evaluation/runs/pilot05/report.md) are archived. Eight games, 240 accepted rows, four qualified first-seat tests and four comparisons. [Campaign exceptions](../evaluation/runs/pilot05/campaign.md) include a replacement review and syntax transcription. Verify with `python3 -B evaluation/runs/iteration-05/verify.py` and `python3 -B evaluation/runs/pilot05/verify.py`. S5 tied three pairs and gained four points on 35B V4. All games have critical issues.
+
+Stop before further experiments or P4. If another design is approved, first reproduce the 2754 helper alternative and the 3554 missing ignition evidence. Keep V3/V4 for regression only, H1 unseen and S0 recoverable. Preserve the 20% stop threshold in both windows.
+
+## Earlier S4 and Pilot04 publication
 
 **S1 is the official candidate.** Preserve the [S1 package](../evaluation/runs/iteration-01/S1.sha256) and [selection evidence](../evaluation/runs/validation-02/report.md). The user approved publication of S4 and Pilot04 and requested [S5 guidance](S5_PLAN.md). No S5 generation, selection or submission change was requested. The S0 submission path remains available for replay.
 
@@ -18,7 +24,5 @@ python -B -X utf8 evaluation/runs/pilot04/verify.py
 ```
 
 Expect a 12,827-byte S4 bundle, two pages per generator request, eight games, eight 30-row ratings and 16 successful review roles including four solves and four comparisons. No model access needed.
-
-**Next action after S5 design approval:** reproduce 2743 Q2 using the literal pre-vote cards with all optional disclosures removed. Document the surviving Hale explanation and a passing contrast. Continue through the [S5 worksheet requirements](S5_PLAN.md) before drafting. Stop before unapproved sampling. Keep the current 20% remaining Codex stop threshold for either usage window. Do not reuse V3/V4 as fresh validation.
 
 [Project plan](PLAN.md) · [Generalisation](GENERALISATION.md) · [Earlier handoff](https://github.com/Lisk1024/jubensha/blob/3542bc6b057281c5b4b23b8e400891219dfcda13/docs/HANDOFF.md)
