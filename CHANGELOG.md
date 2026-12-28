@@ -1,5 +1,9 @@
 # Change log
 
+## 2026-12-28 · S4 planning
+
+[Research notes](docs/S4_RESEARCH.md) and [S4 iteration plan](docs/S4_PLAN.md) connect seven papers and three codebases to the four S3 failures. Keep S1. After design approval, run the desk checks before drafting a separate candidate. Testing and selection remain pending.
+
 ## 2026-12-28 · S1/S3 portability pilot
 
 [Pilot03](evaluation/runs/pilot03/report.md) · Keep S1. All four S3 games scored zero for fairness. Eight ratings and four blind reviews archived. One truncated baseline and two 35B packet limitations. Before further approved work, check rival access and private card possession. No new sampling authorised.

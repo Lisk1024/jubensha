@@ -1,5 +1,7 @@
 # Skill design precedents
 
+[Research notes](S4_RESEARCH.md) and [S4 iteration plan](S4_PLAN.md)
+
 The [GitHub search for jubensha skill](https://github.com/search?q=jubensha+skill&type=repositories) surfaced two comparable projects. This review covers published text only. We have neither run these Skills nor checked their grades.
 
 | Source | Observation | Decision for this project |

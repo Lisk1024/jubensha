@@ -1,6 +1,8 @@
 # Jubensha
 
-[Pilot03](evaluation/runs/pilot03/report.md) · Keep S1. All four S3 games scored zero for fairness. Eight ratings and four blind reviews archived. One truncated baseline and two 35B packet limitations. Before further approved work, check rival access and private card possession. No new sampling authorised.
+[Research notes](docs/S4_RESEARCH.md) and [S4 iteration plan](docs/S4_PLAN.md)
+
+[Pilot03](evaluation/runs/pilot03/report.md) · Keep S1. All four S3 games scored zero for fairness. Eight ratings and four blind reviews archived. One truncated baseline and two 35B packet limitations.
 
 [S3 candidate](evaluation/runs/iteration-03/report.md) · S1 remains selected. S3 missed the portability targets.
 
