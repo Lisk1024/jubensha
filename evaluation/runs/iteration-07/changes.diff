@@ -1,0 +1,80 @@
+--- S1
++++ S7
+@@ -39,4 +39,4 @@
+-2. Fill the timeline template. Lock what actually happened before writing any conflicting accounts. Use stable fact IDs. Check feasible movement and custody.
+-3. Apply the character template once per player. Build a private knowledge record from observations, conversations and documents, including personal history beyond the incident. Separate inference from certainty. Give each person a reason to seek someone else out.
+-4. Use the clue guide and evidence matrix to connect every indispensable inference to material available before commitment. Draft actual handouts. Reconcile competing accounts and prevent dependence on a confession.
+-5. Set release order and the consequential decision. Give at least two reachable endings with different consequences. Keep accuracy, group action and each person's success separately decidable.
++2. Build one timeline of four to six consequential events. Use it for A–E. Check each transition before adding the next event. Derive every retelling from the same fact IDs.
++3. Derive each booklet from the character template and witnessed facts. Keep actions distinct from excuses.
++4. Draft the actual handouts before the key. Use the clue guide and evidence matrix to test each answer against a rival.
++5. Schedule guaranteed evidence before commitment. Vote separately on findings and consequences. Provide two reachable endings and individual success tests.
+@@ -85 +85 @@
+-# Clue design
++# Test the answer before expanding the story
+@@ -87 +87 @@
+-Begin with the claim a fair judge would accept. For each part of the answer ask what an honest sceptic would still dispute. Give that player an observable way to distinguish the best rival account. Explain any specialised rule within the fiction before it is needed.
++For each binding question write the intended account and the strongest rival that changes the answer. Give the rival the same access. Try earlier action, help, substitution and accident. What would players observe differently? Distinguish holding from using and action from intent.
+@@ -89 +89 @@
+-Use sources that would actually exist here. A witness can report what they saw from a stated position. A record may establish an action without proving motive. Distinguish a plan from its execution. For motive, include a reason to prefer the intended explanation to an equally plausible alternative. Avoid relying on omnipresent surveillance or an unverified claim of completeness.
++Put identification and the distinguishing observation on guaranteed public cards before the vote. Establish any specialised rule in play. Let early trading matter. A later observation should change an earlier reading. Give every misleading lead a reachable correction.
+@@ -91 +91 @@
+-Let players trade useful information while it matters. A later clue should change the meaning of an earlier one. Make red herrings compatible with the true sequence and challengeable. Supply an unconditional, timed alternative to each essential voluntary disclosure. The substitute can be independent evidence. Avoid handing the table a completed deduction.
++On each route remove all optional speech, searches and trades together. Solve from the remaining public text. For each plausible rival, name a condition it needs and quote the words that contradict that condition. Check the strongest rival even if the culprit confesses. Remove the distinguishing observation, record which accounts fit, then restore it and record again in the private key. If the rival stays excluded without it, name the independent proof. An unknown fact excludes nobody.
+@@ -93 +93 @@
+-Build one reachable route containing the necessary evidence together. For each alternate branch with a binding decision, check the same question again. If an observation cannot support the requested level of precision, improve the evidence or relax the answer key consistently. Do not demand unobservable details.
++If both fit, change the event or observation. If neither fits, repair the facts. Retest until only one core answer survives and each required detail follows. Keep question depth intact.
+@@ -100,2 +100,2 @@
+-2. **Time and place.** Replay each fact in order. Follow people and physical evidence through the locations. Check durations, access, clocks, sight lines and any transfer against the cards and reveal.
+-3. **Knowledge.** For every factual assertion in a booklet, including the opening biography, ask how that person acquired it by that time. Compare both sides of every relationship with the DM map. Knowing a person well does not establish their private ambitions. Trace hearsay to a speaker and occasion. If access is missing, recast the claim as a suspicion supported by an observable cue, supply a credible earlier source consistently or remove it. Mark deliberate lies separately from sincere mistakes. Verify no role starts with all the answers.
++2. **Continuity.** Trace each actor and object through the timeline. Match dates, routes, custody and witness positions across A–E, including prior events and staff.
++3. **Knowledge.** Trace each memory, relationship, opening question and goal to a timely source. Check both sides. Mark lies and mistakes in B. No seat starts with all answers.
+@@ -103,2 +103,2 @@
+-5. **Fair inference.** Reconstruct the whole answer with only the material legally available before decisions. Repeat with each player withholding voluntary information in turn. Check that every crucial premise survives and every major clue is explained. Try the strongest rival account. If two solutions survive, add a reachable distinguishing observation and update the matrix and reveal.
+-6. **Rulings.** Play through two legal choices ending differently. Apply the rules to a tie, silence and an incorrect finding. Score every role on both paths. Compare the exact private win conditions with the DM tests. No branch changes the facts.
++5. **Proof.** Repeat the clue guide test using the finished public words on every binding route. Check each major clue and rival against E.
++6. **Rulings.** Test correct, wrong, split and silent ballots. Apply the named default when no outcome wins. Tally each finding against the key regardless of popularity. Announce disagreement if no answer wins. Score everyone on two distinct paths. Match booklet tests to B.
+@@ -110 +110 @@
+-# Fact register for B
++# Event record for B
+@@ -112 +112 @@
+-Fixed answer • responsible party or force • underlying reason • method • place and access rules.
++Fix the actor, cause, motive, method and access rules. Use four to six rows. Include earlier sources and staff movements where relevant.
+@@ -114 +114 @@
+-| Fact | Local time or interval | Place and participants | Action and custody change | Direct observers and limits |
++| ID and time window | Actor and route from → to | Action | Object and access before → after | Observer, vantage and source |
+@@ -118 +118 @@
+-Use one row per consequential event. Define relative times or clock offsets where needed. Include prior events that establish private knowledge.
++Carry each end state forward. Account for preparation, travel and return within the gap. Check dimensions, clock offsets, lock side and sight lines. Reject impossible moves. Track the last verified object state through actual use. Simplify the event if necessary. Keep the request's timing and these facts fixed as you write.
+@@ -124 +124 @@
+-In B, fill one compact row per role. Anchor relationship claims as well as incident claims. Use a named source and occasion or a fact ID with a matching witness. Record absence of knowledge when it matters.
++In B use one row per seat. Source biography and relationships too.
+@@ -126 +126 @@
+-| Role and position | Known fact → source and time | Inference → observed cue | Secret or authorised lie and motive | Still unknown | Success test |
++| Role | Own acts and witnessed facts with time and source | Inference and cue | Secret, lie or error and reason | Unknown | Success test |
+@@ -130 +130 @@
+-For each private C booklet write these elements as a playable voice.
++Write C in second person. Give a name, background, public role and concrete tie. Derive memory from your actions, vantage and what others told you by then. Keep your own act in memory. Label a permitted cover story separately. Explain any honest mistake. Withhold later discoveries.
+@@ -132,7 +132 @@
+-- Name, public role, background and concrete tie to someone else.
+-- What you remember, where you were, what you were told and by whom. Distinguish what you only suspect.
+-- What you would rather hide and why. Specify any permitted false claim.
+-- What you can trade, the first question you will ask a named person and a choice that affects someone else.
+-- Exact observable personal success test in player language.
+-
+-Keep the source of a belief clear without copying DM-only IDs or interpretations into a booklet.
++Give each seat a secret, reason to hide it, trade, opening question for a named person, consequential unknown, meaningful choice affecting another and observable personal success test. Omit DM IDs and deductions.
+@@ -142 +136 @@
+-# Clue register for B
++# Evidence register for B
+@@ -144 +138 @@
+-| Card | Round, release and recipient | Observation and reliability | Supported or challenged fact IDs and limits | Guaranteed fallback and timing |
++| Card | Round, trigger and audience | Observation, source and reliability | Fact IDs and limits | Guaranteed release and time |
+@@ -148,3 +142 @@
+-Fill one row per card. For an automatic public release, specify the release itself. For a voluntary release, specify the alternate route if essential.
+-
+-For each final question connect the answer key to the cards, the decisive observation and the alternative it excludes. Only the question belongs in a SAY block.
++Use one row per card. Match the running order and D. Distinguish opening possession from public release. Schedule a public substitute for essential private facts.
+@@ -152 +144 @@
+-For D use a neutral card ID, detachable delivery line and complete player-facing evidence text.
++For each finding in the private key cite card IDs, decisive words and surviving accounts with and without that observation. Speak only the question. Give D a neutral ID, detachable delivery label and full in-world text.

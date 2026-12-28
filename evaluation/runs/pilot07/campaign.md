@@ -1,0 +1,12 @@
+# Pilot07 · Stage A registration
+
+2026-12-28 UTC. The user requested the S7 dual-model initial pilot. Follow [Stage A](../../../docs/S7_PLAN.md), R1 scoring and [automatic delivery](../../../docs/DELIVERY.md). No repeated draws, ablations, P4, H1 or baseline selection. S1 remains selected. Starting checkout f3013a4 plus the local S7 snapshot identified by F0 hashes.
+
+## Frozen design
+
+- Use the configured Beijing endpoint from the cloud pilots. Keep endpoint credentials, settings and raw responses local. The [manifest](requests.json) pins all eight payloads. Start 27B then 35B. Within each model, V3 S1, V3 S7, V4 S7, V4 S1. One user message per call and no continuation. Qwen3.6-27B default thinking, cap 8192. Qwen4-35B-A3B thinking disabled, cap 24576. Provider sampling defaults.
+- Budget eight generations (131,072 requested output tokens in aggregate plus inputs), eight grades, four V4 solves and four separate comparisons. Actual billing, reasoning token accounting, retention and exact parameter counts unverified. Stop on provider error or drift, preserve attempts, never resend a started cell. Include truncations at earned scores. Keep incomplete evidence pending.
+- Verify both Codex windows before launch. Stop at or below 20% remaining in either. The cloud CLI returned HTTP 403 twice when reading usage. Check current user guidance before dispatch.
+- After the full generation block, dispatch anonymous grades in order 2774, 3513, 3573, 2714, 3514, 2773, 2713, 3574. Fresh gpt-6.3-astra low, no inherited context, default tier. Model availability checked. Keep packet and output digests. Preserve raw ratings, document any separate format-only transcription and validate 30 rows per game.
+- V4 first listed seat. Use public opening, own booklet and legally received evidence up to the first binding finding. Include private possessions independently of public release. Remove optional trades and disclosures. Use the first mandatory choice. Check audience, order and stage directions separately. Lock route and finding before comparison. Flag ambiguity or leaks. No changes to rubric scores from blind checks.
+- Report paired differences by model, length, termination, critical deductions, unsupported claims, alternate accounts, continuity, leaks, question depth, B5 and outcome rules. Require B3 ≥6 and B4 ≥4 on every S7 game, both means improved within each model, one provable core answer per route and no critical deductions, unsupported claims, leaks or broken transitions. Passing permits only a separate fresh P3d review.

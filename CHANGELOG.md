@@ -1,5 +1,15 @@
 # Change log
 
+## 2026-12-28 · Completed [Pilot07](evaluation/runs/pilot07/report.md)
+
+After the user allowed this round without quota visibility, all eight frozen requests returned normally. Archived independent ratings and four first-seat solves with comparisons. S7 lost three pairs and won one. All games retained a rival explanation. Keep S1. No later stage started.
+
+## 2026-12-28 · S7 offline design complete
+
+[S7 candidate](evaluation/runs/iteration-07/report.md) · [Repeatability and ablation plan](docs/S7_PLAN.md) · [Pilot06 evidence](evaluation/runs/pilot06/report.md)
+
+Keep S1 selected. S7 passed offline checks only. No new samples or submission changes.
+
 2026-12-28 | [Pilot06](evaluation/runs/pilot06/report.md) exploratory review complete. Retain S1. [S7 proposal](docs/S7_PLAN.md) pending approval. No P4 or H1 change.
 
 ## 2026-12-28 · Archive S5 and Pilot05 results

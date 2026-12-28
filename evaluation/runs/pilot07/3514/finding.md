@@ -1,0 +1,9 @@
+## The Last Toast
+
+1. **Owen Patch most likely intervened physically (medium confidence).** At about 21:20 on 14 December 2013, he told Solberg he had stopped Felix burning something [P5]. Vane recorded his account of a struggle [P19]. A February photograph suggests a lit candle fell near the desk, but cannot date the fall or identify who caused it [P13].
+2. **The papers were probably Felix Marsh’s handwritten confession to assaulting Callum Ward (high confidence in identification, medium in intent).** Patch showed Vane the unburnt confession the next morning [P3]. Concealing responsibility for the 2012 rowing incident is a plausible motive. Thorne saw Felix shove Callum into the water [P15]. The case was already closed, however, despite the draft’s reference to an active matter [P19, P9].
+3. **Vane could not decide whom to credit (high confidence).** After Felix denied intent that afternoon and Vane recommended quiet withdrawal [P19], she drafted the award in January 2014. She deliberately omitted the name while trustees debated whether preserving evidence merited recognition [P3, P9]. Felix left in March [P3].
+
+**Strongest rival.** Felix may have been handling papers by candlelight without intending to destroy them. His revision-notes account conflicts with Vane’s recollection, but her file note says she could not verify the papers [P3, P19]. Solberg heard only Patch’s report and could not see inside from the stairs [P5, P17]. An independent eyewitness or the original papers with a documented chain of custody would help resolve these doubts. The sealed envelope photograph establishes neither contents nor delivery [P23].
+
+**Vote.** Recognise Patch for preserving the papers, with sole credit provisional. The evidence does not establish deliberate destruction or identify the competing claimant’s contribution [P1, P19].

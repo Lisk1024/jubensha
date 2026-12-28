@@ -1,8 +1,10 @@
 # Current handoff
 
-2026-12-28 | [Pilot06](../evaluation/runs/pilot06/report.md) exploratory review complete. Retain S1. [S7 proposal](../docs/S7_PLAN.md) pending approval. No P4 or H1 change.
+## 2026-12-28 · Pilot07 complete
 
-Next: reproduce the four S6 counterexamples before any new design. Earlier handoff follows.
+Keep S1. [S7](../evaluation/runs/iteration-07/report.md) failed [Stage A](../evaluation/runs/pilot07/report.md). Eight normal returns, 240 scored rows and four qualified blind comparisons. [Exceptions](../evaluation/runs/pilot07/events.md) cover quota visibility, two rating format issues and disputed C4 delivery. Verify with `python3 -B evaluation/runs/pilot07/verify.py`. Do not resend any cells.
+
+Stop here. [Stage B](S7_PLAN.md) requires separate approval and registration. The quota visibility exception expired with Stage A. Check both windows before any new generation and stop at or below 20% remaining in either. Keep H1 unseen and P4 paused.
 
 ## 2026-12-28 · Pilot05 complete
 
