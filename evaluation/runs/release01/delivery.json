@@ -1,0 +1,102 @@
+{
+  "k92": {
+    "prepared": "2026-12-29T12:38:56.560791+00:00",
+    "delivery": "2026-12-29T12:42:27.964759+00:00",
+    "raw": "k92/output.md",
+    "packet_sha256": "2346267a8142b286d652c96a88ae7722748f00a48074a5877db83d6844b9447d",
+    "answer_sha256": "28dbd9a844bde139b186d895cc226bc85b760b72f4df7785d3b69f95cb511c1b",
+    "model": "gpt-6.3-astra",
+    "fork_turns": "none",
+    "reasoning_effort": "low"
+  },
+  "m47": {
+    "prepared": "2026-12-29T12:42:44.189196+00:00",
+    "delivery": "2026-12-29T12:43:23.407768+00:00",
+    "raw": "m47/answer.md",
+    "packet_sha256": "31ca479edb1e959782cc6fed03eef3e1f94a0f5139bd59fa7c497397f8dfbc0a",
+    "answer_sha256": "d14bf10ba7cbbc9bad2e09ca787412b3c928c65fe2769334e064147a832a420d",
+    "model": "gpt-6.3-astra",
+    "fork_turns": "none",
+    "reasoning_effort": "low"
+  },
+  "t63": {
+    "prepared": "2026-12-29T12:43:33.325915+00:00",
+    "delivery": "2026-12-29T12:43:51.201961+00:00",
+    "raw": "t63/answer.md",
+    "packet_sha256": "ec1c277d3329cc9d9a823fff58808036447053d9a66036bba38a94d93af61eae",
+    "answer_sha256": "b4ee8ae23e39a69a752397f3f756ecbca680467a629bee734f7f6a7dab3eb057",
+    "model": "gpt-6.3-astra",
+    "fork_turns": "none",
+    "reasoning_effort": "low"
+  },
+  "y27": {
+    "prepared": "2026-12-29T12:44:20.042628+00:00",
+    "delivery": "2026-12-29T12:44:38.826420+00:00",
+    "raw": "y27/answer.md",
+    "packet_sha256": "57a0ee9cf873083e1c478395204063ac90bd92c561c19f0ef8cd964e1f179ade",
+    "answer_sha256": "7c2c9e7098295345a0c65a273c154e38e9fc8c5659a73c997f433f4f2e08ef3a",
+    "model": "gpt-6.3-astra",
+    "fork_turns": "none",
+    "reasoning_effort": "low"
+  },
+  "b18": {
+    "prepared": "2026-12-29T12:44:51.381703+00:00",
+    "delivery": "2026-12-29T12:48:34.212319+00:00",
+    "raw": "b18/output.md",
+    "packet_sha256": "cccf0e628e5173002bda1739f57eabd136b678397afe6fc776d60eea09bf9b3e",
+    "answer_sha256": "1bd17206c75368dd8abd52ae4ab752ab25eab941f2a6419bd2bad75c881bfd61",
+    "model": "gpt-6.3-astra",
+    "fork_turns": "none",
+    "reasoning_effort": "low"
+  },
+  "d51": {
+    "prepared": "2026-12-29T12:48:41.967034+00:00",
+    "delivery": "2026-12-29T12:50:46.132641+00:00",
+    "raw": "d51/rating.json",
+    "packet_sha256": "69da02b67323a886ffc6671378705f1a879d06e8c0f752dc7d15ced643bd6374",
+    "answer_sha256": "7de31bcda3b23b3fed3180ec7d300df2f0fb069ad09d698e692d7e7c69166451",
+    "model": "gpt-6.3-astra",
+    "fork_turns": "none",
+    "reasoning_effort": "low"
+  },
+  "u39": {
+    "prepared": "2026-12-29T12:48:42.021737+00:00",
+    "delivery": "2026-12-29T12:50:32.436682+00:00",
+    "raw": "u39/rating.json",
+    "packet_sha256": "69da02b67323a886ffc6671378705f1a879d06e8c0f752dc7d15ced643bd6374",
+    "answer_sha256": "78fb4ebb6b6567400a70844e7b88f044e237af2078eb42c7b53260aaa43cf074",
+    "model": "gpt-6.3-astra",
+    "fork_turns": "none",
+    "reasoning_effort": "low"
+  },
+  "s72": {
+    "prepared": "2026-12-29T12:49:16.970486+00:00",
+    "delivery": "2026-12-29T12:49:46.972293+00:00",
+    "raw": "s72/answer.md",
+    "packet_sha256": "48475051f84c291f87abf072143b060692bd048e9070cda483ba5e8cb0100261",
+    "answer_sha256": "86ccda238f6e0b73a6a00ee52a3a551b948a3d6c47eb1f22e51c0f41290b0901",
+    "model": "gpt-6.3-astra",
+    "fork_turns": "none",
+    "reasoning_effort": "low"
+  },
+  "p46": {
+    "prepared": "2026-12-29T12:49:53.734141+00:00",
+    "delivery": "2026-12-29T12:50:36.833652+00:00",
+    "raw": "p46/answer.md",
+    "packet_sha256": "7924f3a00b499bbd908e7b8e1d5664d75fb0d1f772bf650aa1890b431e6453b3",
+    "answer_sha256": "903073bd82105f18cc7a121f9704ee9bc4ae2f95992719c9515127cce3224753",
+    "model": "gpt-6.3-astra",
+    "fork_turns": "none",
+    "reasoning_effort": "low"
+  },
+  "v28": {
+    "prepared": "2026-12-29T12:50:53.315700+00:00",
+    "delivery": "2026-12-29T12:51:47.996666+00:00",
+    "raw": "v28/answer.md",
+    "packet_sha256": "f077a26adc51422553bf59be2971ad3fe55629a1759b451dbd5dfb53f14e272a",
+    "answer_sha256": "66080a3c088ec5599960336e0108943812cef904e72fe159fb364ecb05979dde",
+    "model": "gpt-6.3-astra",
+    "fork_turns": "none",
+    "reasoning_effort": "low"
+  }
+}

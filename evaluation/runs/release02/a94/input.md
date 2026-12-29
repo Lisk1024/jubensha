@@ -1,0 +1,1 @@
+{"theme_items":["The Classroom at the End of the Corridor","Candle","Double"],"players":6,"setting":"A blizzard has trapped the last class of a village night school inside the school building.","tone":"Serious and restrained","premise":"As the school faces a merger, two surviving records of the closure vote give opposite results. Which record reflects the decision that night?"}

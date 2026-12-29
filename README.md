@@ -1,10 +1,24 @@
 # Jubensha
 
+[Download the S8 PDF submission](deliverables/jubensha-S8-PDF.zip) · [Read the report](deliverables/report.pdf) · [Skill](deliverables/jubensha-skill.zip) · [Game and input](deliverables/jubensha-game.zip)
+
+For the **PDF submission**, run the Markdown build below first, then `python3 -B evaluation/typeset_s8.py /workspace/deliverables`. The [typesetter](evaluation/typeset_s8.py) uses Python ReportLab and Liberation fonts for this fixed S8 layout. Use `jubensha-S8-PDF.zip` for the PDF version.
+
+Build the final ZIP and standalone report with `python3 -B evaluation/package_submission.py /workspace/deliverables`. This inserts the [file guide](evaluation/file-guide.md) before Q1. The source report linked below is the frozen evaluation copy.
+
+**S8 submission** · [English report](submission/report.md) · [Skill](submission/jubensha/SKILL.md) · [Request](submission/final/input.md) · [The Last Button](submission/final/output.md)
+
+[Release review](evaluation/runs/release02/review.md) · [S8 changes](evaluation/runs/iteration-08/report.md) · [Archived S1 submission](evaluation/runs/release01/submission/report.md) · [S1 originality failure](evaluation/runs/release01/review.md)
+
+Run `python3 -B evaluation/check_submission.py` from the repository root. For the complete release audit run `python3 -B evaluation/runs/release02/verify.py`. Keep all evaluation files outside the submission.
+
+## Earlier experiments
+
 [S7 candidate](evaluation/runs/iteration-07/report.md) · [Repeatability and ablation plan](docs/S7_PLAN.md) · [Pilot06 evidence](evaluation/runs/pilot06/report.md)
 
 [Pilot07](evaluation/runs/pilot07/report.md) complete. Keep S1. S7 failed the consistency and unique-solution thresholds. [S1 baseline repeats on 27B](evaluation/runs/repeat01/report.md) are complete. Multi-arm repeats and ablations remain proposed.
 
-**[S1](evaluation/runs/iteration-01/S1/jubensha/SKILL.md) remains the official candidate.** [Pilot04 results](evaluation/runs/pilot04/report.md) · [Pilot05 results](evaluation/runs/pilot05/report.md) · [S5 plan](docs/S5_PLAN.md) · [S5 candidate and offline checks](evaluation/runs/iteration-05/report.md)
+**[S1](evaluation/runs/iteration-01/S1/jubensha/SKILL.md) was selected for the earlier comparisons.** [Pilot04 results](evaluation/runs/pilot04/report.md) · [Pilot05 results](evaluation/runs/pilot05/report.md) · [S5 plan](docs/S5_PLAN.md) · [S5 candidate and offline checks](evaluation/runs/iteration-05/report.md)
 
 [S4 candidate and offline checks](evaluation/runs/iteration-04/report.md) · [Desk controls](evaluation/runs/iteration-04/desk.md). Paired testing complete.
 
@@ -35,11 +49,11 @@ Multi-agent orchestration is used exclusively for development and evaluation. Th
 - [Windows report](evaluation/runs/paired-02/report.md) includes failure analysis and informs the [generalisation brief](docs/GENERALISATION.md).
 - [Cloud scores](evaluation/runs/iteration-02-paired/scores.md) include a replacement grade. The [Cloud diagnosis](evaluation/runs/iteration-02-paired/report.md) traces five deductions across the six games. Report the two campaigns separately because transport and S2 file labels differed.
 
-[Iteration 01](evaluation/runs/iteration-01/report.md) selected S1. Across two validation requests S1 and the plain prompt both averaged 29.5/30. S0 averaged 28. The submission path still contains the frozen S0 for reproducibility.
+[Iteration 01](evaluation/runs/iteration-01/report.md) selected S1. Across two validation requests S1 and the plain prompt both averaged 29.5/30. S0 averaged 28. For historical S0 checks, use commit `a7bc6c3` as described in the [handoff](docs/HANDOFF.md).
 
 ## Generate a game
 
-For the frozen single-file baseline (S0), give an instruction-following language model the full [SKILL.md](submission/jubensha/SKILL.md) as instructions and send a single JSON object as the request. No installation or tools are required.
+Give an instruction-following model the full [SKILL.md](submission/jubensha/SKILL.md) followed by the six labelled resources in its listed order. Then send a single JSON object. No installation or tools are required.
 
 ```json
 {"theme_items":["The Classroom at the End of the Corridor","Candle","Double"],"players":4}
@@ -47,7 +61,7 @@ For the frozen single-file baseline (S0), give an instruction-following language
 
 Optionally supply `setting`, `tone` and `premise`. See [Who Took My Bow?](design/contract.md) for a full example. Give the entire response to the DM. Players should receive only the public overview, their own booklet and the cards released to them.
 
-The [S1 revision](evaluation/runs/iteration-01/S1/jubensha/SKILL.md) uses one Skill directory with `SKILL.md`, `references/` and `assets/`. Supply the [complete assembled text](evaluation/runs/iteration-01/bundle.md) in place of the S0 instructions. Both versions take the same JSON request.
+The [S8 revision](evaluation/runs/iteration-08/S8/jubensha/SKILL.md) uses one Skill directory with `SKILL.md`, `references/` and `assets/`. For a text-only interface, the [complete assembled text](evaluation/runs/iteration-08/bundle.md) contains all seven files in order.
 
 ## Agent onboarding
 

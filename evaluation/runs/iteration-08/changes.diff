@@ -1,0 +1,36 @@
+diff -ru evaluation/runs/iteration-01/S1/jubensha/SKILL.md evaluation/runs/iteration-08/S8/jubensha/SKILL.md
+--- evaluation/runs/iteration-01/S1/jubensha/SKILL.md	2026-12-27 02:48:40.613405628 +0800
++++ evaluation/runs/iteration-08/S8/jubensha/SKILL.md	2026-12-29 20:53:24.531532574 +0800
+@@ -34,7 +34,7 @@
+ 
+ ## 2. Build before narrating
+ 
+-1. Apply the narrative guide to the actual premise and setting. Preserve reports as reports. Choose the hidden cause, its motive and the concrete decision awaiting players.
++1. Apply the narrative guide to the actual premise and setting. Use its activity and alternative-account test before choosing the incident. Preserve reports as reports. Choose the hidden cause, its motive and the concrete decision awaiting players.
+ 2. Fill the timeline template. Lock what actually happened before writing any conflicting accounts. Use stable fact IDs. Check feasible movement and custody.
+ 3. Apply the character template once per player. Build a private knowledge record from observations, conversations and documents, including personal history beyond the incident. Separate inference from certainty. Give each person a reason to seek someone else out.
+ 4. Use the clue guide and evidence matrix to connect every indispensable inference to material available before commitment. Draft actual handouts. Reconcile competing accounts and prevent dependence on a confession.
+diff -ru evaluation/runs/iteration-01/S1/jubensha/references/consistency-checklist.md evaluation/runs/iteration-08/S8/jubensha/references/consistency-checklist.md
+--- evaluation/runs/iteration-01/S1/jubensha/references/consistency-checklist.md	2026-12-27 02:48:40.613708630 +0800
++++ evaluation/runs/iteration-08/S8/jubensha/references/consistency-checklist.md	2026-12-29 20:53:24.525038123 +0800
+@@ -8,3 +8,5 @@
+ 6. **Rulings.** Play through two legal choices ending differently. Apply the rules to a tie, silence and an incorrect finding. Score every role on both paths. Compare the exact private win conditions with the DM tests. No branch changes the facts.
+ 
+ For any failed check, repair the earliest faulty fact, source, release or rule. Update every dependent statement, including the spoken script, before repeating these checks. Compress repeated explanation first if space is tight.
++
++During the knowledge pass, answer the scored questions from each opening booklet alone, including what follows from that person's own actions. If anyone can already answer them all, give another participant an independent consequential action with an outcome the first person could not observe. Make that outcome necessary to the explanation, ask about it explicitly and give everyone timely evidence of it. Never erase a participant's memory of their own actions to create uncertainty. Recheck the key and every booklet. During timeline replay, check individual positions within group events and the order of actions within each interval.
+diff -ru evaluation/runs/iteration-01/S1/jubensha/references/narrative-design.md evaluation/runs/iteration-08/S8/jubensha/references/narrative-design.md
+--- evaluation/runs/iteration-01/S1/jubensha/references/narrative-design.md	2026-12-27 02:48:40.613708630 +0800
++++ evaluation/runs/iteration-08/S8/jubensha/references/narrative-design.md	2026-12-29 20:53:24.525038123 +0800
+@@ -7,3 +7,11 @@
+ Build the cast around conflicting needs. Give each participant a contribution and a consequential action. Check who depends on whom. Divide knowledge and responsibility as the cast grows. Merge duties carefully in a small cast. A passive extra or an all-knowing role needs reassignment.
+ 
+ Choose a way of settling the conflict that belongs to this setting. A bargain, allocation or joint act may fit better than a hearing. Let the group confront two plausible accounts and give each side time to defend itself. Rebuild the conflict, evidence sources and deciding action from the current request each time.
++
++## Derive the incident from the activity
++
++Before assigning the themes, identify an ordinary task specific to this setting, who depends on its outcome and what would be lost if it went wrong. Consider two incompatible accounts with different actions and evidence. Choose the one whose central inference would break if the local procedure, materials or relationship changed. Teach any necessary specialist rule through a player-facing source.
++
++Respect an explicit performance or optical premise. Otherwise build the central event without projected shadows, staged apparitions or a trick of recognition. Give the candle a causal, practical or social function in the local activity. Derive Double independently from the stakes. Changing the building, names and props alone should not reproduce the same deduction.
++
++If a performance is requested, distinguish what the audience saw from who arranged it and why. Resolve at least one binding question through an independent consequence of the local activity. In every setting, avoid making a matched physical blemish and a lone occupant the entire proof.

@@ -1,0 +1,3 @@
+The first design t63 is structurally valid but repeats the 1930s floating school, deck corridor and omitted premise and tone from V3. The count changes and the deck differs. Reject before generation for setting overlap under the registered fresh-setting target. One additional independent design call (y27) using the same field profile and a land-based coverage target. No generation retry.
+
+Accept y27. Four players and a DM, high-desert railway training school and public tour. Demolition is shared with V4 but the location, activity and cast size change. No alumni dinner, award or shadow play supplied. Suspense by default. Open incident and endings. Purpose and expected constraints in y27/answer.md.

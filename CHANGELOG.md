@@ -1,5 +1,33 @@
 # Change log
 
+## 2026-12-29 · Typeset the S8 group report
+
+Checked §§8–9 against the course PDF. Added the [PDF build](evaluation/typeset_s8.py), seven section bookmarks and a vector workflow. Verified nine pages, four JSON examples and unchanged Skill and game files.
+
+## 2026-12-29 · Updated S8 report front matter
+
+Removed the standalone AI declaration at the user’s request. The file guide and experimental methods remain.
+
+## 2026-12-29 · Added AI disclosure to the final package
+
+The [packager](evaluation/package_submission.py) adds an English disclosure and file guide before Q1. Verified all ten files against the frozen S8 snapshot after removing the inserted section for comparison.
+
+## 2026-12-29 · Completed S8 reacceptance
+
+Archived [S1 and its originality failure](evaluation/runs/release01/review.md). Revised the seven-file Skill and English report, ran three regression cases and regenerated the five-player game once. Verified Q7 separately. The [H2 rehearsal](evaluation/runs/release02/review.md) recovered all four findings from one seat and retained 28/30 after originality review. Checked all ten submission files and packaged separate Skill and game archives.
+
+## 2026-12-29 · Checked the final request
+
+Prepared the Q7 input for P4 and verified the three Q6 requests, selected S1 files and assembly with the [offline checker](evaluation/check_submission.py). Generation awaits quota confirmation.
+
+## 2026-12-29 · Updated the [submission package](submission/jubensha/SKILL.md)
+
+Verified the seven S1 files against the selected snapshot and Q7. Preserved the R1 baseline in Git. Final generation remains pending.
+
+## 2026-12-29 · Drafted the [English assignment report](submission/report.md)
+
+Documented S1, the planned shadow play, the T3 repair and remaining failures across models. Checked example inputs against the archives and contract. Final generation and independent review remain open.
+
 ## 2026-12-28 · Completed [Repeat01](evaluation/runs/repeat01/report.md)
 
 Three fresh S1 draws per seen case on 27B. Archived six ratings, three blind pairs and two recovered HTTP 503 attempts. Five games had critical issues. Keep S1. No other arm tested.

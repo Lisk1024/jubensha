@@ -1,0 +1,10 @@
+# The Last Button · desk rehearsal
+
+[Request](x67/input.md) and [response](x67/output.md) match the live files byte for byte. The title is the generator's. Five roles plus a DM. The booklet order matches A. Separate C, cut D, keep B and E private. Use the printed clock, paper ballots and a timer. No physical flame.
+
+- Read the opening and SAY 1 at zero. C1–3 at 5, C4–6 at 17 and C7–9 at 29 are automatic and public. Use SAY 2–4 in order. SAY 8 is optional. At 42 the five statements, two defences and up to three replies take 6m50s of eight minutes. SAY 6–7 at 50, lock ballots at 58, tally by 60 and reveal through 65. The two-minute tally for fifteen written answers and five votes is tight.
+- C2 makes the bow non-identifying. C4 places Nell alone on both rods, C5 records squares then circles, C8 supports her personal motive. C6 rules out exit spill and requires releasing the pin. Its duty check and C7's three steps support Bea. C9 orders stamp 2 and frame 118. C1 therefore awards single billing to Nell even though Owen did the scheduled show. These conclusions require no volunteered secrets. C4 supplies direct identification quite early. Bea's identity relies on assigned control and the enclosure check, and motive is a best explanation.
+- Nell lacks the editor's selection, Owen and Sal lack the operator sighting, Bea lacks the order and Gus lacks the bay view. Their promises and permitted denials can influence negotiations without changing the records. The two doors below Sal explain how his observation can be true. The candle determines illumination and the two trained doubles defeat recognition by gesture.
+- Three whole correct replies for each question earn 3/3 even if different people supported each. Three votes for Owen alone still print the incorrect name. Owen, Sal and Gus win in that example. With two Nell, two SPLIT and one blank the panel drops and nobody wins even at 3/3. Three SPLIT and only Q2 correct would reward both performers and Bea. Fragments on separate papers earn nothing.
+
+No live players or actual timing trial. No correction to the response.

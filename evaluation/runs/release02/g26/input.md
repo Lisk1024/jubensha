@@ -1,0 +1,1 @@
+{"theme_items":["Double","Candle","The Classroom at the End of the Corridor"],"players":5,"setting":"The first family open day on a cruise ship converted into a floating school","tone":"Absurd comedy","premise":"Two families have first-prize certificates for the only place in a taster class. Each family has proof that it won."}

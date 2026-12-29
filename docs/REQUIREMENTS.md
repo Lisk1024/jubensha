@@ -46,6 +46,8 @@ Run a final consistency check. Compare the timeline, movement, access, knowledge
 
 ## Report checklist (§8)
 
+Use the exact question numbers Q1–Q7. The suggested length is 2,500–4,000 words excluding the generated game. Sections 8 and 9 do not prescribe a report file format, typeface, spacing or page count. The PDF edition uses `report.pdf` in place of `report.md`.
+
 | Question | Evidence to prepare |
 |---|---|
 | Q1 Design philosophy | Game type, design principles, information established first and benefits of staged generation. |

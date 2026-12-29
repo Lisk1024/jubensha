@@ -1,0 +1,9 @@
+## Kit Moss — finding
+
+1. **Sol Pike directly produced the second figure. High confidence.** Fay cleared the bay and watched its only entrance. Sol alone went in with a covered tray at 17:37 and came out empty-handed at 17:48 [P11]. Nell saw the operator’s hand at 17:46, though she couldn’t see a face [P13]. Identity is a strong inference.
+2. **Sol lifted a tin signalman by its foot tab between a candle and the blind. High confidence.** The lamps were off from 17:44 to 17:47 [P7]. At 17:46 Nell saw the lift and shadow appear together [P13], just before Abel raised his arm [P3, P5]. The ten-inch figure stood twenty inches from the flame, projecting a sixty-inch shadow ten feet away [P9]. Una found the candle still burning and reproduced the distinctive triangle of light at the chipped elbow [P10, P5].
+3. **Sol wanted three signatories to send the memorial roll to the county archive. High confidence.** Yesterday the trainer led 19–3 for the sole rack space [P1, P4]. At 16:00 Sol gave Jo instructions to turn the crowd’s grief into petition signatures and bring them to the four voters. Jo opened the sheets at the 17:46 shout and had 31 names by 17:55 [P14]. Sol’s fear of losing the place where he commemorated his father explains the stakes [P15].
+
+**Strongest rival — low confidence.** I asked Dean to dress like Abel at 14:00. He refused and kept the cap [P3, P6]. Its later whereabouts are unknown. A live impersonation cannot explain the witnessed lift, matching elbow gap or guarded bay [P10, P11, P13]. A facial identification would settle the remaining doubt about the hand. Who shouted “Len” and whether Ruth knowingly timed the blackout remain unknown [P5, P7].
+
+**My vote is Roll.** I want to keep reading those names [P3]. The petition cannot settle the load or establish a group finding. Each requires three matching votes from the four [P4, P17].

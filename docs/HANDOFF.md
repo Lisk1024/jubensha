@@ -1,5 +1,43 @@
 # Current handoff
 
+## 2026-12-29 · S8 PDF edition
+
+The preferred archive is `jubensha-S8-PDF.zip`. Run the package command below followed by `python3 -B evaluation/typeset_s8.py /workspace/deliverables`. The layout is specific to this report. Check all pages after any changes. The PDF replaces the Markdown report in this archive only. No external submission.
+
+## 2026-12-29 · S8 package with file guide
+
+Use `python3 -B evaluation/package_submission.py /workspace/deliverables` for the final report and `jubensha-S8-complete.zip`. This supersedes the earlier direct packing instructions. The [file guide](../evaluation/file-guide.md) is added only during packaging to preserve the frozen report hash. The other nine files are unchanged. No external submission or push.
+
+## 2026-12-29 · S8 ready for submission
+
+The [S8 review](../evaluation/runs/release02/review.md) supersedes the historical snapshots below. S1 remains the historical baseline. Its [archived submission](../evaluation/runs/release01/submission/report.md) failed the H1 originality rehearsal. The user allowed invisible quota for this work and requested a separate revision. P4–P6 are complete for S8. H2 earned 28 twice and was judged distinct. See the review for timing, staging and coverage limitations. H1 and H2 are now seen. No further experiments, publication or uploads pending under this scope.
+
+To recheck, run `python3 -B evaluation/runs/release02/verify.py` at the root. Deliver only the contents of [submission](../submission/). Keep diagnostics and the archived S1 files outside it. Use commit a7bc6c3 for the historical S0 tree. The quota exception ends with this task.
+
+## Historical snapshots
+
+## 2026-12-29 · Final request prepared
+
+The pre-submission goal covers P4–P6. S1 and the [five-player request](../submission/final/input.md) match the report. Run `python3 -B evaluation/check_submission.py --preflight` from the repository root. No P4 call started. Both Codex quota checks returned HTTP 403. The user was asked to confirm both windows above 20% or allow this round without visibility. Do not assume the earlier experiment exception carries over.
+
+Once resolved, register the P4 generation under R1-Astra-auto, preserve the unedited answer and review it. Freeze F1 before the independent Q7 check and H1 design. Expect nine calls including P4. Keep all verification files outside the submission. No external submission or push requested.
+
+## 2026-12-29 · S1 copied to the submission directory
+
+The [package](../submission/jubensha/SKILL.md) matches the seven frozen S1 files and the [report](../submission/report.md) Q7 reading order. Package update only. Keep final generation and independent testing paused. Once generation is authorised, confirm the Q3 concept and Q7 request against the actual input and retain the unedited output.
+
+For current package verification run `diff -r evaluation/runs/iteration-01/S1/jubensha submission/jubensha` and `(cd evaluation/runs/iteration-01 && sha256sum -c S1.sha256)`. The historical runbook and R1 manifest reference S0 at the old submission path. Use a separate snapshot for those checks. Keep historical pins unchanged.
+
+```sh
+snapshot=$(mktemp -d)
+git archive a7bc6c3c2c92d91a9301db1c455e909299db38d0 | tar -xf - -C "$snapshot"
+(cd "$snapshot" && sha256sum -c evaluation/freeze.sha256 && python3 -B evaluation/check.py)
+```
+
+## 2026-12-29 · English report draft ready for review
+
+[Q1–Q7](../submission/report.md) follow §8 of the original brief. Q3 and Q7 use the existing concept and candidate input. Q6 distinguishes development, validation and portability. P5 drafting only. No generation, staging or held-out review. At authorised P4, preserve S0, stage the seven S1 files and reconcile Q3 and Q7 with the actual request. Keep P6 independent.
+
 ## 2026-12-28 · S1 baseline repeat complete
 
 [Repeat01](../evaluation/runs/repeat01/report.md) covered S1 only on 27B. Six games and 180 scored rows, three independent blind comparisons. Two HTTP 503s recovered once each with user permission. No outstanding retries. Verify with `python3 -B evaluation/runs/repeat01/verify.py`. Keep S1 and stop here. Any multi-arm campaign requires separate scope, fresh concurrent controls, quota check and registration. H1 unseen and P4 paused.

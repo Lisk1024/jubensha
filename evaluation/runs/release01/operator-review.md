@@ -1,0 +1,1 @@
+Operator check passed. The seven labels and order, five fields, defaults, one-message use and A–E delivery agree with S1. The target belongs in the wrapper. Structural errors require a corrected object. No ambiguity changes the valid-input procedure. H1 design may proceed.

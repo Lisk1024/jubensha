@@ -1,0 +1,56 @@
+{
+  "valid_input_structures": 5,
+  "rubric_maxima": {
+    "B1": 5,
+    "B2": 5,
+    "B3": 7,
+    "B4": 5,
+    "B5": 5,
+    "B6": 3
+  },
+  "ratings": [
+    "evaluation/runs/release01/d51/rating.json",
+    "evaluation/runs/release01/u39/rating.json"
+  ],
+  "dimensions": {
+    "B1": [
+      5,
+      5
+    ],
+    "B2": [
+      5,
+      5
+    ],
+    "B3": [
+      7,
+      7
+    ],
+    "B4": [
+      5,
+      5
+    ],
+    "B5": [
+      4,
+      4
+    ],
+    "B6": [
+      3,
+      3
+    ]
+  },
+  "mean_dimensions": {
+    "B1": 5,
+    "B2": 5,
+    "B3": 7,
+    "B4": 5,
+    "B5": 4,
+    "B6": 3
+  },
+  "totals": [
+    29,
+    29
+  ],
+  "mean": 29,
+  "sample_sd": 0.0,
+  "disputed": []
+}

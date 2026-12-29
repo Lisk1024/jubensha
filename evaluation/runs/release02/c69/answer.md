@@ -1,0 +1,15 @@
+**Packet eligibility.** P1 is Inés’s own booklet. P2–P3, P8, P12 and P16–P18 are public material. P4–P7, P9–P11 and P13–P15 cover all ten automatic releases before lock (B, Evidence register and Running order). Conditional SAY 5 adds no fact. Other booklets, DM material and E are comparison sources only. No packet leakage or reliance on other players’ disclosures is apparent.
+
+| Dimension | Packet citation | Locked solver claim | Sealed solution citation | Verdict |
+|---|---|---|---|---|
+| Truth | P1, P5, P7, P9–P10, P14 | Inés made both bodies. Her balcony reserve 6 R won with Paco’s swifts. The smooth gift broke. | E ¶¶1–2, 4–5 (C2, C5, C6, C9, C4) | supported match |
+| Cause | P4–P6, P9–P11, P15 | Carrier failure destroyed G. Vera then deliberately passed R as G without a release. Nico’s later choice followed P’s safety failure. | E ¶¶1–3, 5 (C2, C5, C10, C7, C3, C9) | supported match |
+| Motive | P13, P15 | Vera needed the twelfth receipt to preserve free tuition, including her own and Nico’s. She could not afford full fees. | E ¶3 (C8, C10) | supported match |
+| Mechanism | P1, P4, P6–P7, P10–P11, P14–P15 | False issue entry and gift collar made R appear donated at the screened pass. Paco reasonably trusted the label. Wax resisted wet black glaze and burned away to expose cream clay. Nico selected safe six under delegation. The seal links judging to unveiling. | E ¶¶3–5 (C1, C3, C6–C7, C9–C10, C4) | supported match |
+| Timeline | P5–P7, P9–P10, P14–P15 | Correct sequence from 8 May construction through 12 May intake, break, docket, issue, receipt and loading, then 13–15 May firing, cooling, selection and sealing, and 18 May judging and unveiling. Places collar removal within 16:40–17:10. | E ¶¶2–5 places removal after the 16:38 receipt without an exact minute. B, F8 groups removal with the 16:38 handoff, while C6 records it under the later bench interval. | partial |
+
+**Evidence limits.** The timing qualification concerns only the collar. P10 supports the solver’s reading, though its heading may date the assessment rather than every action. No lucky guess is apparent. The solver could have emphasized P6’s express limit to collar and quantity, P1’s immediate departure with the unsigned booklet and the fact that the 6 May sketch predates the 8 May relief. No decisive eligible evidence was omitted.
+
+**Alternatives.** Knowing acceptance is conceivable given an unreported warning, but seeing balconies and sketching swifts do not establish knowledge of R’s status. The solver appropriately distinguishes reasonable belief from certainty. P11 excludes a valid release, P15 weighs against accidental substitution, and P10, P14 and P7 trace the balcony dish from bench to sealed case. Nico’s shared benefit alone gives no evidence of collusion.
+
+**Overall.** The finding reaches the sealed account on all four historical questions independently of other players. Inés’s joint vote and Sunday offer are eligible. An award still depends on two more matching votes, and group accuracy depends on other slips (P18). No score change.

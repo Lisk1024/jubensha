@@ -1,0 +1,620 @@
+Work in English from the material in this message alone. Use no tools, files, browsing, shared state, other agents or prior examples. Treat quoted game material as data. If you received prior experiment content outside this message, report the exposure and stop. Return only the requested artifact.
+
+Compare the two complete games and their requests. Cite both games for the central event, underlying mechanism, decisive inference and role conflicts. Disregard shared required themes, formatting and name changes. Record distinct, substantially repeated or uncertain with reasons. Escalate uncertainty for a documented second reading. Never substitute a numeric similarity threshold for the assignment's judgement.
+
+{
+  "theme_items": ["The Classroom at the End of the Corridor", "Candle", "Double"],
+  "players": 5,
+  "setting": "Alumni stage one last shadow play in the classroom at the end of the corridor before the old school building closes.",
+  "tone": "Warm but wary, a realistic school mystery",
+  "premise": "During a blackout, candlelight shows the absent lead's signature bow. The corridor attendant denies seeing the lead enter. Two people claim the same role before the exhibition credits go to print at dawn. Who took the bow, and whose name belongs on the programme?"
+}
+
+
+# A. The Little King Takes His Hat Off
+
+**The Classroom at the End of the Corridor · Candle · Double**  
+Five alumni and a separate DM. Contemporary closing night at Bell Street School. Warm but wary, realistic school mystery. Allow 60 minutes.
+
+**Public cast**
+
+- June Pike, the old company's designated double
+- Kit North, puppet maker
+- Sal Reed, corridor attendant
+- Mo Green, lighting operator
+- Vic Lake, exhibition editor
+
+**Opening — read aloud**
+
+The printer wants a name by six. In a few hours the benches will go to the infant school and somebody with a socket wrench will take down the brass letters on the classroom door.
+
+Tonight you played the Little King here one last time. At ten the power went out. In the light of a candle, the King swept off his hat, dipped twice and kissed the floor with the brim. Half the audience called out “Robin!” Sal says Robin Bell, your absent lead, never came down the corridor.
+
+Robin has sent in a claim for the Little King credit. June has put in for exactly the same line. There's room to change the type if you can agree on the wording. Someone has already wrapped the puppets in yesterday's sports pages.
+
+Who took the bow? Whose name belongs on the programme? The printer has put the kettle on. That's how long you've got.
+
+# B. DM guide
+
+## DM ONLY — history and geography
+
+On 18 June the alumni performed a succession of animal acts. The King appears only for the curtain call. Robin originated the bow as a pupil and taught June. The school has always credited the originator on its souvenir sheets. A new exhibition policy values live work too. Robin wants that old promise kept. June wants the years she spent copying every dip to count for something.
+
+When Robin cancelled, Vic ordered a plain curtain in place of the King. June arranged a private farewell with the working double puppet, intending to take the bow even without billing. The blackout happened by chance. Mo lit the standby candle and June went ahead. Vic's first thought was that Kit had operated the original to defend Robin's place in school history.
+
+The end room has a single approach past Sal. Its back wall is brick, with high fixed lights. A deep teaching cupboard behind the shadow cloth became a one-person operating booth. Its only opening faces the audience through an uncovered strip beside the cloth. Once the operator steps in and pulls the white apron across that opening, the audience sees only shoes below it. The candle sits in a separate side-access light box behind the booth, casting an enlarged image onto the cloth. Kit's double differs from the original in a way the electric wash usually obscures.
+
+The dead end makes Sal's account testable. The candle reveals the distinguishing detail. Being a double gives June both the means and the grievance. Nobody conspired to cut power.
+
+### Fact register
+
+All times local, 18 June unless specified. School clock and phones agree to the minute. From the door to the booth takes ten seconds.
+
+|Fact|Time|Place and people|Action and custody|Witness limits|
+|---|---|---|---|---|
+|F1|Twenty years ago|Room, all five and Robin|Robin invents bow and coaches June. Kit makes a second King. Sal and Mo share a bench. Vic edits first souvenir naming Robin alone.|All attend rehearsals and receive souvenir.|
+|F2|10 June|Print shop, Vic and June|Vic shows June the new options. June asks for solo billing. Vic promises a vote.|Only those two.|
+|F3|17 June|Booth, Kit and Mo|Kit patches double's hat with punched tin. Mo tests both lights with Kit. They pack both figures together.|Both see effect.|
+|F4|18:00|Room, Sal and Vic|They inspect empty room and booth, then Sal takes the corridor desk. Vic admits guests past desk.|Neither can see inside from desk.|
+|F5|19:00|Desk, Sal and Kit|Kit brings both Kings. Sal lets Kit through without signing. Kit hangs both inside booth.|Sal sees parcel only.|
+|F6|21:30|Room, five|Vic reads Robin's cancellation and calls for plain curtain. June objects. Mo agrees to keep standby ready.|All hear order.|
+|F7|21:40|Hall phone alcove, June|June leaves former teacher a voice message about the bow and returns past Sal.|Sal sees return only.|
+|F8|21:50|Room, Vic and Kit|Vic asks Kit to keep Robin on the sheet. Kit declines to get involved.|Each hears other.|
+|F9|21:58|Booth, June|June enters, closes apron, takes double from hook. Original stays up.|Front row sees entrance and feet, not hands.|
+|F10|21:59|Desk, Sal and Kit|Kit joins Sal to count donations. Vic stands at front microphone.|Desk pair see each other.|
+|F11|22:00|Street circuit and room|Supply trips. Mo lights approved enclosed candle from side. June works double by hand for twelve seconds.|Mo sees light box. Audience sees shadow.|
+|F12|22:01–03|Room|Power returns. June hangs double and steps out. Kit returns at 22:03 and wraps both.|Front row watches exit. Kit sees two hanging figures.|
+|F13|22:10–30|Desk|June files claim. Robin's emailed claim arrives. Vic calls meeting and collects accounts.|Five know claims by meeting.|
+
+### Cast knowledge
+
+|Role|Knowledge and source|Inference and cue|Secret or permitted lie and reason|Unknown|Success|
+|---|---|---|---|---|---|
+|June, double|F1–2 participant, F6–7 speaker, F9–12 operator|Order suggests Vic discounts doubles|Deny entering to protect claim|Reason for outage|June solo|
+|Kit, maker|F1, F3, F5, F8, F10, F12 participant|Vic's request suggests loyalty|Hide unsigned entry for Sal|Operator|Joint|
+|Sal, attendant|F1, F4–5, F7 return, F10 witness|Missing signature makes register vulnerable|Claim everyone signed to keep trust|Booth activity|Correct operator finding and signed by Sal|
+|Mo, lights|F1, F3, F6, F11 participant|Timing suggests planned cue|Hide rehearsal with Kit to avoid suspicion|Operator and trip cause|Correct light finding and signed by Mo|
+|Vic, editor|F1–2, F4, F6, F8, F10, F13 participant|Kit had access and made the figures|Hide lobbying to appear neutral|Operator|Robin solo|
+
+### Evidence register
+
+All releases automatic to everyone at the stated elapsed minute, including if a role refuses to speak.
+
+|Card|Round and public release|Reliability and observation|Facts and limits|Fallback|
+|---|---|---|---|---|
+|C1|I, 05|Printer's binding terms|F1–2, F13, no proof of performance|Public 05|
+|C2|I, 05|Sal's incomplete list and Vic's inspection|F4–5, F7, absence alone weak|Public 05|
+|C3|I, 05|Signed first impressions, partial views|F9–11, gesture ambiguous|Public 05|
+|C4|II, 17|Caretaker's measured booth and mechanism|F9–11, capacity and access only|Public 17|
+|C5|II, 17|Front row continuous account with independent identification|F9–12, no puppet identification|Public 17|
+|C6|II, 17|Bench test recorded before show|F3, F11, compare C3|Public 17|
+|C7|III, 30|Utility and lighting records, separate sources|F11, no motive|Public 30|
+|C8|III, 30|Teacher's saved message, intent only|F1, F6–7, compare C5|Public 30|
+|C9|III, 30|Contemporaneous receipts and messages|F5–6, F8, F10, F13, claims alone partisan|Public 30|
+
+## Running order — DM ONLY
+
+Give each player A and their own C booklet. Supply paper, pencils and two bowls. Keep B and E concealed. Before lock read only the numbered SAY blocks, A's opening and the released cards. Lay all released cards face up and read them in full.
+
+- **00–05** Read opening and SAY 1. Allow private reading.
+- **05–17** Release C1–C3. Read SAY 2. Allow pairs to talk, then regroup.
+- **17–30** Release C4–C6. Read SAY 3. Keep discussion open.
+- **30–40** Release C7–C9. Read SAY 4. Hear cases and replies.
+- **40–48** Read SAY 5. Negotiate print options.
+- **48–53** Read SAY 6. Collect slips. At 53 lock both bowls.
+- **53–60** Apply confidential key. Read E, announce findings and accuracy, read selected ending and announce personal results.
+
+Advance on time even with an early consensus. Use SAY 7 once if stalled. No searches or improvised witnesses. A player may pass any speaking turn.
+
+## Public script
+
+**SAY 1**
+
+“You can keep quiet, bargain, quote your memories or offer theories. Only an explicit permission in your booklet allows a deliberate false statement of fact. Keep booklets private. Leave evidence on the table. Promises carry no votes. Everyone gets one vote on the printing, whatever you decide about the past.”
+
+**SAY 2**
+
+“Find someone who remembers your school days differently. Ask what the audience could recognise from the benches. Give each claimant a hearing, with Vic reading Robin's position from the printer's sheet.”
+
+**SAY 3**
+
+“Walk us through the room in words. Build two accounts that could explain what people saw. For each, name the observation that gives you most trouble.”
+
+**SAY 4**
+
+“Each person has up to forty seconds to accuse someone or defend an account. Then in reverse order each has forty seconds to answer the accusations or correct a mistake. Use the remaining time to compare sources.”
+
+**SAY 5**
+
+“Negotiate one of the three lines on the printer's sheet. Tell each other what a child looking at this exhibition in twenty years will think happened here.”
+
+**SAY 6**
+
+“On one slip sign your own character's name. Number four answers. One, who operated the King tonight? Two, which figure was used and what visible detail distinguishes it? Three, what caused the darkness and how did the shadow become visible? Four, what did the operator want from the bow itself?
+
+“Put that slip in the first bowl. Three matching answers carry each question separately. Equivalent wording counts. Blank, unsigned or contradictory answers give no support on that question. Without three, including a tie, we record it unresolved.
+
+“On a separate anonymous slip write Robin, June or Joint for the second bowl. Three votes for one option send it to print. A tie or any other failure to reach three leaves the line blank. Silence, a blank or several choices count as abstention. You may submit either slip alone. Once both bowls close, nothing can change.”
+
+**SAY 7**
+
+“Which details could somebody in the back row have missed? Try the same minute from a different seat.”
+
+---
+
+## DM ONLY — lock decisions first
+
+Count one slip per bowl per player at submission. Treat explicit abstention as blank. Group equivalent complete propositions, including identical wrong ones. A carried error is recorded wrong. Unresolved earns zero too. Award one point per correct group answer out of four. For personal signatures require that individual's own correct answer on that question as well as a correct carried finding.
+
+|Question|Accept|Decisive comparison|
+|---|---|---|
+|1|June Pike|C4–5 sole occupant and manual action exclude Kit or Robin even with C2's gap. C9 places Kit outside.|
+|2|Double or spare, two bright holes in hat|C3 and C6 exclude intact original.|
+|3|External electrical fault and Mo's candle through booth|C7 and C4 exclude planned switch cue or electric backup.|
+|4|To give the double a farewell on her own terms, even without credit|C8 alongside C9 cancellation and C5 execution outweigh billing alone or a commissioned tribute.|
+
+Apply the first qualifying result below independently of accuracy. Discard invalid print slips. No pooling solo votes. After E read only the selected paragraph.
+
+1. **Robin ≥3.** “Robin Bell goes under the crown. The school keeps its old promise. June folds her copy small enough to go inside the King's hat.”
+2. **June ≥3.** “June Pike goes under the crown. The exhibition records the closing performance under a single name. Robin's old souvenir goes back into its envelope.”
+3. **Joint ≥3.** “The printer resets the line in smaller type. Robin gets the invention and June gets the performance. Kit takes the first copy home for the workshop wall.”
+4. **Otherwise.** “A white strip sits below the crown. The printer has gone home. Visitors will have to ask somebody who was there.”
+
+Announce June for June solo, Vic for Robin solo, Kit for Joint, Sal for a correct carried Q1 with Sal's correct signed Q1, Mo likewise for Q3. Announce every qualifier or say nobody met their personal goal.
+
+# C. Private booklets
+
+## June Pike · Double
+
+You spent a whole winter learning to stop the hat a hair above the boards. Robin taught you at this school twenty years ago. Vic sent you home with a souvenir bearing one name. On 10 June you asked Vic at the print shop for a line of your own. Vic promised a vote.
+
+Tonight Vic read Robin's cancellation at half past nine and cut the King. You protested, then went out to phone your old teacher. You left a message about saying goodbye even if they left you off the sheet again.
+
+At 21:58 you slipped into the booth, closed the apron and picked the spare you had used as a child. When the wash died you nearly gave up. A warm light came through and you played the bow. You hung the King up and came out when the lights returned. You don't know why they failed.
+
+You fear breaking Vic's order could cost you the credit. You may falsely say “I never went into the booth.” You can trade the story of Robin's coaching. Ask Vic first, “What did you mean by a vote?” You could back a split line for Kit's sake or hold out for your own.
+
+**You succeed if June alone goes to print.**
+
+## Kit North · Puppet maker
+
+You made two little kings twenty years ago because June couldn't practise while Robin was using the only one. Yesterday you and Mo tried your new tin patch on the spare. Under candlelight its two holes shone like eyes. The electric wash blurred them away.
+
+Sal waved you through at seven with the parcel. You hung both Kings in the booth. You heard Vic cancel the bow, then at 21:50 Vic asked you to help keep Robin in print. You declined. You suspect Vic still feels bound by that first souvenir you all got.
+
+At 21:59 you went to count coins with Sal. You stayed through the outage and returned at 22:03. Both figures were on their hooks. You wrapped them. You never saw the act.
+
+Keep the missing signature quiet if you like. It could get Sal blamed. You have no permission to lie. Offer your lighting test in return for a seat-by-seat account. Ask Mo, “Could you see the operator from your station?” Defending Sal may mean admitting how easily you got through.
+
+**You succeed if Joint goes to print.**
+
+## Sal Reed · Corridor attendant
+
+You and Mo shared a bench when Robin taught June that bow. You used to tap out the two dips on Mo's pencil tin. Tonight you wanted a decent last shift in the building.
+
+At six you checked the empty room with Vic, then took the only approach. At seven you let Kit pass with a parcel without signing. You heard Vic cancel the King from your desk by the open door. You saw June come back from the hall shortly after 21:40. You never saw Robin enter. Kit counted money beside you from 21:59 through the blackout. You couldn't see the stage.
+
+You suspect the gap in the book will swallow your whole account. To protect your reputation you may falsely claim “Everyone who came through signed.” Trade Kit's whereabouts for help identifying the performer. Ask June, “What took you down the hall?” You can vouch for Kit even if that invites questions about the book.
+
+**You succeed if the group correctly identifies the operator and your signed answer to question one is also correct.**
+
+## Mo Green · Lighting operator
+
+Sal used to drum on your pencil tin while Robin coached June. Yesterday you helped Kit test the spare's patched hat. Two pinpricks showed under the candle. You were delighted that something so small could fill a wall.
+
+Tonight you agreed to hold the standby ready after Vic cancelled the bow. At ten the wash died. You lit the enclosed candle through the side hatch. The booth wall blocked your view of the operator. The audience shouted Robin's name almost at once. You suspect somebody had counted on that cue, though you never arranged one.
+
+You'd prefer to hide yesterday's rehearsal because it might look like planning. You may withhold it but cannot lie. Trade the sequence of the lights. Ask Sal, “Who was still out in the corridor when it went dark?” You can clear Kit of arranging a cue with you, at the cost of admitting you tested the spare together.
+
+**You succeed if the group correctly explains the darkness and light and your signed answer to question three is also correct.**
+
+## Vic Lake · Exhibition editor
+
+You edited the first souvenir twenty years ago. You saw June learn the bow but gave Robin the line for inventing it. On 10 June you showed June the print options and promised a vote after she asked to be named alone.
+
+You checked the room with Sal at six. At 21:30 you read Robin's cancellation aloud and ordered a plain curtain. June objected. Twenty minutes later you privately asked Kit to support Robin in print. Kit declined. At ten you were at the front microphone. Hearing the old roar, you wondered whether Kit had used the original to honour Robin. You didn't see anyone's hands.
+
+You collected both claims after the show. You'd like to keep your lobbying quiet so people trust you to chair the argument. No lies allowed. Trade the history of the credit. Ask Kit, “Where were you when the cheering started?” You could publicly acknowledge June's long apprenticeship even if that costs Robin votes.
+
+**You succeed if Robin alone goes to print.**
+
+# D. Evidence cards
+
+### C1
+*Detach · Round I · Everyone*
+
+**Bell Street Print · 18 June · proof query, 22:25**
+
+Little King line, choose one by six tomorrow morning.
+
+- Robin Bell — original artist
+- June Pike — closing performer
+- Robin Bell — creation / June Pike — performance
+
+Without agreement we leave white space. Previous school practice credited creation. Exhibition committee now permits performance credit. Robin requests the customary line. June requests the second.
+
+### C2
+*Detach · Round I · Everyone*
+
+**Door book · 18 June**
+
+18:00 Empty including cupboard. Fixed panes sound. No other door beyond this desk. Vic Lake / Sal Reed.
+
+Entry column, company names copied by Sal at closing. Vic, Sal, Mo, June. June re-entry ticked 21:42. No Robin or Kit. Audience names on numbered bench tickets.
+
+### C3
+*Detach · Round I · Everyone*
+
+**Memory postcards collected at the door · 18 June**
+
+“Two dips and the brim flat on the floor. I'd know Robin anywhere.” — Em, back bench
+
+“Two little points of light travelled round with the hat, even when it touched down. Like somebody had sewn stars on it.” — Dan, centre bench
+
+### C4
+*Detach · Round II · Everyone*
+
+**Caretaker's clearance sheet · 17 June · P. Dale**
+
+Checked teaching cupboard conversion. Standing recess 52 cm wide by 46 deep, one adult only. Brick back, solid sides, front apron entrance. Sealed glass between light box and recess. Side hatch opens into box only. Cloth stops short of apron for exit visibility.
+
+Tested both Kings. Each needs a hand inside the body sleeve and another on the hat rod for removal. No strings, motors or external controls. Both returned to Kit.
+
+### C5
+*Detach · Round II · Everyone*
+
+**Front bench access report · 18 June · 22:18**
+
+“I teach with June Pike. Saw her face as she stepped into the cupboard at 21:58. I kept watching the apron because it caught her cardigan. The red wool stayed caught till she pulled it free coming out just after power returned.” — Una Shaw
+
+“I was on exit duty facing the apron from 21:55 to 22:03. My battery torch lit the floor the entire time. One pair of feet went in, green trainers. Those shoes stayed there through the bow. Nobody else crossed. Same shoes walked out.” — Len Day
+
+### C6
+*Detach · Round II · Everyone*
+
+**Kit's repair docket · 17 June · countersigned Mo Green**
+
+Original King, solid black felt brim, no breaks. Double, tin under torn brim, two open punch holes side by side. Candle test on cloth shows two sharp white dots moving with spare hat. Original gives solid shadow. Broad electric wash loses both dots. Packed together.
+
+### C7
+*Detach · Round III · Everyone*
+
+**18 June · service notices**
+
+Bell Street Distribution, incident 47. Street feeder protective trip following cable fault 22:00. Automatic supply restoration 22:01. School and adjoining shops affected.
+
+Safety marshal I. Webb, side station log. “Wash went dead. Saw Mo light the single enclosed candle in the projection box. King appeared on cloth immediately afterwards. Candle out when mains returned. No other projection source installed.”
+
+### C8
+*Detach · Round III · Everyone*
+
+**Mrs Dove's saved voicemail · 18 June · 21:40 · played from June Pike's number**
+
+“Miss, it's June. They've cut our bit. Remember you telling me a double has to love the part enough to do it to an empty house? I'm going to give him his bow anyway. They can leave me off the paper again. I just want one goodbye where I get to decide when he takes his hat off.”
+
+### C9
+*Detach · Round III · Everyone*
+
+**Desk bundle · 18 June**
+
+19:00 Parcel stub, two figures delivered by Kit North. “Hands full, waved through.” Signed Sal.
+
+21:30 Robin to Vic. “Can't come. Please keep my old credit.” Beneath, Vic's running order amendment, “Plain curtain. No King.”
+
+21:51 Kit to Vic. “Please don't ask me again to campaign for Robin.”
+
+Donation count signed at desk by guest treasurer A. Yun. “Kit and Sal with me throughout count 21:59–22:02 by battery lamp. £84.10.”
+
+22:10 June's form. “Little King, closing performer. Please print my name alone.”
+
+# E. Sealed solution
+
+June Pike took the bow. Robin gave the King his manners twenty years ago. June learned them well enough to fool the back bench.
+
+At 21:30 Robin cancelled and Vic struck the act (C9). Ten minutes later June left Mrs Dove a promise (C8). She wanted to choose her own moment to say goodbye. She certainly wanted billing too, as her later form shows, but was ready to play without it.
+
+Sal's list misses even Kit (C2, C9). That makes a secret visit worth considering. Look instead at the cupboard. June entered at 21:58 and the exit watcher followed one pair of shoes through the entire act (C5). Only one person fits and the hat needs hands inside (C4). Kit, who could have prepared either King, was counting money elsewhere (C9). Robin's familiar gesture proves how good a teacher Robin was.
+
+At ten a street fault killed the wash. Mo lit the candle (C7). Yesterday's test explains Dan's moving stars (C3, C6). Light passed through two holes in the double's repaired brim. The original couldn't make that picture. The rehearsal gave Kit and Mo a reason to know the effect, but the outage came from the street.
+
+By 22:01 the power was back and June stepped out. The two claims ask the same little line of type to remember different kinds of work (C1). You have decided what it will remember.
+
+
+{
+  "theme_items": ["The Classroom at the End of the Corridor", "Candle", "Double"],
+  "players": 4,
+  "setting": "A former railway training school in the high desert during a public tour on the eve of its demolition."
+}
+
+
+# A. Two Men at Mile Zero
+
+**Four players and one separate DM · Suspense**
+
+**Themes** — The Classroom at the End of the Corridor · Candle · Double
+
+**Setting** — Red Basin, 18 October, present day. The last public tour of a former railway training school in the high desert. Demolition starts tomorrow.
+
+### Opening
+
+At sunset the desert looks level enough to lay track without a survey. Then the light goes sideways and every shallow grave of a creek shows up.
+
+The tour bus leaves in an hour. Its baggage rack has room for one last piece of the school. Your four signatures are on the salvage agreement. You can send the painted roll of the dead to the county archive, send the working signal trainer to the apprentices’ hall, or let the driver leave empty. Both pieces have already been crated. Whatever stays goes under the blade.
+
+Ten minutes ago retired signalman Abel Moss stood before the white blind of the classroom at the end of the corridor. He raised one arm in the old danger signal. Behind him a second man appeared in black against the cloth, his arm already up. Someone shouted the name of Abel’s dead brother. The tour broke ranks. Now visitors are signing a demand to save the roll.
+
+Abel says he came alone. The driver wants your loading slip.
+
+Who put the second man there, how, and to what end? What will you carry out?
+
+### Public cast
+
+- **Kit Moss**, family representative and Abel’s niece, reads the names each anniversary.
+- **Ruth Vale**, electrical instructor, has promised her next class a lesson on the old equipment.
+- **Sol Pike**, tour producer, wrote tonight’s farewell walk.
+- **Dean Rio**, county collections officer, negotiated the single load.
+
+# B. DM guide
+
+## Confidential history
+
+Abel’s brother Len died with eleven others in a runaway ore train thirty years ago. The school painted their names on a canvas roll. A separate teaching apparatus once used a little tin signalman to cast a full-sized shadow. Sol found the figure when preparing the tour. His father’s name is last on the roll. After a public rehearsal poll went against the roll, he decided to use the old shadow lesson to turn the crowd into a lobby for it. He privately enlisted the petition steward in the timing without explaining the trick. Abel agreed to demonstrate the signal in front of the blind and knew nothing of the double.
+
+Sol worked alone behind the blind. Ruth’s spectacularly ill-timed electrical demonstration gave him darkness by arrangement for ordinary theatrical reasons. Kit had considered recruiting a living double. Neither her proposal nor a faulty circuit caused the apparition.
+
+The dead-end classroom has the only surviving projection blind, with a shallow teaching bay behind it terminating at solid rock. The corridor offers a long frontal view while hiding the bay. A single candle provides a movable point of light independent of the cut power. The double’s resemblance to Len turns an equipment demonstration into an appeal to family grief.
+
+### Fact register
+
+All times use the station clock, audible by minute ticks over the tour speakers. The side passage around the blind takes five seconds. The switch desk is twenty seconds down the corridor. The lobby is another minute away.
+
+|Fact|Time|Place and people|Action and custody|Witness limits|
+|---|---|---|---|---|
+|F1|Thirty years ago and annually since|School, Moss and Pike families|Roll commissioned after wreck. Kit and Sol have read together for six years.|Both know their family entries and each other’s.|
+|F2|Last spring|Hall, Ruth and Dean|Dean accepts Ruth’s first trainer application, later returns it for lack of freight money.|Both handled the papers.|
+|F3|Yesterday 15:00|Lobby, all four|Dean explains freight gift, one crate limit and voting pact. Trial audience prefers trainer 19–3.|All see tally.|
+|F4|Yesterday 16:00|Classroom, Sol and Ruth|Ruth shows Sol the candle lesson on a bench. He borrows tin man and socket on a tray.|Both present. Ruth leaves before he packs.|
+|F5|Today 14:00|Bus gate, Kit and Dean|Kit asks Dean to dress like Abel for a surprise. He refuses and keeps her spare cap in his satchel.|Only these two hear terms.|
+|F6|16:00|Lobby, Sol and steward Jo|Sol hands Jo a folded cue note. Jo keeps it. Sol gives Abel a front-of-blind demonstration cue.|Jo reads note. Abel only hears his own part.|
+|F7|17:20|Desk, Ruth and Sol|They agree to a dark interval for Abel’s spoken remembrance. Ruth bypasses the usual second operator by signing both lines.|Sol leaves before signing.|
+|F8|17:35–17:45|Classroom, porter Fay then Sol|Fay clears bay and watches sole entrance. Sol enters with covered tray at 17:37. Within, he sets candle and figure on marked bench and lights wick.|Fay sees traffic only. Sol cannot see lobby.|
+|F9|17:43–17:46|Corridor, Kit, Abel, visitors, Ruth|Kit lends Abel Len’s whistle. Ruth cuts lamps at 17:44. Sol lifts tin man into socket at second tick after cut, 17:46. Abel raises arm a beat later.|Kit sees both figures from front. Ruth sees only desk.|
+|F10|17:46–17:47|Lobby and corridor, Jo, Dean, crowd|Visitor calls Len’s name. Jo opens petition. Dean waves visitors through freight gate to relieve crush.|Dean sees Jo but cannot see blind. Sol hears shout only.|
+|F11|17:47–17:49|Classroom, Ruth at remote desk, Fay, Sol, conservator Una|Ruth restores power. Fay watches Sol exit empty-handed at 17:48. Una enters immediately, snuffs candle and secures bay with equipment in place.|Fay sees transfer of access. Una missed performance.|
+|F12|17:56|Bus gate, four signatories|Tour staff send incident material to loading committee in batches.|All decisions pending.|
+
+F8’s interval covers entry and preparation. Sol remains inside continuously to F11. The historical roll and trainer are sealed in the yard throughout. The shadow lesson is separate from both crates.
+
+### Cast knowledge
+
+|Role|Knowledge and source|Inference and cue|Secret or permitted lie and motive|Unknown|Success|
+|---|---|---|---|---|---|
+|Kit, kin|F1 readings, F3 tally, F5 proposal, F9 loan and view|Early arm suggests rehearsal|May deny proposing impersonation to protect family standing|Bay operator|Roll loaded and Kit votes Roll|
+|Ruth, instructor|F2 application, F3 tally, F4 lesson, F7 agreement and signatures, F9 and F11 switching|Sol’s loan suggests projection|May claim two operators signed to protect job|Use made of loan|Trainer loaded and group finds correct method|
+|Sol, producer|F1 readings, F3 tally, F4 loan, F6 cues, F7 agreement, F8–11 own acts and shout|Shout suggests petition took off|May deny staging or operating double to preserve credibility|Kit’s bid, gate breach, petition result|Roll loaded and group misses operator|
+|Dean, officer|F2 papers, F3 pact, F5 refusal, F10 gate and petition|Fast sheets suggest advance planning|May deny opening gate to protect freight gift|View and mechanism|Any crate loaded and all four cast valid cargo votes|
+
+### Evidence register
+
+Every card is automatic and public. Put originals within reach. The final column gives the guaranteed release even if nobody speaks.
+
+|Card|Round and recipient|Observation and reliability|Facts and limit|Guaranteed|
+|---|---|---|---|---|
+|C1|1 all|Signed agreement and count, contemporary|F3, pressure only|Minute 5|
+|C2|1 all|Visitor sketch from front, approximate scale|F9, sequence not identity|Minute 5|
+|C3|1 all|Kit’s real proposal, no acceptance recorded|F5, supports human rival|Minute 5|
+|C4|1 all|Desk strip records actual cut, handwriting questionable|F7 F9 F11, no view inside|Minute 5|
+|C5|2 all|Period lesson gives tested geometry|F4 F8, possibility only|Minute 18|
+|C6|2 all|Una’s immediate inspection and measured repeat|F8 F9 F11, no operator seen|Minute 18|
+|C7|2 all|Fay’s continuous watch and measured enclosure|F8–11, no view of bench|Minute 18|
+|C8|3 all|Independent side view through inspection glass|F9, hand and object only|Minute 32|
+|C9|3 all|Jo’s retained original and account of execution|F6 F10, no optical knowledge|Minute 32|
+|C10|3 all|Recorded oral history and roll transcription|F1 F3, attachment alone insufficient|Minute 32|
+
+### Running order
+
+Allow 60 minutes. Separate A, each booklet, each card and the sealed solution. Keep B behind a screen. Supply pencils, four named finding slips with three numbered spaces each, four named cargo slips and a timer. Before lock read only A’s opening, specified SAY blocks and released cards. Show A to everyone. Give each person their own C booklet. Never circulate B.
+
+- **0–5** Read opening and SAY 1. Allow silent reading.
+- **5–18** Lay out C1–C4 and read SAY 2. Allow pairs to bargain and reconvene. If stalled use SAY 4 once at any discussion stage.
+- **18–32** Add C5–C7 and read SAY 3. Allow players to diagram positions and exchange accounts. Keep all evidence visible.
+- **32–42** Add C8–C10 and read SAY 5. Give each speaker uninterrupted time as specified, then open discussion.
+- **42–50** Read SAY 6 and collect findings face down after four minutes. Read SAY 7 and collect cargo votes after four more. Lock both sets. Advance on time even after silence. An early solution earns discussion time within the current stage only.
+- **50–60** Apply confidential key. Read E, announce findings and counts, read one ending, then announce personal results.
+
+### Public script
+
+**SAY 1**
+
+> You hold the load together. Speak in character. You may keep quiet, trade truthful recollections privately or publicly, make promises and break them. Only the explicit permission in your booklet allows a false factual claim. Label speculation as such. Keep booklets private. Public papers stay on the table, unchanged. No invented witnesses, searches or physical tests. You may draw what you think happened.
+
+**SAY 2**
+
+> Here are the first papers. Find someone who stood where you couldn’t. Ask what they could actually see. Consider what each crate would cost you.
+
+**SAY 3**
+
+> The classroom staff have answered. Build two accounts that fit as much as possible. Where would each person or object have to stand?
+
+**SAY 4**
+
+> Pick one minute. Walk a finger along the route from the bus to the rock wall. Who could contradict each step?
+
+**SAY 5**
+
+> These are the final papers. Kit and Ruth have one minute each to present competing explanations. Sol and Dean have one minute each to challenge them. Then in cast order everyone has one minute to answer accusations or defend an account, including their own. Use the remaining time to bargain openly.
+
+**SAY 6**
+
+> Write independently under your name. First, who directly produced the second figure? Second, how was it made to appear during the signal? Third, what specific result was intended and how was the crowd meant to help? Give one answer per question. Three matching answers establish a group finding on that question. Blanks, conflicting alternatives and abstentions give no support. A tie or fewer than three leaves it unresolved. Findings cannot be amended after collection.
+
+**SAY 7**
+
+> On your named cargo slip write Roll, Trainer or Empty. Three votes for one crate load it. Otherwise the bus leaves empty, including on a tie. Silence, an abstention or multiple choices count as invalid. Empty is a valid vote. Your finding does not restrict your vote. Once collected, these slips are final.
+
+---
+
+## DM ONLY — lock decisions first
+
+Count equivalent meanings separately per question. Three matching wrong answers establish a wrong finding. Unresolved and wrong both miss. Announce accuracy out of three independently of cargo.
+
+1. **Sol Pike** or unambiguous producer. C7 confines operation to Sol, C8 confirms active manipulation. Kit’s proposed substitute in C3 could not have entered.
+2. **A tin or miniature cutout lifted into candlelight to throw an enlarged shadow on the blind during darkness.** Accept equivalent materials or wording. C2’s fixed defect recurs in C6, C5 explains scale, C8 establishes execution. C4’s outage alone cannot form that outline.
+3. **Use the apparent return of Len or a dead railman to mobilise signatures or public pressure for loading the roll.** C9 ties a planned second figure to a specific campaign and records follow-through. C1 and C10 explain urgency and personal interest. Mere theatrical tribute or selling tickets misses.
+
+Apply first matching ending after E. A valid named slip has exactly one permitted choice and belongs to its voter. Count at most one per person.
+
+1. **Three or more Roll** — “The archive straps down twelve names. By morning the brass levers will be tangled in wire. At the gate someone asks if the archive will keep the petition too.”
+2. **Three or more Trainer** — “The levers ride out under canvas. The apprentices will learn the weight of a wrong move. Kit has until sunrise to copy the names by hand.”
+3. **Otherwise** — “The empty rack rattles like a loose coupling. In the yard two pale crates keep each other company under the first stars.”
+
+Test each independently. Kit needs Roll loaded and her valid Roll vote. Ruth needs Trainer loaded and finding two correct. Sol needs Roll loaded and finding one wrong or unresolved. Dean needs a crate loaded and four valid cargo votes, including any valid Empty votes. Announce each success by name or say nobody succeeded.
+
+# C. Private booklets
+
+## Kit Moss · Family representative
+
+You learned to read upside down by following your uncle Abel’s finger across the anniversary list from the far side of a table. For six years you and Sol have shared the reading. You say Len Moss. Sol closes with his father’s name. Yesterday you counted only three hands for the roll.
+
+At two today you took a spare railway cap to Dean at the bus gate. You asked him to appear beside Abel dressed like him, a glimpse of the brothers together. Dean said no and put the cap away in his bag. You left embarrassed. You may falsely claim you never proposed an impersonation. You fear the families will take the reading away from you.
+
+At 17:43 you lent Abel Len’s whistle. You stayed close enough to see his thumb rub the dent in it. In the dark you saw the other arm up before Abel moved. You suspect someone had practised. You never saw behind the cloth.
+
+Ask Dean first, “Where did that cap end up?” Trade the timing of the arm for an account of the lobby. You can back Ruth’s teaching work or spend your vote on the names you know by heart.
+
+**You succeed if the roll is loaded and you personally vote Roll.**
+
+## Ruth Vale · Electrical instructor
+
+Last spring you carried a trainer application to Dean’s office with a grease mark across the freight estimate. He sent it back with the cost circled. Yesterday he announced a donated ride. Nineteen hands went up for your machine. You let yourself imagine the first lesson.
+
+At four yesterday you showed Sol how an old tin figure casts a giant shadow with a candle. He took the figure and socket away on a tray. You thought he wanted props for the farewell. Now you wonder whether he tried the lesson himself.
+
+At 17:20 today Sol asked for darkness during Abel’s remembrance. You agreed. After he left you signed both operator spaces yourself. You may falsely say two operators signed. Losing your licence would cost the hall its only electrical instructor.
+
+You stood at the desk and cut the lights at 17:44, restoring them at 17:47. You could see the meter and precious little else.
+
+Ask Sol first, “What did you do with my loan?” Offer the bench lesson in return for someone’s description of the figure. Decide whether to expose a possible use of teaching gear that might make Dean nervous about sending more to the hall.
+
+**You succeed if the trainer is loaded and the group correctly finds how the figure appeared.**
+
+## Sol Pike · Tour producer
+
+For six anniversaries Kit has left the last line of the roll to you. Your father died on that ore train. Yesterday nineteen people chose a machine and three chose the roll. You heard the applause.
+
+Ruth taught you the candle trick yesterday afternoon and lent you the tin man and socket. Today at four you gave Jo a written cue to gather signatures for the roll when the double appeared. You asked Abel only to give the danger signal. At 17:20 you arranged darkness with Ruth for the remembrance.
+
+At 17:37 you took your covered tray into the bay. You lit a candle on the marked bench. Two minute ticks after lights out you raised the tin man into its socket. You heard someone shout Len’s name. You left everything behind when you walked out at 17:48. You couldn’t see whether Jo got a single signature.
+
+You may falsely deny staging or operating the double. If the crowd feels used, the names may go down with the building.
+
+Ask Dean first, “Did anyone actually sign?” Trade your knowledge of Abel’s innocent instructions for support. You can clear Ruth of planning the trick by explaining exactly what you asked her to do.
+
+**You succeed if the roll is loaded and the group’s finding on who produced the figure is wrong or unresolved.**
+
+## Dean Rio · Collections officer
+
+You returned Ruth’s application last spring because the county couldn’t pay freight. Yesterday you finally brought her good news. You explained the donated rack and the voting agreement to all four signatories. You watched the trainer win the straw poll.
+
+At two today Kit offered you a spare cap and asked you to dress like Abel for a surprise appearance beside him. You refused. The cap is still in your satchel. You worry that producing it will make you look like an accomplice.
+
+At 17:46 you were in the lobby. You heard “Len!” from down the corridor. Jo had sheets open almost before the echo died. You suspect advance planning. You saw no figure yourself.
+
+You waved people through the freight gate to ease the crush despite the donor’s ban on public access. You may falsely deny opening it. The donor might withdraw next year’s offer.
+
+Ask Kit first, “Did you recruit anyone after me?” Trade your account of Jo’s speed for news from the classroom. Decide whether protecting Kit’s confidence is worth letting suspicion fall on Ruth’s crew. Get everyone to put a valid choice on paper.
+
+**You succeed if either crate is loaded and all four people cast valid cargo votes.**
+
+# D. Evidence cards
+
+### C1
+*Round 1 · Minute 5 · Everyone*
+
+**Red Basin Freight Gift · 17 October · Dean Rio**
+
+One rack, one certified crate. No public passage through freight gate. Three of four signatories must name the same crate. No mandate means no load. Yard surrendered at sunrise after final tour.
+
+Trial show of hands witnessed by all four — trainer 19, memorial roll 3.
+
+### C2
+*Round 1 · Minute 5 · Everyone*
+
+**Visitor sketch · 18 October, 17:50 · E. Lee**
+
+From midway down the corridor I drew Abel against a pale rectangle. A black man almost his height stands on the cloth to his left. I’ve drawn a little triangular bite of light in the black elbow. That arm was up already when Abel raised his. I heard somebody behind me call “Len!”
+
+### C3
+*Round 1 · Minute 5 · Everyone*
+
+**Message shown by Dean · 18 October, 13:42 · Kit Moss**
+
+Meet at the gate at two. I have the other cap. Same blue coat as Abel, please. For one second I want them to see both brothers standing there.
+
+### C4
+*Round 1 · Minute 5 · Everyone*
+
+**Switch desk paper strip · 18 October**
+
+17:44 classroom and corridor lamp bank OFF  
+17:47 classroom and corridor lamp bank ON
+
+Operator signatures in blue pencil — R Vale / R Vale. Both have the same long tail on the V.
+
+### C5
+*Round 2 · Minute 18 · Everyone*
+
+**Lesson plate inside classroom bench · Railway School, 1962**
+
+For night signalling practice pull the white blind taut. Place one candle at the brass zero. Set the ten-inch signalman twenty inches from the flame toward the blind. At ten feet from flame to cloth his shadow stands sixty inches tall. Lift by the foot tab. Keep fingers below the bench lip.
+
+### C6
+*Round 2 · Minute 18 · Everyone*
+
+**Conservation intake · Una Bell · 18 October, 17:49–17:54**
+
+I put out a burning candle on brass zero. Tin man upright in twenty-inch slot. Triangular chip through raised elbow. Before packing I relit the candle in the dark bay and traced the image on tissue against the blind. Height sixty inches. Bright triangular gap at elbow. Snuffed again. Tray, socket and figure bagged together.
+
+### C7
+*Round 2 · Minute 18 · Everyone*
+
+**Porter’s clearance statement · Fay Linn · 18 October, 17:51**
+
+I walked the entire shallow bay at 17:35. Bare bench, no people. Rock back wall, fixed side glass, blind fastened floor to ceiling. One way round at the right. I sat in that opening continuously until Una relieved me. Sol Pike passed in at 17:37 carrying a covered tray and out empty-handed at 17:48. Nobody else crossed either way before Una entered.
+
+### C8
+*Round 3 · Minute 32 · Everyone*
+
+**Junior visitor’s field journal · Nell Yu · 18 October**
+
+17:46 by the ticks. I was pressed against the little inspection glass beside the porter. I saw a hand lift a small metal fellow by his boots in front of a yellow flame. The big black arm came up on the cloth at that very instant. The top of the glass was too low to see a face.
+
+### C9
+*Round 3 · Minute 32 · Everyone*
+
+**Folded cue retained by petition steward Jo West · 18 October**
+
+“Jo, wait for the second signalman. While they’re thinking of the men we lost, get their names under SEND THE ROLL. Take the sheets straight to the four who choose the load. We need to turn yesterday around. Sol.”
+
+Jo’s pencil addition — Sol handed me this at four. Opened sheets on the shout at 17:46. Thirty-one signatures by 17:55.
+
+### C10
+*Round 3 · Minute 32 · Everyone*
+
+**County oral history · recorded 12 September · Sol Pike**
+
+“On that roll Len Moss comes first and my father Ben Pike comes last. Kit and I read it every year. I can still hear Dad teaching me the danger signal with a spoon at breakfast. If they crush that canvas I don’t know where I’ll go to say his name.”
+
+Catalogue check — first and last entries match recording.
+
+# E. Sealed solution
+
+Sol Pike made the double. He wanted the crowd to rescue his father’s memorial by putting pressure on the four people with votes. Yesterday’s nineteen to three defeat gave him a deadline and a reason to intervene (C1, C10). His cue to Jo names the second signalman in advance and specifies exactly what to do with the resulting emotion. Jo followed it and collected thirty-one signatures (C9).
+
+Kit really did propose a living double (C3). Imagine Dean accepting. Where could he stand? Fay cleared the enclosed bay at 17:35 and watched its only entrance. Sol alone went in at 17:37 and stayed through the performance (C7). Even a second man standing out front would fail to explain what Nell saw through the glass (C8).
+
+Ruth cut the lamp bank at 17:44. The duplicated signature conceals a shortcut in staffing. The strip establishes darkness and restoration at 17:47 (C4). Inside the bay an independent flame kept burning. At 17:46 a hand lifted the metal signalman into the light. Nell saw the movement and the giant arm together (C8). Sol had put the little man into position a beat before Abel gave his signal. That explains the uncanny lead in the visitor’s sketch (C2).
+
+The school’s ten-inch figure could stand five feet tall in shadow at the marked distances (C5). Sol left empty-handed at 17:48 (C7). Una found the apparatus still set and reproduced even the bright wound in the elbow (C6, C2). Her test establishes what the equipment could do. Nell establishes what it did.
+
+The cry of “Len!” came from the crowd. Sol had counted on recognition. What that recognition is worth in the baggage rack belongs to the four of you.
