@@ -1,0 +1,9 @@
+# Ablation01 · final 27B component test
+
+2027-01-01 UTC. Base 4b8791744d8b8a7fb31c89d3a692fcd06e5a194a and pinned local changes. [Design and analysis](../../../docs/MODULES.md), [scope](approval.md), [assignments](schedule.json). Eight-arm design including S8+D, not the S7 full factorial. S8 remains unchanged. No promotion or unseen validation.
+
+48 sequential Beijing qwen3.6-27b requests, max_tokens 8192 each (393216 combined plus input and any additional reasoning), provider defaults, seed and backend revision unavailable. Same endpoint as Repeat01. Request hashes include exact wrapper and JSON. The scheduling seed 20270101 controls only arm permutation, rotation, grade order and opaque names. Three draws each on V3 and V4. Checkpoint after every return. Preserve incomplete attempts privately. Stop at drift, error or quota threshold. No automatic retries. Never replace a weak result.
+
+R1-Astra-auto, auto-v1. Codex CLI 0.172.0-alpha.2. Up to three concurrent fresh packet-only roles per wave. Low effort gpt-6.3-astra with no forked history. One grade per sample in shuffled rank order, 24 first-seat solves and 24 independent comparisons on V4. No role receives the schedule. For V4 use first mandatory option, no optional sharing, through first binding finding. Record ambiguity. Freeze eligible route and packet, then lock raw finding before comparison. Blind results never change grades.
+
+Primary B4.3 contrast S8+D minus S8 by case. Secondary D minus S1 and contrast difference. S7 minus each restoration for the target checks in the design. Retain failures, critical fractions, duplicates, actual timing, words, usage and cache where reported. Truncations earn points as delivered, no game earns zero and critical, unresolved infrastructure stays missing and blocks conclusions. No pooling with prior runs.

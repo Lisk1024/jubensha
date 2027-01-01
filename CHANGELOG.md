@@ -1,5 +1,25 @@
 # Change log
 
+## 2027-01-01 · Closed Internal01 with missing observations
+
+[Five-arm report](evaluation/runs/internal01/report.md) records 26 returns, four missing, 25 anonymous grades and 13 blind comparisons. Excluding two incomplete S1 pairs reverses the S8 mean difference. Logged the c28 delivery deviation. No release change.
+
+## 2027-01-01 · S8 internal study registered offline
+
+[Internal01](evaluation/runs/internal01/campaign.md) splits the originality, starting knowledge and timeline edits. Both controls match the earlier request bytes. No external requests during preflight.
+
+## 2027-01-01 · Completed the final 27B component study
+
+Archived [48 outcomes and 95 independent role records](evaluation/runs/ablation01/report.md). Three late supplements recovered the original service failures. Preserved two truncations, one no-game response and the c13 blind packet exclusion. No module cleared the two-case screen. S8 and the submission package remain unchanged.
+
+## 2027-01-01 · Started the final 27B component study
+
+Registered the [eight-arm campaign](evaluation/runs/ablation01/campaign.md) and [user-approved wave schedule](evaluation/runs/ablation01/amendment.md). Retained the original serial schedule for audit.
+
+## 2027-01-01 · Mapped S0–S8 and checked ablation variants
+
+Added the [module review](docs/MODULES.md) and [offline assembler](evaluation/module_audit.py). Verified that adding D to S8 gives the same changed clauses and resource substitutions as adding D to S1. No new games or scores.
+
 ## 2026-12-29 · Typeset the S8 group report
 
 Checked §§8–9 against the course PDF. Added the [PDF build](evaluation/typeset_s8.py), seven section bookmarks and a vector workflow. Verified nine pages, four JSON examples and unchanged Skill and game files.

@@ -1,0 +1,9 @@
+## Vote for Arthur Sterling — high confidence
+
+Award Arthur the medal and salvage rights. The rule rewards whoever performed the critical action inside the Classroom (P1, P3). Arthur remembers replacing the heavy Smoking Candle with the vanilla decoy himself (P2). Beatrice’s whistle may have helped him, but his account places her outside (P2, P7).
+
+**Sequence and motive — high confidence from Arthur’s private account.** Arthur bought the contraband and was the smoker. To avoid discovery, he brought a decoy into the Classroom, swapped the candles, got the Smoking Candle’s smell on his left cuff and hid it in the vent in a panic (P2). He heard Beatrice whistle, though the exact timing and intended signal are unknown (P2, P7). Twenty years later both claim sole credit, with money and control of salvage at stake (P1). Arthur privately wants the prize while concealing his smoking (P2). Beatrice’s motive remains unknown.
+
+**Corroboration and limits.** The preserved vanilla candle has a lightweight base and a dark, sulfurous smear (P4), consistent with oil transfer during the swap (medium confidence). Only Arthur’s left cuff would turn a test strip black (P6). No completed test is reported. The unsigned diary links weight, a stained cuff and the whistle to “I did the work” (P7). Its style suggests Arthur wrote it, so it offers little independent confirmation.
+
+**Strongest rival — low confidence.** Beatrice could have made the switch while Arthur handled and hid the original. That would explain her claim and his cuff (P1, P6), but contradicts his direct memory (P2). An independent account identifying who placed the decoy would distinguish the two stories. Cecil claims to have seen the deed but gives no details here (P1). Whether the swap actually saved the school remains unverified (P1, P3).

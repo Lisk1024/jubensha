@@ -1,0 +1,1 @@
+After c04 the user approved one late supplement per primary HTTP 503 or read timeout with no body. Only after all 30 primaries. Preserve original failures and charge uncertainty. No retry of any supplement.

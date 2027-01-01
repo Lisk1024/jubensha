@@ -1,0 +1,1 @@
+2027-01-01 UTC. User explicitly approved Internal01 while quota is invisible after two 403 responses. This exception covers this campaign only. 30 fresh 27B requests and up to 60 independent reviews at unknown cost. Stop at known remaining capacity of 20% or below in either window. No retries included.

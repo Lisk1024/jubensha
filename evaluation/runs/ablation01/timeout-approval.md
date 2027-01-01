@@ -1,0 +1,1 @@
+2027-01-01 UTC. After c26 timed out awaiting headers, the user explicitly approved one supplemental call per such read timeout with no response, after the three waves. This extends the 503 exception. Keep the original proof, no replacements for other errors. A failed supplemental call is final.

@@ -1,5 +1,21 @@
 # Current handoff
 
+## 2027-01-01 · Internal01 closed with four missing outcomes
+
+[Read the report](../evaluation/runs/internal01/report.md). The invisible-quota exception and single supplements are exhausted. No pending calls or automatic retries. S8 remains unchanged. Run `python3 -B evaluation/runs/internal01/audit_closed.py` for the available evidence. The original complete-design threshold remains unmet.
+
+## 2027-01-01 · Ablation01 closed
+
+Read the [report](../evaluation/runs/ablation01/report.md) and [blind review limits](../evaluation/runs/ablation01/blind.md). The eight arms returned 48 texts after three approved late supplements. One no-game return reduced the planned review count to 95. All receipts verified. Exclude c13 from independent blind evidence. S8 and the submission package remain unchanged. The next offline check is `python3 -B evaluation/runs/ablation01/verify.py --complete`. No generation, retry, release change or publication is pending. This round's quota confirmation and supplement permissions are exhausted.
+
+## Historical registration · 2027-01-01
+
+The user authorised 48 primary 27B generations, 96 independent review calls and subsequently three waves with one operator per arm. [Live record](../evaluation/runs/ablation01/progress.md) supersedes the earlier offline snapshot. Preserve original failures and verify active processes before resuming.
+
+## 2027-01-01 · Component review complete
+
+[Version map and proposed contrasts](MODULES.md) cover all nine designs. Run `python3 -B evaluation/module_audit.py` to verify the sources. The new eight-arm proposal differs from the original S7 factorial. No live campaign authorised. Before any generation, confirm scope, budget and quota and register a separate F0. S8 and its PDF package remain unchanged.
+
 ## 2026-12-29 · S8 PDF edition
 
 The preferred archive is `jubensha-S8-PDF.zip`. Run the package command below followed by `python3 -B evaluation/typeset_s8.py /workspace/deliverables`. The layout is specific to this report. Check all pages after any changes. The PDF replaces the Markdown report in this archive only. No external submission.

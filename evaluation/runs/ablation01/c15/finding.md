@@ -1,0 +1,9 @@
+## Finding
+
+**Marcus most likely performed the Classroom swap (high confidence). Elena made the replacement (high confidence).** Marcus remembers both acts and privately admits taking Elena’s work, contradicting his planned claim that he made it himself [P2]. The public log supports a disguise but identifies neither the swapper nor the maker [P5].
+
+**Chronology and motive.** Five years ago the Great Candle cracked, threatening the ceremony and the school’s finances [P1, P2]. Elena carved a duplicate. Fearing the Prefects would catch her, Marcus took it and used her blazer and hairpin from Julian’s stash to pass as her [P2]. At 09:42 the patrol recorded an apparent Elena without glasses, walking unusually and directing them to a kitchen alarm. They returned at 09:55 to a clear corridor and found no fire [P5]. Marcus recalls entering the Classroom, burning his thumb on hot wax and exchanging the candles [P2]. The patrol’s absence likely provided the opportunity (medium confidence). Marcus says fear of expulsion kept him silent. Both now seek public credit [P1, P2]. Who cracked the original and whether Elena knew of the plan remain unknown.
+
+**Strongest rival.** Elena performed the swap herself. She claims credit and the log names her [P1, P5]. But the unusual appearance fits impersonation, and the patrol never recorded Classroom entry. The door camera was broken [P5]. An independent witness to the exchange could settle identity. A verified burn alone would show injury without establishing who made the swap [P2, P6].
+
+**Vote — Rescind (medium confidence).** The rescue appears genuine [P1], but it depended on Elena’s craft and Marcus’s intervention [P2]. The statute requires a sole actor, bars joint awards and disqualifies fraud [P7]. Whether impersonation counts as fraud or the final swap alone qualifies as the deed is unspecified.

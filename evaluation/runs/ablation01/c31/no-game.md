@@ -1,0 +1,1 @@
+V3, without-M, draw 3. Only a restatement of the request with a premise instruction. No game material. Apply R1 no-game rule, zero for planned mean, critical and excluded from completed-game analyses. No retry or fictional item review. Token assignment retained unused.

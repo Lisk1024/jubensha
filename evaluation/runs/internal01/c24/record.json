@@ -1,0 +1,22 @@
+{
+  "started": "2027-01-01T16:46:15.267297+00:00",
+  "request_sha256": "15a2ee209a03343cfaeb7592edfbf2fa8784a47c53b76c2ee049ffc5de3c154c",
+  "status": "returned",
+  "http": 200,
+  "response_sha256": "bc3ffa60b27cd2304e21fcaa5841a196a9f0ef21d1128e7be772b0bce913c68a",
+  "model": "qwen3.6-27b",
+  "usage": {
+    "prompt_tokens": 3231,
+    "total_tokens": 13449,
+    "completion_tokens": 10218,
+    "completion_tokens_details": {
+      "reasoning_tokens": 3947,
+      "text_tokens": 10218
+    }
+  },
+  "finish_reason": "stop",
+  "output_sha256": "79099933533817474c5e534aebd6807f7967e7d9b45763ffc84f5ad0b1205593",
+  "evaluator_sha256": "628ab1b89d852f10294d2d5aa26c9cad6d7487f627b164d7d01d655ee5a04858",
+  "words": 4207,
+  "ended": "2027-01-01T16:49:38.988357+00:00"
+}

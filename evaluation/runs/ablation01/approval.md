@@ -1,0 +1,1 @@
+2027-01-01 UTC. User explicitly requested full eight-arm 27B campaign with parallel subagents. Two Codex usage checks returned 403. User confirmed both windows above 20% and directed continuation for 48 generations and 96 review calls at unknown cost. Pause at known remaining capacity of 20% or below in either window. No standing exception for future rounds.

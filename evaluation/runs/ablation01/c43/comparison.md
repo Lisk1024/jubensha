@@ -1,0 +1,13 @@
+**Packet eligibility.** P1 matches the public overview, P3 matches Arthur’s booklet, and P2 and P4–P7 match SAY 1–5. P2 includes a staging cue already apparent from P1. Arthur receives no cards under B, Evidence Matrix. P6 announces distribution without conveying contents. No trade, peer testimony, or conditional SAY 6 is recorded. No substantive leakage or lucky guess is evident.
+
+| Dimension | Packet | Solver claim | Sealed solution | Verdict |
+|---|---|---|---|---|
+| Truth | P1, P3 | Arthur likely prevented the leak alone. Belinda’s contribution remains unproven. | E, The Truth and Deduction Path 4 confirm Arthur alone and Belinda’s fraud. | supported match for sole agency, with fraud left open |
+| Cause | P1, P3 | Arthur’s theft created the danger he corrected. | E, The Truth identifies the theft and concealment of the exams. | supported match |
+| Motive | P1, P3 | Arthur played a joke, panicked, then sought to protect his reputation and deny Belinda the award. Belinda’s deeper aims are unknown. | E, The Truth confirms prank and alarm. Deduction Path 4 establishes deliberate exploitation of the illusion. B, The Truth separately gives prestige or revenge. | partial |
+| Mechanism | P3, P6 | Arthur melted the seal with a lavender beeswax candle. The repair and shadows remain unexplained. | E, The Truth and Deduction Path 1–3 specify box return, direct and reflected shadows, and the allergy argument against Belinda. | partial |
+| Timeline | P1–P3 | Theft, panic and repair occurred years before the rival claims at the toast. | E, The Truth adds concealment in the classroom and a return with the candle before melting the seal and returning the box. | partial |
+
+**Evidence and alternatives.** No decisive eligible clue was overlooked. P3’s suggestion that Florence could support solo action reinforces the solver’s request for the layout. Other leads include Diana’s wax knowledge and Edmund’s health knowledge [P1], plus Edmund’s alliance [P3]. Florence’s C1 and Charles’s C2 explain how one person could produce synchronized shadows with one voice. Diana’s C3 and Edmund’s C4 strongly challenge participation near the wax. Neither pair independently rules out a separate step elsewhere. That low-confidence alternative is legitimate from the packet, though E rejects it. The solver did not claim the hypothetical step occurred.
+
+**Overall.** Arthur’s private memory supports the central finding. Independent corroboration depends on peers, and the packet alone leaves the full sequence unresolved. This does not establish a game defect. “Neither” is permitted [P1, P7]. Publicly naming Arthur as thief while denying the award would invoke E’s specific exposure outcome. No score changed.

@@ -1,5 +1,11 @@
 # Jubensha
 
+[S8 internal study · closed with four missing](evaluation/runs/internal01/report.md) · [Matched comparisons](evaluation/runs/internal01/evidence.md)
+
+[Final 27B ablation](evaluation/runs/ablation01/report.md) · [48 outcomes](evaluation/runs/ablation01/evidence.md) · [24 blind comparisons](evaluation/runs/ablation01/blind.md)
+
+[S0–S8 module map and final ablation options](docs/MODULES.md) · [Offline assembly check](evaluation/module_audit.py)
+
 [Download the S8 PDF submission](deliverables/jubensha-S8-PDF.zip) · [Read the report](deliverables/report.pdf) · [Skill](deliverables/jubensha-skill.zip) · [Game and input](deliverables/jubensha-game.zip)
 
 For the **PDF submission**, run the Markdown build below first, then `python3 -B evaluation/typeset_s8.py /workspace/deliverables`. The [typesetter](evaluation/typeset_s8.py) uses Python ReportLab and Liberation fonts for this fixed S8 layout. Use `jubensha-S8-PDF.zip` for the PDF version.

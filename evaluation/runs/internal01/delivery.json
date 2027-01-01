@@ -1,0 +1,410 @@
+{
+  "y6137": {
+    "cell": "c06",
+    "role": "solve",
+    "prepared": "2027-01-01T16:21:58.169708+00:00",
+    "answered": "2027-01-01T16:22:18.443262+00:00",
+    "packet": "c1cf158c085b4591bd38618cd51bb558731d9d54047619c37da96506b22136b6",
+    "answer": "e0aa888057e57b9c004be1fc10a3d1ac228d762bb8d682340f3c9ee9eb4d1283"
+  },
+  "y3721": {
+    "cell": "c07",
+    "role": "solve",
+    "prepared": "2027-01-01T16:21:58.171318+00:00",
+    "answered": "2027-01-01T16:22:27.024794+00:00",
+    "packet": "89220da13d13ff8975a8ac09908ff89bbf2d2069c8bce8a24ea71c5816e6746d",
+    "answer": "3d2ece9bf09e97a7c0b64bd4b39a652196c4036581082c6d6ed1ad3bab6280ae"
+  },
+  "y1441": {
+    "cell": "c08",
+    "role": "solve",
+    "prepared": "2027-01-01T16:21:58.173097+00:00",
+    "answered": "2027-01-01T16:22:36.727316+00:00",
+    "packet": "2a3f407a9821fe4b62b384d6ed8687087aa5f7a2355d2c2266e9c91c588f3e1b",
+    "answer": "acfb639c0bca1869c4d087c25984734fd1850a3457808cabc57323a68225c156"
+  },
+  "y5302": {
+    "cell": "c06",
+    "role": "compare",
+    "prepared": "2027-01-01T16:22:42.038807+00:00",
+    "answered": "2027-01-01T16:23:33.579006+00:00",
+    "packet": "510aba3791fc83cfb96c8c836f2bbe1060003dafa44d8d5fcc372c6156199b2d",
+    "answer": "f0c7972a094db83efd6137086c857a2284b4eb2eb8116f6dcd80aed2c3298308"
+  },
+  "y5772": {
+    "cell": "c07",
+    "role": "compare",
+    "prepared": "2027-01-01T16:22:42.042736+00:00",
+    "answered": "2027-01-01T16:23:29.084188+00:00",
+    "packet": "181a3446ce6579d4fde75b0e71d037828e99c426489f5df43f41c32b1dd8e4b2",
+    "answer": "703edeb77c1c6bfd459283993d4ff9540571e45dfc6d617c2f9c69e6dc779e9f"
+  },
+  "y5235": {
+    "cell": "c08",
+    "role": "compare",
+    "prepared": "2027-01-01T16:22:42.045632+00:00",
+    "answered": "2027-01-01T16:23:50.614056+00:00",
+    "packet": "c1d14542745b5ce480f320ac3694ee090899d2043b0f9e6d30dfe47098bfa15d",
+    "answer": "347881469bc6d50e07b9f954e98ee3003d31c3edcdb4ca951b9c6083a798f6c1"
+  },
+  "y3514": {
+    "cell": "c09",
+    "role": "solve",
+    "prepared": "2027-01-01T16:25:18.654775+00:00",
+    "answered": "2027-01-01T16:25:40.180132+00:00",
+    "packet": "332be7b6463e4d623693c78088e75009e24079a650fa8ef74137f7b1b1bd285a",
+    "answer": "5f06895bc93450370eedcb021ce53b1c5deef6746e59d94f4bc00a094a619c9c"
+  },
+  "y2243": {
+    "cell": "c09",
+    "role": "compare",
+    "prepared": "2027-01-01T16:25:47.278058+00:00",
+    "answered": "2027-01-01T16:26:33.185293+00:00",
+    "packet": "6029ba8a7c243809ecb13f1b9905184285e809ab89e6b8b50b27ddf8432d87a0",
+    "answer": "87aec36ec0a1b8a8f916da5563187fc601c5cc6c9d6258d9b796bd538ba6e22e"
+  },
+  "y7560": {
+    "cell": "c11",
+    "role": "solve",
+    "prepared": "2027-01-01T16:29:54.272536+00:00",
+    "answered": "2027-01-01T16:30:16.339253+00:00",
+    "packet": "b0e68b1069d7e21fe8e61c1b7fdf2adde85b78e6583c2ec362c6689bb7940e4a",
+    "answer": "1f346b727b45927726b5e31ce6476f05c6e5f9f9b5341209c28181310bcc6866"
+  },
+  "y7943": {
+    "cell": "c13",
+    "role": "solve",
+    "prepared": "2027-01-01T16:29:54.273801+00:00",
+    "answered": "2027-01-01T16:30:23.093220+00:00",
+    "packet": "935a5084965f9a554c6bee87862e6f5b1fa2ca07bcc6cdc447216946ffa5c7ca",
+    "answer": "9d6709eb5824b0f7930e81d5fa171c7efa8aa7b79eb147e55f84454905358a5a"
+  },
+  "y1650": {
+    "cell": "c11",
+    "role": "compare",
+    "prepared": "2027-01-01T16:30:28.674798+00:00",
+    "answered": "2027-01-01T16:31:10.611965+00:00",
+    "packet": "979a5f4bdf500f7f7a40e80a59c5f66305adbac07281b7e357fb4b1e32078b46",
+    "answer": "51cffd4df67b640c62ae1fff4d7c1ae4ffa89f593197fdfb48868e89b5fbf984"
+  },
+  "y6260": {
+    "cell": "c13",
+    "role": "compare",
+    "prepared": "2027-01-01T16:30:28.677262+00:00",
+    "answered": "2027-01-01T16:31:17.383251+00:00",
+    "packet": "a0a6be9dcc552f08d82c8a77f8f36480ebe1ee6ae858593512e4fd0f9810b6eb",
+    "answer": "b79444857f7ae753df55d59f899ee9e1fb015a0c1cde8b2b4c3e077be67eaffd"
+  },
+  "y7501": {
+    "cell": "c14",
+    "role": "solve",
+    "prepared": "2027-01-01T16:34:20.718085+00:00",
+    "answered": "2027-01-01T16:34:41.831303+00:00",
+    "packet": "e6ea83a6065c345c53bef2eebc1af11ce226862f74a3412bb4c507107749e450",
+    "answer": "70b571c295b7cf7e48f1c9ad61975b580a61a14a234a3d94169a25410e4f1e76"
+  },
+  "y7425": {
+    "cell": "c15",
+    "role": "solve",
+    "prepared": "2027-01-01T16:34:20.719485+00:00",
+    "answered": "2027-01-01T16:34:48.786435+00:00",
+    "packet": "288ea87e605f16d8fc006a0930f39e70f05d46c78bb85a40e18bdf77477bbfd6",
+    "answer": "bbb6934b515b9250b42ea0b6a13f251223a03ce4b21b3e65b3a0d10bb7168ba3"
+  },
+  "y4487": {
+    "cell": "c14",
+    "role": "compare",
+    "prepared": "2027-01-01T16:34:54.567602+00:00",
+    "answered": "2027-01-01T16:35:36.419898+00:00",
+    "packet": "d36ac70833eba2aabd0755b9dec5806fd3871315dfdd59f14adce0022ab32fea",
+    "answer": "3260516dd3541617865b93406496df7a89ad28e5130a5164a16e0162b16c1074"
+  },
+  "y3229": {
+    "cell": "c15",
+    "role": "compare",
+    "prepared": "2027-01-01T16:34:54.569096+00:00",
+    "answered": "2027-01-01T16:35:32.376114+00:00",
+    "packet": "473e44f2ccfec7af6e23a1ae5b13d2ea85de4586933b4284ebc4b79697b571ea",
+    "answer": "bff7caaf856fe7939d3aad74191ac56994f3ea59fd7b8d1c80164e52bdf99b6f"
+  },
+  "y7784": {
+    "cell": "c01",
+    "role": "rate",
+    "prepared": "2027-01-01T16:42:56.968581+00:00",
+    "answered": "2027-01-01T16:44:50.481672+00:00",
+    "packet": "351ca962ad0f414380b7cf17c91d1b4d165e288704c2d00f41c9f77319f05e6e",
+    "answer": "2ebbe5a9726345ff9289e9d5048bc11656668db129ecdbd6afd0a0c7e89faad6"
+  },
+  "y9562": {
+    "cell": "c14",
+    "role": "rate",
+    "prepared": "2027-01-01T16:42:56.969745+00:00",
+    "answered": "2027-01-01T16:44:53.355991+00:00",
+    "packet": "ea1370f0c122e63304adfce1e9f47492fd687e3c45c988fcf2ae0df88e18079e",
+    "answer": "e00e91318174ac2ecbee6751b6e63d3e36b2215ec085c4d888751dd29f693c0b"
+  },
+  "y9011": {
+    "cell": "c20",
+    "role": "rate",
+    "prepared": "2027-01-01T16:42:56.964623+00:00",
+    "answered": "2027-01-01T16:44:46.939868+00:00",
+    "packet": "b8a52a1384e3991957be0ab12f49db94c9dc4488f3c768c6dde4105ddfb6aba1",
+    "answer": "a2bf50676235caac91ce7cfdfcd911ce86c5240cf6fb879abab69d4ffbfac8e3"
+  },
+  "y2433": {
+    "cell": "c13",
+    "role": "rate",
+    "prepared": "2027-01-01T16:42:56.972729+00:00",
+    "answered": "2027-01-01T16:46:32.242269+00:00",
+    "packet": "fce86eedc538fd1e67cfdc49718dc13b10ae21ab9508420e770ddd1a63c6ddcd",
+    "answer": "f86f53482bf8e1a1d73bdc5266c0f14168e1b9657927313e3fe190a16df8956c"
+  },
+  "y2730": {
+    "cell": "c27",
+    "role": "solve",
+    "prepared": "2027-01-01T16:55:38.214003+00:00",
+    "answered": "2027-01-01T16:56:10.984065+00:00",
+    "packet": "cb007450d6acb4b336c978dfb92eb7dc1c2a626d3acb2592883246d45685ab8b",
+    "answer": "a1cb94312771532fba79a9c32dc17b66ae31bff56fd42eb39c9eb50a169b5dcc"
+  },
+  "y4401": {
+    "cell": "c28",
+    "role": "solve",
+    "prepared": "2027-01-01T16:55:38.215365+00:00",
+    "answered": "2027-01-01T16:56:08.704170+00:00",
+    "packet": "a78447ddb7f3ce8ec9bbe16f913263b0c47c853aac83fe5f5a80b3370d3e8dd9",
+    "answer": "8bcce7606631f435b67516e9dfbe61e2c98b2ba06a0d5535b2d5d71ce41f88d6"
+  },
+  "y5625": {
+    "cell": "c27",
+    "role": "compare",
+    "prepared": "2027-01-01T16:56:16.760398+00:00",
+    "answered": "2027-01-01T16:57:06.635082+00:00",
+    "packet": "3bc3253824d735657b3724553b3875833ec9ddf0bf7d1af6660dc84758b53b9b",
+    "answer": "a80129d771bcd4ae6b31bbf12fba3ae2cf337095efe19732e0e940bef690c346"
+  },
+  "y3364": {
+    "cell": "c28",
+    "role": "compare",
+    "prepared": "2027-01-01T16:56:16.763194+00:00",
+    "answered": "2027-01-01T16:57:07.332689+00:00",
+    "packet": "a4c99b6d670ac824b2d8ee854fe751ed2065ae1f0b6c28ea4339e1e2ef3c3b9a",
+    "answer": "35efaa997bf5d931cca5311e319e73e7a55e649d877f0825fdf6808217dd621a"
+  },
+  "y6562": {
+    "cell": "c29",
+    "role": "solve",
+    "prepared": "2027-01-01T16:58:52.244215+00:00",
+    "answered": "2027-01-01T16:59:15.417859+00:00",
+    "packet": "a8f4a13a92884b51094bc236c9c74db2a6532a184f13ecc5aa962a62f871e99f",
+    "answer": "d0b5fb0da6f1563abc613a763d5498ca1cb54450875ca3f5563e512a406f96d5"
+  },
+  "y2902": {
+    "cell": "c30",
+    "role": "solve",
+    "prepared": "2027-01-01T16:58:52.246221+00:00",
+    "answered": "2027-01-01T16:59:28.561683+00:00",
+    "packet": "c08dbf49064e87fcac1a229710b138afba5060b5cc47192b1714363815bd80ab",
+    "answer": "e8976de11275cc6cd67df5a9cba6a36ca6a7bce9a1c560e08e07d5c79ba08515"
+  },
+  "y9144": {
+    "cell": "c29",
+    "role": "compare",
+    "prepared": "2027-01-01T16:59:33.541728+00:00",
+    "answered": "2027-01-01T17:00:23.265582+00:00",
+    "packet": "2b35da1a5c36051413888b377261e8d97600f9c53ee63853cc8941b3a7d97ed6",
+    "answer": "6b65c1e5775b25ea7a9e69787108f097efb8c7efbfe183cfaf936fb1f7bbb6cc"
+  },
+  "y3323": {
+    "cell": "c30",
+    "role": "compare",
+    "prepared": "2027-01-01T16:59:33.550122+00:00",
+    "answered": "2027-01-01T17:00:25.773292+00:00",
+    "packet": "d9e14adf8a34fae0bf189ddeaffd75ea0bdb0696f263004a1d497265ce95c3e5",
+    "answer": "421ef5deea6387749391449bb729fdf95000c21ad4a407450996fe24a048061e"
+  },
+  "y6876": {
+    "cell": "c02",
+    "role": "rate",
+    "prepared": "2027-01-01T17:03:52.463590+00:00",
+    "answered": "2027-01-01T17:05:50.258365+00:00",
+    "packet": "738ae6e3b23470d788b0b2b462407c02b7dbe7c08eeb35a676b5e35eb3ab4d1c",
+    "answer": "dae55d1995f181d170f4b891d2aaf6a307ea935ee88dd1f8a2bcfc3ac00c6b9d"
+  },
+  "y2867": {
+    "cell": "c10",
+    "role": "rate",
+    "prepared": "2027-01-01T17:03:52.456371+00:00",
+    "answered": "2027-01-01T17:05:34.618808+00:00",
+    "packet": "2fe92809ec20c4164d23be34f1d8b679237cf8d47375b5ed1c8f96830bd0140d",
+    "answer": "41e96873bedb565bad46987a0ce520cfc37f7766c1cb8d5c5fcf97e4c16f1d9d"
+  },
+  "y9479": {
+    "cell": "c10",
+    "role": "solve",
+    "prepared": "2027-01-01T17:04:29.368078+00:00",
+    "answered": "2027-01-01T17:06:00.273792+00:00",
+    "packet": "9ffd2a934d40ce8b640c54a1fbbe8fd36cd873b64a4f51f9fff45384a28b062f",
+    "answer": "8a3ee54e32814a38fc7afbcb60e66e5a5604e015cae5980a1a14a132a5f5ba80"
+  },
+  "y7778": {
+    "cell": "c09",
+    "role": "rate",
+    "prepared": "2027-01-01T17:03:52.469309+00:00",
+    "answered": "2027-01-01T17:06:16.877906+00:00",
+    "packet": "83f7c11ec786a0ce6aa77a9fb629992e467b82648fc2c5ac110f16125d3d086a",
+    "answer": "2fda0c7a6bddf2f5a534451f586494509715dbbaa4eb2b6ed4a16e17866da73b"
+  },
+  "y3111": {
+    "cell": "c10",
+    "role": "compare",
+    "prepared": "2027-01-01T17:06:06.440111+00:00",
+    "answered": "2027-01-01T17:06:50.529273+00:00",
+    "packet": "e7c068ded4d6a67802d5c8d44ae8b08ddc91e84050a264368ecde3abcbdfdcf2",
+    "answer": "2d4b5e6402adb5a4b7738ebda9951ca7a7717904943390f1ad31a75d0a3aba25"
+  },
+  "y8208": {
+    "cell": "c15",
+    "role": "rate",
+    "prepared": "2027-01-01T17:08:13.061839+00:00",
+    "answered": "2027-01-01T17:09:31.094525+00:00",
+    "packet": "e98da49559f3c9b49f394f18a8731bb4c5478183f8bacb867a388667cb1ad6a0",
+    "answer": "ee5c14a591d2bac04010ee16836b303aae2f5ad7423f8b2aa078a4215653929f"
+  },
+  "y6522": {
+    "cell": "c24",
+    "role": "rate",
+    "prepared": "2027-01-01T17:08:13.065552+00:00",
+    "answered": "2027-01-01T17:10:29.413507+00:00",
+    "packet": "628ab1b89d852f10294d2d5aa26c9cad6d7487f627b164d7d01d655ee5a04858",
+    "answer": "41af5a11f808201c905bb13c8372b6cce0ead42f2c348e28f9e58b289714c497"
+  },
+  "y6232": {
+    "cell": "c25",
+    "role": "rate",
+    "prepared": "2027-01-01T17:08:13.064187+00:00",
+    "answered": "2027-01-01T17:10:05.968255+00:00",
+    "packet": "9e591813fe3ea17f2f68977d83b12cb91d37194cacea2ff1a7425a30ad6c7925",
+    "answer": "b626a0e921ed57140c691362ad74bba7a59f5411005716b5763a9a37fc8c5bef"
+  },
+  "y7720": {
+    "cell": "c03",
+    "role": "rate",
+    "prepared": "2027-01-01T17:08:13.067230+00:00",
+    "answered": "2027-01-01T17:11:25.184530+00:00",
+    "packet": "86c1b27fa7bd9194ed50c65f2bcf942a447f978b747faa6ad41c87bcb3cae1a0",
+    "answer": "8f9f6ae20b7e6b7da94ed29f17ca06ec4bf890ff3c6282ee3bd0a111fe0e8bcb"
+  },
+  "y5453": {
+    "cell": "c17",
+    "role": "rate",
+    "prepared": "2027-01-01T17:08:13.069298+00:00",
+    "answered": "2027-01-01T17:11:56.809020+00:00",
+    "packet": "2ae53f5e2bf1075bcc6a3e95f7f0d6233e65c80738da3e5de8843c71b8b5d494",
+    "answer": "1c8c8413d764ef5490c8e912aed497dbdd19d77afec8fc6e41052e8d2a06c8fe"
+  },
+  "y9402": {
+    "cell": "c27",
+    "role": "rate",
+    "prepared": "2027-01-01T17:08:13.070861+00:00",
+    "answered": "2027-01-01T17:12:14.707658+00:00",
+    "packet": "35dc6d160a676fe8f5d841da3a3271509f65c8c32321a786f86094fc1f68b03b",
+    "answer": "44e96295995c2bc43af98b3851a5dc7abced45f4ffd399c1295c24c5ef70dbf0"
+  },
+  "y2312": {
+    "cell": "c05",
+    "role": "rate",
+    "prepared": "2027-01-01T17:08:13.072587+00:00",
+    "answered": "2027-01-01T17:13:06.486740+00:00",
+    "packet": "ed970f06e37bf1c4a6424a031233f0965d667679af2ba4126b685a034c16e078",
+    "answer": "47f4a7225416c3934df7d87ca309b1471870d0df50e582c18706daca891cd56c"
+  },
+  "y1238": {
+    "cell": "c07",
+    "role": "rate",
+    "prepared": "2027-01-01T17:08:13.075008+00:00",
+    "answered": "2027-01-01T17:13:48.157011+00:00",
+    "packet": "13746a4b31ef50dafae5b1edcd4a22235ee0f0e5496b41af3b6f051b355af005",
+    "answer": "b7df5065ce01d65418f20c119d7ea2dd6073db0a351356f3879d13b1b32cd3cc"
+  },
+  "y6752": {
+    "cell": "c28",
+    "role": "rate",
+    "prepared": "2027-01-01T17:08:13.076552+00:00",
+    "answered": "2027-01-01T17:14:08.955494+00:00",
+    "packet": "16a3c2944941d87c9f91c556258b1726fc9971cdca376fd826509867eec6da07",
+    "answer": "ac9c6da0f7c4171054bb5bf1caaf616d17053bf7f587f0b3f6b1af1b96bc0f7b"
+  },
+  "y1063": {
+    "cell": "c06",
+    "role": "rate",
+    "prepared": "2027-01-01T17:08:13.081329+00:00",
+    "answered": "2027-01-01T17:15:57.829838+00:00",
+    "packet": "95f49e1d0acea6b8b3833266c54724b46e8c60eb59b8478fd2ad9c97c8b8e27d",
+    "answer": "be9d18ddc2e8afdebaadc0165fa27cc0c67692f65162ebc0e0781dc607f76d5f"
+  },
+  "y9383": {
+    "cell": "c16",
+    "role": "rate",
+    "prepared": "2027-01-01T17:08:13.078568+00:00",
+    "answered": "2027-01-01T17:14:57.076771+00:00",
+    "packet": "40387630be7837383759bd60ac0883100a390fd4f4dcdefe44308561932e6fdf",
+    "answer": "0bd1c2a53083fc90c042a5b0698f920f13f6f1824d9bca36455c4a45b3e4cd6b"
+  },
+  "y4582": {
+    "cell": "c30",
+    "role": "rate",
+    "prepared": "2027-01-01T17:08:13.079878+00:00",
+    "answered": "2027-01-01T17:15:43.943942+00:00",
+    "packet": "be58a4bf127a5ce864a963ef4b879bb089c3d221972c8a24bab85ec65f1263c0",
+    "answer": "24459e51bdc411e3aa96f3b54759bd7c35b0497acfdc141b982d7ab8b7853551"
+  },
+  "y9657": {
+    "cell": "c08",
+    "role": "rate",
+    "prepared": "2027-01-01T17:08:13.083163+00:00",
+    "answered": "2027-01-01T17:17:00.070664+00:00",
+    "packet": "e3ef7c029f7d80445c8703f6fb4756e912987c23b6ba14fc43d5ced5c5ad75d4",
+    "answer": "5864f0c9c11c20e607c1ca826fb524aa8d756ef33d07cd7253ff61f5b8861b1f"
+  },
+  "y3165": {
+    "cell": "c22",
+    "role": "rate",
+    "prepared": "2027-01-01T17:08:13.085073+00:00",
+    "answered": "2027-01-01T17:17:41.466038+00:00",
+    "packet": "84494113176ef30ccdbd27710fe4ffdabbe7d8cb71a5a8c348eca2b03333140e",
+    "answer": "fccf8cc4af53623507901edf3bdf1230c4bd558989abd1185bcbd288fe6a2a4d"
+  },
+  "y2308": {
+    "cell": "c29",
+    "role": "rate",
+    "prepared": "2027-01-01T17:08:13.086838+00:00",
+    "answered": "2027-01-01T17:17:46.081952+00:00",
+    "packet": "e5142332d3cd5e679b29de77decd24ef173718d8f09cdbcc8770a5804734e5b6",
+    "answer": "a29824eb3a82110dbffeb75a1f080f93f6224eed8e22adcce4da8eb36c7b9f18"
+  },
+  "y1774": {
+    "cell": "c11",
+    "role": "rate",
+    "prepared": "2027-01-01T17:08:13.092087+00:00",
+    "answered": "2027-01-01T17:19:40.092061+00:00",
+    "packet": "710f788c6f20d751055fd1e80ec3dd61a4ff402becbf76d59633b7e2a8404f78",
+    "answer": "e58e2657872ffdd50cd514d896863579a6bd2887ac23b81239be443e94cb66d6"
+  },
+  "y8284": {
+    "cell": "c21",
+    "role": "rate",
+    "prepared": "2027-01-01T17:08:13.090416+00:00",
+    "answered": "2027-01-01T17:19:36.205390+00:00",
+    "packet": "963a0293b518333aa92fba72177bb207035687d15d31efab1185f3899a963832",
+    "answer": "bc990dd1184fea0548e1430a7abe456f1acd4e56ef19288c14b78a7caf43df94"
+  },
+  "y5212": {
+    "cell": "c23",
+    "role": "rate",
+    "prepared": "2027-01-01T17:08:13.088422+00:00",
+    "answered": "2027-01-01T17:19:02.684885+00:00",
+    "packet": "c2b463edfad7ccddac602431e9ad4ba2b8d012d496a4eb1f21eb5c6f7412b4a3",
+    "answer": "f28fbc2cd9cf79effc56f5da76788f635d916dd78c190e37ebcca42a99932320"
+  }
+}

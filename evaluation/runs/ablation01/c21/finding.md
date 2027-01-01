@@ -1,0 +1,9 @@
+## Ballot finding
+
+**Reconstruction and award — high confidence.** Alistair Vance and Bianca Rossi jointly preserved the window by replacing a damaged pane. Award both credit. Alistair recalls them removing and fitting the glass together [P2]. The plaque names nobody [P5], and the rules contemplate joint recognition [P12].
+
+**Sequence — high confidence in the order, medium in the details.** Alistair heard a crack from the library. He found Bianca already in the classroom holding a heavy candle, with the window splintered inward. He fetched a spare “Double” pane. Together they pried out the cracked pane, fitted the spare and wrapped the broken glass in his blazer. He recalls locking the door from inside before leaving [P2]. The plaque dates the Gale to last autumn [P5], though the overview also says “years ago” [P1].
+
+**Mechanism and conflict — medium confidence.** Heated wax and paired arcs on the corridor floor support two-handed handling with suction cups and undermine Alistair’s boot explanation [P7, P2]. His instructions acknowledge a concealed wax-melting step and a scholarship reputation dependent on spotless discipline [P2]. That gives him a reason to hide details and claim sole credit at the dinner [P1, P2]. The wax’s precise use and timing, the cause of the initial break and Bianca’s motives remain unknown.
+
+**Strongest rival — low confidence.** Alistair might have installed the spare alone while Bianca merely held the candle. Two hands can belong to one person, so the arcs alone cannot establish that two people were necessary [P7]. But this conflicts with his explicit memory of joint work [P2]. An independent witness to the fitting could distinguish participation from presence. Evidence of the pane’s weight and handling requirements could establish whether one person could have managed it [P2, P7].

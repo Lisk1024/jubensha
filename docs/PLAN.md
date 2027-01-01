@@ -43,6 +43,9 @@ This table tracks status. Hand off one task at a time after checking its accepta
 | S7 paired pilot | Complete | Codex · 2026-12-28 | [Pilot07](../evaluation/runs/pilot07/report.md) failed Stage A. Keep S1. Eight grades, four blind pairs. |
 | S1 repeatability | Complete | Codex · 2026-12-28 | [Repeat01](../evaluation/runs/repeat01/report.md) · 27B, 6/6 games, 5 critical. No paired claims. |
 | S7-R diagnostics | Proposed | Unassigned | [Stage B](S7_PLAN.md) after separate approval. Register three draws and the active ablation arms before sampling. |
+| Internal01 | Closed with gaps | Codex · 2027-01-01 | [S8 internal contrasts](../evaluation/runs/internal01/report.md). 30 primary attempts, five authorised supplements, four missing and 51 role records. |
+| Ablation01 | Complete | Codex · 2027-01-01 | [Eight arms on 27B](../evaluation/runs/ablation01/report.md), 48 outcomes including one no-game, 95 verified reviews. S8 retained. |
+| Module review | Complete | Codex · 2027-01-01 | Verified [S0–S8 components and eight proposed arms](MODULES.md) offline. No model calls. |
 | S8 PDF | Complete | Codex · 2026-12-29 | Check course formatting guidance and produce a typeset report and archive. |
 | S8 file guide | Complete | Codex · 2026-12-29 | Keep only the file guide before Q1. |
 | S8 disclosure | Complete | Codex · 2026-12-29 | Verified the [disclosed package](../evaluation/package_submission.py) against S8. Only the report front matter changed. |

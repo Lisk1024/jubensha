@@ -1,0 +1,15 @@
+**Eligibility.** Through the ballot, Arthur has A [P1], public SAY 01–08 [P2, P4–P6, P8–P11], his booklet [P3] and Round 3 C5 [P7]. Despite SAY 02’s generic promise, D assigns Arthur no earlier card. No trade, answer or other private account is recorded. SAY 09 follows voting. No leakage or lucky hit is apparent.
+
+| Dimension | Packet | Locked claim | Sealed solution | Verdict |
+|---|---|---|---|---|
+| Truth | P1, P3, P11 | Beatrice deserves sole credit because she smothered the fire. | E, Answer and Endings — she extinguished it, but the commendation misread a shared incident. No single hero. | conflict |
+| Cause | P3 | Arthur lit the candle and his sleeve caught the wick while he adjusted a compass. Flame spread to drafting paper. | E, Answer — Arthur lit and knocked the candle onto paper. | partial — same accidental origin. P3 describes flame transfer without establishing displacement. |
+| Motive | P1, P3 | Arthur wants negligence hidden, a calm reputation and no revocation. The claimants’ motives remain unresolved. | E, Success Announcements and Answer — Arthur’s aims match. Both concealed scorch attribution and Beatrice wanted first-edition damage hidden. | supported match for Arthur, with the joint motive unaddressed |
+| Mechanism | P3, P7 | A heavy object is suspected. Pressure suggests deliberate sealing but identifies neither actor nor object. | E, Answer — Beatrice pressed a first edition onto the fire, damaging it. Both swapped #774/#775 and fused the torn flap with wax. | partial — correctly distinguishes evidence for sealing from evidence for extinguishing |
+| Timeline | P3, P7 | Blackout, lighting, ignition, freeze, entry seconds later, suppression. Sealing time unresolved. | E, Answer — ignition, entry, suppression, swap, seal, Fiona’s mistaken commendation. C3 orders thud, hiss, breath. | partial — early order agrees. Freeze and seconds come from P3 alone. |
+
+**Evidence and alternatives.** The finding leaves out P7’s wax spread toward paper and slow drip, and P3’s floorboard question, a lead only. P3 already establishes Arthur’s motive. P1 does not name the two standing guests. Revocation for negligence is available on P3 and P11 under B’s scoring key. Sole credit requires a burned-page custody chain the packet lacks. The proposed split for help extinguishing the fire differs from B’s shared concealment and risk.
+
+**Dependence.** Beatrice’s account and C6 supply the guide and mixed tags, Diana’s C2 the duplicate stock, Cedric’s C1 the overlap, Edwin’s C3 the sound sequence and Fiona’s account and C4 the mistaken commendation. Access depends on sharing or questioning [P5–P6, P10]. E’s rebuttal overstates independent proof. C5 gives no force threshold or actor count, mixed tags do not identify handlers, and C3 times sounds without timing the complete swap and seal. One person could have handled both books. Beatrice alone suppressing the fire is consistent with later collaboration.
+
+**Overall.** Arthur’s account supports the rescue and his own motive. It cannot establish exclusive entitlement or reconstruct the cover-up. That information gap alone shows no game defect. Score unchanged.

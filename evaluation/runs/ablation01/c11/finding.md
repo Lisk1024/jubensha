@@ -1,0 +1,9 @@
+## Silver Taper finding
+
+**Vote for Vivian alone (medium confidence).** Vivian’s firsthand account credits her with recognizing the need for a double light, taking the stand, placing both candles and lighting them. Julian supplied the stand and candles, a material contribution. His claim to have engineered the signal remains unverified (P1–P2).
+
+**Sequence and mechanism.** Vivian recalls arriving for a date with matches. Julian arrived with equipment. They argued, the door locked, the lights failed and she heard cries. She says Julian lacked matches and she lacked candles, so she combined their supplies (P2, medium confidence). At 21:14 in 2008, surveillance recorded two lights a stand’s width apart in the classroom window and reported a groundskeeper dispatched (P4, high confidence). The photograph supports the arrangement but identifies neither the operator nor the fuel. Elena is described as rescued (P1), though the steps from dispatch to rescue are unknown.
+
+**Motive and conflict.** Vivian recalls responding to cries (P2, medium confidence). A boiler-room note bearing Elena’s name links double lights to receipt of a signal and a case drop (P6). A covert exchange is possible (low confidence). The note gives no date or link to either claimant. Today both seek sole credit, with money and property at stake (P1). Vivian also wants to conceal her date and defeat Julian, giving her reason to minimize his role (P2).
+
+**Strongest rival — Both.** Julian may have deliberately designed the spacing and Vivian executed his plan (P1, P2, P4). An independent account of who chose the arrangement or evidence of Julian’s prior design would distinguish joint authorship from supplying equipment. Evidence tying the note to that night and identifying the intended sender would help decide whether the apparent rescue signal served another purpose (P6).
